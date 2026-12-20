@@ -1,0 +1,78 @@
+{
+  "SimpleStories/SimpleStories": {
+    "revision": "e63b8adc3b1a1bdc7cac5b500d150b71346b0628",
+    "license": "mit",
+    "gated": false
+  },
+  "roneneldan/TinyStories": {
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "license": "cdla-sharing-1.0",
+    "gated": false
+  },
+  "BabyLM-community/babylm-training-data": {
+    "status": "unresolved"
+  },
+  "HuggingFaceFW/fineweb-edu": {
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "license": "odc-by",
+    "gated": false
+  },
+  "HuggingFaceTB/cosmopedia": {
+    "revision": "0ae6ec63f91742bd2d1eaef4f02232c55d719385",
+    "license": "apache-2.0",
+    "gated": false
+  },
+  "wikimedia/wikipedia": {
+    "revision": "b04c8d1ceb2f5cd4588862100d08de323dccfbaa",
+    "license": [
+      "cc-by-sa-3.0",
+      "gfdl"
+    ],
+    "gated": false
+  },
+  "open-web-math/open-web-math": {
+    "revision": "fde8ef8de2300f5e778f56261843dab89f230815",
+    "license": null,
+    "gated": false
+  },
+  "allenai/openbookqa": {
+    "revision": "388097ea7776314e93a529163e0fea805b8a6454",
+    "license": [
+      "unknown"
+    ],
+    "gated": false
+  },
+  "tau/commonsense_qa": {
+    "revision": "94630fe30dad47192a8546eb75f094926d47e155",
+    "license": [
+      "mit"
+    ],
+    "gated": false
+  },
+  "allenai/ai2_arc": {
+    "revision": "210d026faf9955653af8916fad021475a3f00453",
+    "license": [
+      "cc-by-sa-4.0"
+    ],
+    "gated": false
+  },
+  "ybisk/piqa": {
+    "revision": "2e8ac2dffd59bac8c3c6714948f4c551a0848bb0",
+    "license": [
+      "unknown"
+    ],
+    "gated": false
+  },
+  "conceptnet5/conceptnet5": {
+    "revision": "075e1c601ff242f9760ca85cf68b5ec41963d4e6",
+    "license": [
+      "cc-by-4.0"
+    ],
+    "gated": false
+  },
+  "OpenAssistant/oasst1": {
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "license": "apache-2.0",
+    "gated": false
+  }
+}

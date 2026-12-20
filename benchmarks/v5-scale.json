@@ -1,0 +1,57 @@
+{
+  "1": {
+    "1": 180433,
+    "3": 115042,
+    "10": 69638,
+    "100": 23365
+  },
+  "2": {
+    "1": 1110052,
+    "3": 529482,
+    "10": 257002,
+    "100": 53617
+  },
+  "3": {
+    "1": 4722231,
+    "3": 1585680,
+    "10": 564222,
+    "100": 58046
+  },
+  "targets": [
+    {
+      "millions": 5,
+      "budget_millions": 100,
+      "seconds_at_nano_rate": 84,
+      "row_target": 52078,
+      "decimal_MB_excluding_keys": 10
+    },
+    {
+      "millions": 25,
+      "budget_millions": 500,
+      "seconds_at_nano_rate": 422,
+      "row_target": 260412,
+      "decimal_MB_excluding_keys": 50
+    },
+    {
+      "millions": 100,
+      "budget_millions": 2000,
+      "seconds_at_nano_rate": 1689,
+      "row_target": 1041662,
+      "decimal_MB_excluding_keys": 200
+    },
+    {
+      "millions": 500,
+      "budget_millions": 10000,
+      "seconds_at_nano_rate": 8447,
+      "row_target": 5208328,
+      "decimal_MB_excluding_keys": 1000
+    },
+    {
+      "millions": 1000,
+      "budget_millions": 20000,
+      "seconds_at_nano_rate": 16893,
+      "row_target": 10416662,
+      "decimal_MB_excluding_keys": 2000
+    }
+  ]
+}

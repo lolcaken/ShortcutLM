@@ -8,3 +8,6 @@ shortcuts/generated/experimental2.shortcut
 models/*V4/rows.bin
 shortcuts/generated/*V4.shortcut
 shortcuts/release/ExperimentalV4.shortcut
+models/*V5/rows.bin
+shortcuts/generated/*V5.shortcut
+shortcuts/release/*V5.shortcut
