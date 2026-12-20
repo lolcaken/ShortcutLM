@@ -6,6 +6,16 @@
 
 Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
 
+## NanoV5 · Research preview
+
+**[Download signed NanoV5](https://github.com/lolcaken/ShortcutLM/releases/download/v5.0.0-preview.1/NanoV5.shortcut)** · [Model report](docs/V5.md) · [10,624 fresh questions](benchmarks/v5-blind.tsv.gz) · [macOS verification](https://github.com/lolcaken/ShortcutLM/actions/runs/50687202871)
+
+4,982,062 learned parameters · 100M pretraining positions · up to 585 active coefficients per decoding step.
+
+Open **Diagnostics** and check for **−62**. In **Chat with AI**, try `my hat is red`. Select **Follow up** and ask `what color is it`. Follow up includes the previous question. **Ask again** starts fresh. **Settings** changes word limits and counts.
+
+On templated transfer questions, the preview matched 55.1% of targets versus 35.9% for ExperimentalV4. Multiple objects and unfamiliar nouns caused major regressions. Replies are usually one word. Open-ended answers can be nonsensical. Physical iPhone testing remains pending.
+
 ## V4.1 · Chat from the start menu
 
 Open **Chat with AI** or try **Example prompts**. Choose **Settings** to limit replies to 1, 4 or 8 words and show word counts. **Ask again** keeps the model loaded. **Chat history** lets you review and clear this session. Each question is independent.

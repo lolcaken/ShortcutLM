@@ -1,3 +1,10 @@
+# ShortcutLM • NanoV5 preview
+
+- Completed 100,000,000 public next-word positions, a 24,000-step first curriculum (36,073,740 prefix positions) and a separate 30,000-step extended curriculum (48,280,242). Both transfer from the same foundation. The deployed extended checkpoint is step 29,500.
+- 4,982,062 learned scalar slots. Held-out transfer scored 5,850/10,624 versus 3,818/10,624 for ExperimentalV4. See [the report](docs/V5.md) for regressions. The two supervised runs share pretraining. No current training steps remain.
+- Rebuild from exports with `bash v5/run.sh`. Install training dependencies with `python -m pip install -r v5/requirements.txt`. Train or resume with `bash v5/run.sh train`. Then run `python -m v5.benchmark` and `python -m v5.scale`. The local resume files are .cache/v5/foundation, .cache/v5/foundation.mask and .cache/v5/NanoV5-extended.pt. The archive in the shared workspace includes these files and the vocabulary. Extract into the repo root. Public data caches can be regenerated. The stream digest must match before resuming.
+- Release v5.0.0-preview.1 passed macOS archive checks. Physical iPhone testing remains pending. Run Diagnostics, then test hello and Follow up. Long replies, broad open questions, two-object binding and novel concepts are unresolved. Micro through Titan remain research targets. No larger checkpoint has been trained. The 25 MB signing limit blocks the current single-file format above Nano.
+
 # ShortcutLM V2 progress
 
 All five training stages and stage 6 deployment experiments ran on CPU. Seeds, schedules and source hashes are in v2/. No further epochs are pending for these builds.

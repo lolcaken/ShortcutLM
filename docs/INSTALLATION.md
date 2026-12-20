@@ -1,5 +1,14 @@
 # Install on iPhone
 
+## NanoV5 preview
+
+1. Download [NanoV5](https://github.com/lolcaken/ShortcutLM/releases/download/v5.0.0-preview.1/NanoV5.shortcut) in Safari. Open the file in Files, review the actions, and choose Add Shortcut. No iCloud account credentials should be supplied to a signing website.
+2. Run the newly imported shortcut. Choose Diagnostics. Expect a numeric result of −62. This checks the packed numbers and basic arithmetic.
+3. Choose Chat with AI and type `hello`. The reference says `hello there`. Try Ask again → `my hat is red` → Follow up → `what color is it`. The reference answers `red`. The initial statement itself may get a poor reply.
+4. In Settings, use 16 words for everyday testing. Higher limits add loop overhead. Chat history and settings disappear on exit. Only the previous user question is included on Follow up. Use Done to end the session.
+
+If iOS reports Math error, record the action, input language and diagnostic result. Archive verification does not test execution. Keep your prior copy for comparison.
+
 ## V4.1
 
 Download [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/NanoV4.shortcut) in Safari. Open it in Files → Downloads, review the workflow and tap Add Shortcut. Launch the newly added NanoV4 from your Shortcuts library. Check that the opening menu says **ShortcutLM 4.1**. Run **Diagnostics** and expect a numeric check of **−62**. Then choose **Chat with AI** and enter `yo`. The reference generates `hello there`. Older installed copies do not update automatically.

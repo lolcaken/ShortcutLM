@@ -7,3 +7,5 @@ Fast edition — Three signed recurrent workflows with binary token heads and on
 V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, sparse phrase rows, expanded tests and a verified signed GitHub release.
 
 4.1 — Added session menus, settings and numeric diagnostics to the three V4 models. Converted packed weights to numbers before arithmetic. Physical retesting pending.
+
+5.0.0-preview.1 — Trained NanoV5 from scratch on 100M public positions, evaluated two curricula, introduced Follow up and published the signed preview alongside V4.1.
