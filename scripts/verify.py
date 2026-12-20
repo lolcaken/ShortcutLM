@@ -34,5 +34,15 @@ for src in Path("shortcuts/generated").glob("*.shortcut"):
             print([p.name for p in files],flush=True)
             raw = next(p.read_bytes() for p in files if p.read_bytes().startswith((b'bplist',b'<?xml')))
         actions = plistlib.loads(raw)["WFWorkflowActions"]
-        assert actions == plistlib.loads(src.read_bytes())["WFWorkflowActions"]
+        expected = plistlib.loads(src.read_bytes())["WFWorkflowActions"]
+        if actions != expected:
+            import collections
+            diffs = collections.Counter()
+            for a,b in zip(actions,expected):
+                if a!=b:
+                    k=a['WFWorkflowActionIdentifier']
+                    if not diffs[k]: print(k,str(a)[:500],str(b)[:500],flush=True)
+                    diffs[k]+=1
+            print(len(actions),len(expected),diffs,flush=True)
+            raise ValueError("Action mismatch")
         print(item,len(actions),"actions match")
