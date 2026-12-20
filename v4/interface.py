@@ -91,8 +91,16 @@ def diagnostics():
 
 
 def home(name, m):
+    v5 = "mix" in m
+    version = "5 preview" if v5 else "4.1"
+    lengths = [16, 32, 64, 128, 256] if v5 else [1, 4, 8]
+    note = (
+        "Follow up includes the last question. "
+        if v5
+        else "Each question is processed independently. "
+    )
     with menu(
-        "ShortcutLM 4.1  •  " + name + "\nOffline  ·  Up to $limit words",
+        f"ShortcutLM {version}  •  " + name + "\nOffline  ·  Up to $limit words",
         [
             "Chat with AI",
             "Example prompts",
@@ -141,9 +149,11 @@ def home(name, m):
         ) as setting:
             setting("Reply length")
             with menu(
-                "Maximum reply length", ["1 word", "4 words", "8 words", "Back"]
+                "Maximum reply length",
+                [str(i) + (" word" if i == 1 else " words") for i in lengths]
+                + ["Back"],
             ) as length:
-                for i in [1, 4, 8]:
+                for i in lengths:
                     length(str(i) + (" word" if i == 1 else " words"))
                     put("limit", number(i))
                 length("Back")
@@ -158,29 +168,36 @@ def home(name, m):
                 put("details", number(0))
                 details("Back")
             setting("Restore defaults")
-            put("limit", number(8))
+            put("limit", number(16 if v5 else 8))
             put("details", number(0))
             setting("Back")
         choose("Diagnostics")
         diagnostics()
         choose("About this model")
         show(
-            f"{name} • ShortcutLM 4.1\n{m['parameters']:,} parameters • Offline\nAsk up to 24 words. Each question is processed independently. History and settings disappear when you exit. Answers can be inaccurate."
+            f"{name} • ShortcutLM {version}\n{m['parameters']:,} parameters • Offline\nAsk up to 24 words. {note}History and settings disappear when you exit. Answers can be inaccurate."
         )
         choose("Done")
         emit("exit")
 
 
-def finish():
+def finish(v5=False):
     put("answer", emit("text.trimwhitespace", WFInput=attach("$answer")))
     put("turns", calc("$turns+1"))
     put("history", txt("$history\nYou • $question\nAI • $answer\n"))
     put("reply", txt("AI • $answer"))
     with cond("$details", 4, 1):
         put("reply", txt("$reply\n\nInput words • $count\nReply words • $produced"))
-    with menu("$reply", ["Ask again", "Main menu", "Done"]) as choose:
+    choices = ["Ask again", "Main menu", "Done"]
+    if v5:
+        choices.insert(1, "Follow up")
+    with menu("$reply", choices) as choose:
         choose("Ask again")
         put("again", number(1))
+        if v5:
+            choose("Follow up")
+            put("prior", txt("$question"))
+            put("again", number(2))
         choose("Main menu")
         choose("Done")
         emit("exit")

@@ -49,15 +49,18 @@ def build(name):
     m = load_model(name)
     d = m["d"]
     out = m["out"]
-    assert len(out) == 224
+    v5 = "mix" in m
+    assert len(out) == (234 if v5 else 224)
     codes = [f"{k:02d}" for k in range(100)]
     params = {
-        "k" + w: "v" + "".join(map(codes.__getitem__, row))
+        "k"
+        + (w.replace("_", "-", 1) if v5 and w[1:2] == "_" else w): "v"
+        + "".join(map(codes.__getitem__, row))
         for w, row in m["rows"].items()
     }
     one = number(1)
     zero = number(0)
-    put("limit", number(8))
+    put("limit", number(16 if v5 else 8))
     put("history", txt(" "))
     for key in ("again", "turns", "loaded", "details"):
         put(key, zero)
@@ -69,7 +72,15 @@ def build(name):
             put("question", ask("Chat with AI • Next question"))
             put("again", zero)
             put("send", one)
-        with cond("$send", 4, 1):
+        if v5:
+            with cond("$again", 4, 2):
+                put(
+                    "question",
+                    ask("Follow up • Ask about the last message (24 words combined)"),
+                )
+                put("again", zero)
+                put("send", number(2))
+        with cond("$send", 2, 0) if v5 else cond("$send", 4, 1):
             chat(m, d, out, params, one, zero)
     show("Session complete. Run ShortcutLM again to start a new session.")
     save(name)
@@ -84,6 +95,12 @@ def build(name):
 
 def chat(m, d, out, params, one, zero):
     prompt = "$question"
+    v5 = "mix" in m
+    if v5:
+        put("combined", txt(prompt))
+        with cond("$send", 4, 2):
+            put("combined", txt("$prior next $question"))
+        prompt = "$combined"
     lower = emit(
         "text.changecase",
         text=attach(prompt),
@@ -106,10 +123,13 @@ def chat(m, d, out, params, one, zero):
             put("vocab", table(out))
             put("loaded", one)
         infer(m, d, one, zero, words, total)
-        finish()
+        finish(v5)
 
 
 def infer(m, d, one, zero, words, total):
+    v5 = "mix" in m
+    if v5:
+        put("previousCode", zero)
     lookup = "$weights"
 
     def row(s):
@@ -136,9 +156,17 @@ def infer(m, d, one, zero, words, total):
     with loop(calc(n + "+$limit-1")):
         with cond("$ended", 4, 0):
             put("found", zero)
+            if v5:
+                # In the first QA position, the empty previous initial shares
+                # the feedback embedding where one exists.
+                with cond(j, 4, 1):
+                    start = row("_$input")
+                    with has(start):
+                        put("active", start)
+                        put("found", one)
             with cond(j, 1, n):
                 with cond(j, 2, 1):
-                    pair = row("$last $input")
+                    pair = row("$last-$input" if v5 else "$last $input")
                     with has(pair):
                         put("active", pair)
                         put("found", one)
@@ -151,13 +179,20 @@ def infer(m, d, one, zero, words, total):
                 with cond(j, 2, n):
                     put("ended", one)
                 put("active", unknown)
+                if not v5:
+                    first = emit(
+                        "text.match", text=attach("$input"), WFMatchTextPattern="^[a-z]"
+                    )
+                    number = emit("count", Input=attach(first), WFCountType="Items")
+                    with cond(number, 2, 0):
+                        put("active", row("~" + get(first, one)))
+            if v5:
                 first = emit(
-                    "text.match", text=attach("$input"), WFMatchTextPattern="^[a-z]"
+                    "text.match", text=attach("$input"), WFMatchTextPattern="^."
                 )
-                number = emit("count", Input=attach(first), WFCountType="Items")
-                with cond(number, 2, 0):
-                    put("active", row("~" + get(first, one)))
-            put("last", "$input")
+                put("last", get(first, one))
+            else:
+                put("last", "$input")
             with cond("$ended", 4, 0):
                 v = vector("$active", d)
                 # Store 10x the previous state. On the first word there is no prior state.
@@ -166,9 +201,21 @@ def infer(m, d, one, zero, words, total):
                         put(f"x{k}", update(v, k, d))
                 with cond(j, 2, 1):
                     for k in range(d):
-                        put(f"x{k}", update(v, k, d, f"$x{k}"))
+                        if v5:
+                            b = index(v, k + 1)
+                            g = index(v, d + k + 1)
+                            put(f"x{k}", calc(f"($x{k})*({g}-100)/70+({b}-150)"))
+                        else:
+                            put(f"x{k}", update(v, k, d, f"$x{k}"))
                 with cond(j, 3, n):
-                    relu = [calc(f"(abs($x{k})+($x{k}))/20") for k in range(d)]
+                    if v5:
+                        hidden = [
+                            f"($x{k}+($x{(k-1)%d})*({w:.9f}))"
+                            for k, w in enumerate(m["mix"])
+                        ]
+                        relu = [calc(f"(abs({x})+{x})/20") for x in hidden]
+                    else:
+                        relu = [calc(f"(abs($x{k})+($x{k}))/20") for k in range(d)]
                     sums = []
                     for weights, b in zip(m["head"], m["bias"]):
                         terms = [f"({a})*({w:.9f})" for a, w in zip(relu, weights)]
@@ -179,7 +226,7 @@ def infer(m, d, one, zero, words, total):
                         with cond(a, 2, 0):
                             put("code", calc(f"$code+{1<<k}"))
                     # Codes 224..255 have the three high bits set. Clear the least confident bit.
-                    with cond("$code", 2, 224):
+                    with cond("$code", 2, len(m["out"])):
                         put("minbit", logits[5])
                         put("delta", calc(32))
                         for k in [6, 7]:
@@ -187,12 +234,24 @@ def infer(m, d, one, zero, words, total):
                                 put("minbit", logits[k])
                                 put("delta", calc(1 << k))
                         put("code", calc("$code-$delta"))
-                    word = get(vocab, "$code")
-                    put("answer", txt("$answer " + word))
-                    put("produced", calc("$produced+1"))
-                    with cond(logits[-1], 2, 0):
-                        put("ended", one)
-                    put("input", txt("_" + word))
+                    if v5:
+                        with cond("$code", 4, "$previousCode"):
+                            put("ended", one)
+                        put("previousCode", "$code")
+
+                    def append_word():
+                        word = get(vocab, "$code")
+                        put("answer", txt("$answer " + word))
+                        put("produced", calc("$produced+1"))
+                        with cond(logits[-1], 2, 0):
+                            put("ended", one)
+                        put("input", txt("_" + word))
+
+                    if v5:
+                        with cond("$ended", 4, 0):
+                            append_word()
+                    else:
+                        append_word()
                 put("j", calc("$j+1"))
                 with cond(j, 1, n):
                     put("input", get(words, j))

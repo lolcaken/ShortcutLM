@@ -29,6 +29,20 @@ if Path("v4/build.py").exists():
 
     subprocess.run([sys.executable, "-m", "v4.build"], check=True)
 
+    if Path("models/NanoV5/model.json").exists():
+        parts = sorted((release / "parts").glob("NanoV5.*"))
+        signed = b"".join(part.read_bytes() for part in parts)
+        assert (
+            hashlib.sha256(signed).hexdigest()
+            == "e94a67faf8abefc9c0bf5bf299cb9575b5b676caea7be6772883f61f9a96b630"
+        )
+        preview = release / "NanoV5.shortcut"
+        if preview.exists():
+            assert preview.read_bytes() == signed
+        else:
+            preview.write_bytes(signed)
+        subprocess.run([sys.executable, "-m", "v4.build", "NanoV5"], check=True)
+
 for archive in generated.glob("*.shortcut.gz"):
     expanded = archive.with_suffix("")
     unpacked = gzip.decompress(archive.read_bytes())

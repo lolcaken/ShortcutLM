@@ -138,6 +138,7 @@ def train(name, second=False):
         best = state["best"]
         snapshot = state["snapshot"]
         start -= state["elapsed"]
+        elapsed = state["elapsed"]
         opt.load_state_dict(state["opt"])
         sched.load_state_dict(state["sched"])
         head.load_state_dict(state["head"])

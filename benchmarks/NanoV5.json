@@ -1,0 +1,155 @@
+{
+  "static": 795,
+  "bytes": 10912745,
+  "bounds": [
+    8,
+    150,
+    398
+  ],
+  "cases": [
+    {
+      "prompt": "hello",
+      "answer": "hello there",
+      "steps": 778,
+      "max_error": 7.58992868554742e-09
+    },
+    {
+      "prompt": "yo",
+      "answer": "hello there",
+      "steps": 781,
+      "max_error": 5.468532293662065e-09
+    },
+    {
+      "prompt": "hru",
+      "answer": "i am fine",
+      "steps": 1151,
+      "max_error": 8.591712230554549e-09
+    },
+    {
+      "prompt": "what is the capital of france",
+      "answer": "paris",
+      "steps": 1584,
+      "max_error": 1.021416906610284e-08
+    },
+    {
+      "prompt": "how r u",
+      "answer": "i am fine",
+      "steps": 1613,
+      "max_error": 1.839708829720621e-08
+    },
+    {
+      "prompt": "what color is grass",
+      "answer": "green",
+      "steps": 1122,
+      "max_error": 6.0897988873875875e-09
+    },
+    {
+      "prompt": "what is your name",
+      "answer": "shortcut lm",
+      "steps": 1483,
+      "max_error": 1.3131639775565418e-08
+    },
+    {
+      "prompt": "thank you",
+      "answer": "you are welcome",
+      "steps": 1391,
+      "max_error": 1.649449643537082e-08
+    },
+    {
+      "prompt": "xyzzy",
+      "answer": "i do not know",
+      "steps": 1521,
+      "max_error": 1.0726552091000485e-08
+    },
+    {
+      "prompt": "\ud83e\udd72",
+      "answer": "i do not know",
+      "steps": 1521,
+      "max_error": 1.0726552091000485e-08
+    },
+    {
+      "prompt": "!!!",
+      "answer": "i do not know",
+      "steps": 1520,
+      "max_error": 1.0726552091000485e-08
+    },
+    {
+      "prompt": "\u4f60\u597d",
+      "answer": "i do not know",
+      "steps": 1521,
+      "max_error": 1.0726552091000485e-08
+    },
+    {
+      "prompt": "im hungry",
+      "answer": "eat some food",
+      "steps": 1391,
+      "max_error": 1.6983918271762377e-08
+    },
+    {
+      "prompt": "give me a joke",
+      "answer": "why did the chicken cross the road",
+      "steps": 3345,
+      "max_error": 1.934662385849606e-08
+    },
+    {
+      "prompt": "hey friend",
+      "answer": "hello there",
+      "steps": 1012,
+      "max_error": 1.010180028515606e-08
+    },
+    {
+      "prompt": "what is a cat",
+      "answer": "animal",
+      "steps": 1110,
+      "max_error": 6.672010499642056e-09
+    },
+    {
+      "prompt": "hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello ",
+      "answer": "bye",
+      "steps": 5749,
+      "max_error": 6.569682531321064e-08
+    },
+    {
+      "prompt": "i like shiny marbles",
+      "answer": "do not know",
+      "steps": 1844,
+      "max_error": 9.454868887814882e-09
+    },
+    {
+      "prompt": "sam helps ben who helps ben",
+      "answer": "sam",
+      "steps": 1575,
+      "max_error": 2.038506607959789e-08
+    },
+    {
+      "prompt": "describe a dog",
+      "answer": "a dog is an animal",
+      "steps": 2350,
+      "max_error": 1.1245139930338155e-08
+    },
+    {
+      "prompt": "my car is red next what color is it",
+      "answer": "red",
+      "steps": 2280,
+      "max_error": 5.935493874176245e-09
+    },
+    {
+      "prompt": "explain the sun",
+      "answer": "the sun is a star",
+      "steps": 2365,
+      "max_error": 1.2495149803726235e-08
+    },
+    {
+      "prompt": "the hat is not black it is blue what color is it",
+      "answer": "blue",
+      "steps": 2967,
+      "max_error": 9.23507670336221e-09
+    },
+    {
+      "prompt": "what is a zorkle",
+      "answer": "i do not know",
+      "steps": 2214,
+      "max_error": 1.4548440674388985e-08
+    }
+  ]
+}
