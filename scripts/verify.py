@@ -35,14 +35,12 @@ for src in Path("shortcuts/generated").glob("*.shortcut"):
             raw = next(p.read_bytes() for p in files if p.read_bytes().startswith((b'bplist',b'<?xml')))
         actions = plistlib.loads(raw)["WFWorkflowActions"]
         expected = plistlib.loads(src.read_bytes())["WFWorkflowActions"]
-        if actions != expected:
-            import collections
-            diffs = collections.Counter()
-            for a,b in zip(actions,expected):
-                if a!=b:
-                    k=a['WFWorkflowActionIdentifier']
-                    if not diffs[k]: print(k,str(a)[:500],str(b)[:500],flush=True)
-                    diffs[k]+=1
-            print(len(actions),len(expected),diffs,flush=True)
-            raise ValueError("Action mismatch")
-        print(item,len(actions),"actions match")
+        # The Apple serializer adds an input on End If delimiters.
+        for a, b in zip(actions, expected):
+            p = a["WFWorkflowActionParameters"]
+            if (a["WFWorkflowActionIdentifier"] == "is.workflow.actions.conditional"
+                    and p.get("WFControlFlowMode") == 2
+                    and "WFInput" not in b["WFWorkflowActionParameters"]):
+                p.pop("WFInput", None)
+        assert actions == expected
+        print(item,len(actions),"actions match after normalizing End If")
