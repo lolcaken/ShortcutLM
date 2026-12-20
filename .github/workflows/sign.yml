@@ -14,3 +14,22 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/verify.py
+  release-v4:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish verified V4 files once
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v4.0.0 >/dev/null 2>&1; then exit 0; fi
+          cat shortcuts/release/parts/ExperimentalV4.* > shortcuts/release/ExperimentalV4.shortcut
+          echo 'aa1f0f232a78f989358ca347923cbe57cc48deee78c773265d33316c97ae5e70  shortcuts/release/ExperimentalV4.shortcut' | sha256sum -c -
+          gh release create v4.0.0 shortcuts/release/*V4.shortcut --target "$GITHUB_SHA" --title "ShortcutLM V4" --notes "Signed research workflows. Start with NanoV4. Archive verification passed on macOS. Physical iPhone testing is pending."

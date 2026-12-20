@@ -3,7 +3,7 @@
 from v4.data import *
 import torch as t
 from torch import nn
-import numpy as np, time, sys, math, hashlib
+import time, sys, hashlib
 
 t.set_num_threads(2)
 
@@ -102,7 +102,7 @@ def train(name):
     t.manual_seed(101)
     rows, val = data()
     # Teach uncertain replies for unsupported prompts, including unseen spellings.
-    rng = random.Random(719)
+    banned_cached = banned()
     rare = [w for w in v if w.isalpha() and w not in {""} and len(w) > 3][-2500:]
     for c in string.ascii_lowercase:
         for i in range(6):
@@ -131,7 +131,7 @@ def train(name):
     ]:
         for x in ["", " bestie", " pal", " bro", " there", " xyz", "!!"]:
             rows.append((w + x, "hello there"))
-    # Rehearse word-only backoff on questions that also have phrase entries.
+    # Compact the rows used by the supervised stage before optimization.
     tr, targets, weights = make_examples(rows, ix, out)
     va, vt, _ = make_examples(val, ix, out)
     active = t.cat([tr.flatten(), va.flatten()]).unique()
@@ -258,6 +258,5 @@ def train(name):
 
 
 if __name__ == "__main__":
-    banned_cached = banned()
     for name in sys.argv[1:] or plans:
         train(name)

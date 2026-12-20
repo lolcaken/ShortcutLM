@@ -3,9 +3,9 @@
 set -euo pipefail
 mkdir -p shortcuts/release
 for name in "$@"; do
- case "$name" in nano2|micro2|experimental2|nano|micro|experimental|Diagnostic|NanoFast|MicroFast|ExperimentalFast) ;; *) exit 2;; esac
+ case "$name" in nano2|micro2|experimental2|nano|micro|experimental|Diagnostic|NanoFast|MicroFast|ExperimentalFast|NanoV4|MicroV4|ExperimentalV4) ;; *) exit 2;; esac
  out="shortcuts/release/$name.shortcut"
- curl -fsS --max-time 160 --retry 2 -F "file=@shortcuts/generated/$name.shortcut" https://sign.shortcuty.app/api/v1/sign -o "$out.part"
+ curl -fsS --max-time 360 --retry 2 -F "file=@shortcuts/generated/$name.shortcut" https://sign.shortcuty.app/api/v1/sign -o "$out.part"
  test "$(head -c4 "$out.part")" = AEA1
  mv "$out.part" "$out"
  wc -c "$out"

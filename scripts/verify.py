@@ -9,6 +9,26 @@ import tempfile
 Path = pathlib.Path
 root = "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
 generated = Path("shortcuts/generated")
+if Path("v4/build.py").exists():
+    import sys
+
+    release = Path("shortcuts/release")
+    large = release / "ExperimentalV4.shortcut"
+    signed = b"".join(
+        part.read_bytes()
+        for part in sorted((release / "parts").glob("ExperimentalV4.*"))
+    )
+    assert (
+        hashlib.sha256(signed).hexdigest()
+        == "aa1f0f232a78f989358ca347923cbe57cc48deee78c773265d33316c97ae5e70"
+    )
+    if large.exists():
+        assert large.read_bytes() == signed
+    else:
+        large.write_bytes(signed)
+
+    subprocess.run([sys.executable, "-m", "v4.build"], check=True)
+
 for archive in generated.glob("*.shortcut.gz"):
     expanded = archive.with_suffix("")
     unpacked = gzip.decompress(archive.read_bytes())
