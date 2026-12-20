@@ -1,0 +1,560 @@
+suite	input	target	NanoV4	MicroV4	ExperimentalV4
+matched	what type of thing is a cat	animal	22	animal	animal
+matched	what type of thing is a dog	animal	animal	animal	animal
+matched	what type of thing is a horse	animal	animal	animal	animal
+matched	what type of thing is a mouse	animal	day	animal	animal
+matched	what type of thing is a rabbit	animal	animal	animal	animal
+matched	what type of thing is a lion	animal	animal	part	animal
+matched	what type of thing is a bear	animal	animal	animal	animal
+matched	what type of thing is a cow	animal	animal	animal	animal
+matched	what type of thing is a sheep	animal	animal	animal	animal
+matched	what type of thing is a duck	animal	day	animal	animal
+matched	what type of thing is a frog	animal	day	animal	animal
+matched	what type of thing is a bird	animal	day	animal	animal
+matched	what type of thing is a fish	animal	22	animal	animal
+matched	what type of thing is a pig	animal	animal	animal	animal
+matched	what type of thing is a fox	animal	22	animal	animal
+matched	what type of thing is a monkey	animal	animal	animal	animal
+matched	what type of thing is a tiger	animal	animal	animal	animal
+matched	what type of thing is a apple	food	fruit	dry	fruit
+matched	what type of thing is a bread	food	dry	food	food
+matched	what type of thing is a cake	food	food	food	body
+matched	what type of thing is a rice	food	food	food	food
+matched	what type of thing is a cheese	food	food	food	food
+matched	what type of thing is a egg	food	food	food	food
+matched	what type of thing is a carrot	food	23	down	vehicle
+matched	what type of thing is a banana	food	food	down	food
+matched	what type of thing is a pear	food	food	food	food
+matched	what type of thing is a fruit	food	food	food	food
+matched	what type of thing is a soup	food	food	food	food
+matched	what type of thing is a red	color	10	color	color
+matched	what type of thing is a blue	color	wet	color	color
+matched	what type of thing is a green	color	color	color	color
+matched	what type of thing is a yellow	color	color	color	color
+matched	what type of thing is a black	color	color	color	color
+matched	what type of thing is a white	color	color	color	color
+matched	what type of thing is a pink	color	color	color	color
+matched	what type of thing is a brown	color	color	color	color
+matched	what type of thing is a school	place	place	place	place
+matched	what type of thing is a house	place	place	place	place
+matched	what type of thing is a park	place	11	place	place
+matched	what type of thing is a town	place	place	place	place
+matched	what type of thing is a farm	place	place	place	place
+matched	what type of thing is a city	place	place	place	place
+matched	what type of thing is a beach	place	place	place	place
+matched	what type of thing is a garden	place	place	place	place
+matched	what type of thing is a ball	toy	color	toy	toy
+matched	what type of thing is a doll	toy	toy	toy	toy
+matched	what type of thing is a kite	toy	toy	toy	toy
+matched	what type of thing is a puzzle	toy	toy	toy	toy
+matched	what type of thing is a hand	body part	body part	body part	body part
+matched	what type of thing is a foot	body part	body part	body part	body part
+matched	what type of thing is a head	body part	body part	body part	body part
+matched	what type of thing is a eye	body part	body part	body part	body part
+matched	what type of thing is a ear	body part	body part	body part	body part
+matched	what type of thing is a nose	body part	body part	body part	body part
+matched	what type of thing is a leg	body part	body part	body part	body part
+matched	what type of thing is a arm	body part	body part	body part	body part
+matched	tell me the opposite of hot	cold	cold	cold	cold
+matched	tell me the opposite of cold	hot	hot	hot	hot
+matched	tell me the opposite of up	down	down	down	down
+matched	tell me the opposite of down	up	up	up	up
+matched	tell me the opposite of big	small	small	small	small
+matched	tell me the opposite of small	big	big	big	big
+matched	tell me the opposite of day	night	night	night	night
+matched	tell me the opposite of night	day	day	day	day
+matched	tell me the opposite of light	dark	dark	dark	dark
+matched	tell me the opposite of dark	light	light	light	light
+matched	tell me the opposite of wet	dry	dry	dry	dry
+matched	tell me the opposite of dry	wet	wet	wet	wet
+matched	tell me the opposite of open	closed	closed	closed	closed
+matched	tell me the opposite of closed	open	open	open	open
+matched	tell me the opposite of fast	slow	slow	slow	slow
+matched	tell me the opposite of slow	fast	fast	fast	fast
+matched	tell me the opposite of happy	sad	sad	sad	sad
+matched	tell me the opposite of sad	happy	happy	happy	happy
+matched	tell me the opposite of left	right	right	right	right
+matched	tell me the opposite of right	left	left	left	left
+matched	tell me the opposite of high	low	low	low	low
+matched	tell me the opposite of low	high	high	high	high
+matched	tell me the opposite of hard	soft	soft	soft	soft
+matched	tell me the opposite of soft	hard	hard	hard	hard
+matched	tell me the opposite of long	short	short	short	short
+matched	tell me the opposite of short	long	long	long	long
+matched	tell me the opposite of old	new	new	new	new
+matched	tell me the opposite of new	old	old	old	old
+matched	tell me the opposite of full	empty	empty	empty	empty
+matched	tell me the opposite of empty	full	full	full	full
+matched	tell me the opposite of in	out	out	out	out
+matched	tell me the opposite of out	in	in	in	in
+matched	tell me the opposite of good	bad	bad	bad	bad
+matched	tell me the opposite of bad	good	good	good	good
+matched	tell me the opposite of first	last	last	last	last
+matched	tell me the opposite of last	first	first	first	first
+matched	tell me the opposite of near	far	far	far	far
+matched	tell me the opposite of far	near	near	near	near
+matched	tell me the opposite of yes	no	no	no	no
+matched	tell me the opposite of no	yes	yes	yes	yes
+matched	tell me the opposite of before	after	after	after	after
+matched	tell me the opposite of after	before	before	before	before
+matched	tell me the opposite of clean	dirty	dirty	dirty	dirty
+matched	tell me the opposite of dirty	clean	clean	clean	clean
+matched	tell me the opposite of early	late	late	late	late
+matched	tell me the opposite of late	early	early	early	early
+matched	tell me the opposite of more	less	less	less	less
+matched	tell me the opposite of less	more	more	more	more
+matched	tell me the opposite of on	off	off	off	off
+matched	tell me the opposite of off	on	on	on	on
+matched	the book in the rain gets	wet	wet	wet	wet
+matched	the book in the fire gets	hot	hot	hot	hot
+matched	the hat in the rain gets	wet	wet	wet	wet
+matched	the hat in the snow gets	cold	cold	cold	cold
+matched	the ball in the rain gets	wet	wet	wet	wet
+matched	the ball in the snow gets	cold	cold	cold	cold
+matched	the shirt in the fire gets	hot	hot	hot	hot
+matched	the bag in the ice gets	cold	cold	cold	cold
+matched	the shoe in the rain gets	wet	wet	wet	wet
+matched	the shoe in the sun gets	warm	warm	warm	warm
+matched	the shoe in the ice gets	cold	cold	cold	cold
+matched	the shoe in the snow gets	cold	cold	cold	cold
+matched	the coat in the ice gets	cold	cold	cold	cold
+matched	the dress in the ice gets	cold	cold	cold	cold
+matched	the dress in the snow gets	cold	cold	cold	cold
+matched	the paper in the water gets	wet	wet	wet	wet
+matched	the paper in the rain gets	wet	wet	wet	wet
+matched	the toy in the rain gets	wet	wet	wet	wet
+matched	the toy in the fire gets	hot	hot	hot	hot
+matched	the toy in the sun gets	warm	warm	warm	warm
+matched	the doll in the water gets	wet	wet	wet	wet
+matched	the doll in the fire gets	hot	no	hot	hot
+matched	the doll in the ice gets	cold	cold	cold	cold
+matched	the doll in the snow gets	cold	cold	cold	cold
+matched	the hand in the snow gets	cold	cold	cold	cold
+matched	the foot in the rain gets	wet	wet	wet	wet
+matched	the foot in the fire gets	hot	hot	hot	part
+matched	the foot in the snow gets	cold	cold	cold	cold
+matched	the dog in the fire gets	hot	no	hot	hot
+matched	the dog in the ice gets	cold	yes	cold	cold
+matched	the cat in the sun gets	warm	warm	warm	warm
+matched	the cat in the ice gets	cold	cold	cold	cold
+matched	the child in the rain gets	wet	wet	wet	wet
+matched	the child in the sun gets	warm	warm	warm	warm
+matched	the boy in the rain gets	wet	wet	wet	wet
+matched	the boy in the snow gets	cold	cold	cold	cold
+matched	the car in the rain gets	wet	wet	wet	wet
+matched	the car in the ice gets	cold	cold	cold	cold
+matched	the car in the snow gets	cold	cold	cold	cold
+matched	the tree in the fire gets	hot	hot	hot	hot
+matched	the tree in the sun gets	warm	warm	warm	warm
+matched	the tree in the ice gets	cold	cold	cold	cold
+matched	the house in the water gets	wet	wet	wet	wet
+matched	the house in the rain gets	wet	wet	wet	wet
+matched	the house in the sun gets	warm	warm	warm	warm
+matched	the house in the ice gets	cold	cold	cold	cold
+matched	the chair in the water gets	wet	wet	wet	wet
+matched	the chair in the fire gets	hot	hot	hot	hot
+matched	the box in the water gets	wet	wet	wet	wet
+matched	the cup in the water gets	wet	wet	wet	wet
+matched	the cup in the fire gets	hot	hot	hot	hot
+matched	the cup in the sun gets	warm	warm	warm	warm
+matched	is the number 0 greater than 9	no	no	no	no
+matched	is the number 1 greater than 7	no	no	no	no
+matched	is the number 2 greater than 7	no	no	no	no
+matched	is the number 2 greater than 14	no	no	no	no
+matched	is the number 3 greater than 1	yes	no	yes	yes
+matched	is the number 3 greater than 6	no	no	no	no
+matched	is the number 3 greater than 7	no	no	no	no
+matched	is the number 3 greater than 10	no	no	no	no
+matched	is the number 4 greater than 0	yes	place	yes	yes
+matched	is the number 5 greater than 8	no	no	no	no
+matched	is the number 6 greater than 15	no	no	no	no
+matched	is the number 7 greater than 11	no	no	no	no
+matched	is the number 8 greater than 3	yes	food	yes	yes
+matched	is the number 8 greater than 4	yes	yes	yes	yes
+matched	is the number 9 greater than 10	no	no	yes	no
+matched	is the number 9 greater than 12	no	no	no	no
+matched	is the number 10 greater than 0	yes	yes	yes	yes
+matched	is the number 10 greater than 1	yes	yes	yes	yes
+matched	is the number 10 greater than 9	yes	no	there	yes
+matched	is the number 10 greater than 13	no	no	no	no
+matched	is the number 11 greater than 4	yes	yes	yes	yes
+matched	is the number 12 greater than 5	yes	yes	yes	yes
+matched	is the number 12 greater than 11	yes	no	yes	yes
+matched	is the number 13 greater than 8	yes	yes	there	yes
+matched	is the number 14 greater than 5	yes	yes	yes	yes
+matched	is the number 14 greater than 6	yes	yes	yes	yes
+matched	is the number 14 greater than 10	yes	yes	yes	yes
+matched	is the number 15 greater than 2	yes	yes	yes	yes
+matched	is the number 15 greater than 10	yes	no	yes	yes
+matched	which city is the capital of france	paris	paris	paris	paris
+matched	which city is the capital of italy	rome	tokyo	rome	rome
+matched	which city is the capital of japan	tokyo	tokyo	tokyo	tokyo
+matched	which city is the capital of china	beijing	beijing	beijing	beijing
+matched	which city is the capital of germany	berlin	berlin	berlin	berlin
+matched	which city is the capital of spain	madrid	london	madrid	madrid
+matched	which city is the capital of england	london	london	london	london
+matched	which city is the capital of canada	ottawa	ottawa	ottawa	ottawa
+matched	which city is the capital of india	new delhi	new delhi	new delhi	new delhi
+matched	which city is the capital of egypt	cairo	cairo	cairo	cairo
+matched	which city is the capital of greece	athens	athens	athens	athens
+matched	which city is the capital of portugal	lisbon	lisbon	lisbon	lisbon
+matched	which city is the capital of ireland	dublin	dublin	dublin	dublin
+matched	which city is the capital of australia	canberra	canberra	canberra	canberra
+matched	which city is the capital of mexico	mexico city	mexico city	mexico city	mexico city
+matched	which city is the capital of brazil	brasilia	brasilia	brasilia	brasilia
+matched	which color is the grass	green	green	green	green
+matched	which color is the snow	white	white	white	white
+matched	which color is the sky	blue	blue	blue	blue
+matched	which color is the coal	black	black	black	black
+matched	which color is the milk	white	white	white	white
+matched	which color is the banana	yellow	yellow	yellow	yellow
+matched	which color is the sun	yellow	yellow	yellow	yellow
+matched	which color is the leaf	green	green	green	green
+matched	which color is the strawberry	red	red	red	red
+matched	which color is the ocean	blue	blue	blue	blue
+matched	which color is the cloud	white	white	white	white
+matched	which color is the lemon	yellow	yellow	yellow	yellow
+matched	which color is the carrot	orange	orange	orange	orange
+matched	which color is the blood	red	red	red	red
+matched	which color is the ice	white	good	green	white
+matched	which color is the fire	orange	orange	orange	orange
+matched	well what do plants need	water and light	water and light	water and light	water and light
+matched	well what do we breathe	air	air	air	air
+matched	well what do we drink	water	water	water	water
+matched	well what do bees make	honey	honey	honey	honey
+matched	well where do fish live	in water	in water	in water	in water
+matched	well why do we sleep	to rest	to rest	to rest	to rest
+matched	well what melts in heat	ice	ice	ice	ice
+matched	well why use an umbrella	to stay dry	to stay dry	to stay dry	to stay dry
+matched	well what do we need to see	light	light	light	light
+matched	well what planet do we live on	earth	earth	earth	earth
+matched	well what gives us light	the sun	the sun	the sun	the sun
+matched	well what freezes into ice	water	water	water	water
+matched	well what comes after night	day	day	day	day
+matched	well what falls from clouds	rain	rain	rain	rain
+matched	well what do we use to hear	ears	ears	ears	ears
+matched	well what do we use to see	eyes	eyes	eyes	eyes
+matched	well what do we use to smell	nose	nose	nose	nose
+matched	well hello	hello there	hello there	hello there	hello there
+matched	well hi	hi there	hello there	hello there	hello there
+matched	well good morning	good morning	good morning	good morning	good morning
+matched	well how are you	i am fine	i am fine	i am fine	i am fine
+matched	well how do you feel	i am fine	i am fine	i am fine	i am fine
+matched	well who are you	i am a model	i am a model	i am a model	i am a model
+matched	well what is your name	shortcut lm	shortcut lm	shortcut lm	shortcut lm
+matched	well thank you	you are welcome	you are welcome	you are welcome	you are welcome
+matched	well good night	sleep well	sleep well	sleep well	sleep well
+matched	well bye	good bye	good bye	good bye	good bye
+matched	well what do you like	i like books	i like books	i like books	i like books
+matched	well can you help me	yes i can	yes i can	yes i can	yes i can
+matched	well what is my name	i do not know	i do not know	i do not know	i do not know
+matched	well what is tomorrow like	i do not know	i do not know	i do not know	i do not know
+matched	well where am i	i do not know	i do not know	i do not know	i do not know
+matched	well i am sad	i am sorry	i am sorry	i am sorry	i am sorry
+matched	well i am happy	that is good	that is good	that is good	that is good
+matched	well i am hungry	eat some food	eat some food	eat some food	eat some food
+matched	well i am thirsty	drink some water	drink some water	drink some water	drink some water
+matched	well i am tired	get some rest	get some rest	get some rest	get some rest
+matched	sam has a pink toy what color is it	pink	pink	pink	pink
+matched	sam has a brown toy what color is it	brown	brown	brown	brown
+matched	tom has a blue toy what color is it	blue	blue	blue	blue
+matched	tom has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	tom has a pink toy what color is it	pink	pink	pink	pink
+matched	mia has a red toy what color is it	red	red	red	red
+matched	mia has a blue toy what color is it	blue	blue	blue	blue
+matched	mia has a green toy what color is it	green	green	green	green
+matched	mia has a yellow toy what color is it	yellow	red	yellow	yellow
+matched	mia has a black toy what color is it	black	black	black	black
+matched	mia has a pink toy what color is it	pink	pink	pink	pink
+matched	ben has a blue toy what color is it	blue	blue	blue	blue
+matched	ben has a pink toy what color is it	pink	pink	pink	pink
+matched	ana has a red toy what color is it	red	red	red	red
+matched	ana has a blue toy what color is it	blue	blue	blue	blue
+matched	ana has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	ana has a black toy what color is it	black	black	black	black
+matched	ana has a pink toy what color is it	pink	pink	pink	pink
+matched	joe has a blue toy what color is it	blue	blue	blue	blue
+matched	joe has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	joe has a white toy what color is it	white	white	white	white
+matched	joe has a pink toy what color is it	pink	pink	pink	pink
+matched	sue has a blue toy what color is it	blue	blue	blue	blue
+matched	sue has a green toy what color is it	green	green	green	green
+matched	sue has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	sue has a white toy what color is it	white	white	white	white
+matched	bob has a green toy what color is it	green	green	green	green
+matched	bob has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	bob has a white toy what color is it	white	white	white	white
+matched	bob has a brown toy what color is it	brown	brown	brown	brown
+matched	kim has a blue toy what color is it	blue	blue	blue	blue
+matched	kim has a green toy what color is it	green	green	green	green
+matched	kim has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	kim has a black toy what color is it	black	black	black	black
+matched	kim has a white toy what color is it	white	white	white	white
+matched	lily has a blue toy what color is it	blue	blue	blue	blue
+matched	lily has a yellow toy what color is it	yellow	yellow	yellow	yellow
+matched	lily has a black toy what color is it	black	black	black	black
+matched	lily has a white toy what color is it	white	white	white	white
+matched	lily has a pink toy what color is it	pink	pink	pink	pink
+matched	max has a black toy what color is it	black	black	black	black
+matched	max has a brown toy what color is it	brown	brown	brown	brown
+matched	rose has a blue toy what color is it	blue	blue	blue	blue
+matched	rose has a white toy what color is it	white	white	white	white
+matched	now the cat eats	it eats	it eats	it eats	it eats
+matched	now the cat drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the cat plays	it plays	it plays	it plays	it plays
+matched	now the cat walks	it walks	it walks	it walks	it walks
+matched	now the cat jumps	it jumps	it jumps	it jumps	it jumps
+matched	now the cat sings	it sings	it sings	it sings	it sings
+matched	now the dog runs	it runs	it runs	it runs	it runs
+matched	now the dog eats	it eats	it eats	it eats	it eats
+matched	now the dog drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the dog plays	it plays	it plays	it plays	it plays
+matched	now the dog sings	it sings	it sings	it sings	it sings
+matched	now the boy runs	it runs	it runs	it runs	it runs
+matched	now the boy walks	it walks	it walks	it walks	it walks
+matched	now the boy reads	it reads	it reads	it reads	it reads
+matched	now the boy sits	it sits	it sits	it sits	it sits
+matched	now the boy sings	it sings	it sings	it sings	it sings
+matched	now the girl runs	it runs	it runs	it runs	it runs
+matched	now the girl sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+matched	now the girl eats	it eats	it eats	it eats	it eats
+matched	now the girl plays	it plays	it plays	it plays	it plays
+matched	now the girl walks	it walks	it walks	it walks	it walks
+matched	now the girl sits	it sits	it sits	it sits	it sits
+matched	now the girl sings	it sings	it sings	it sings	it sings
+matched	now the bird walks	it walks	it walks	it walks	it walks
+matched	now the bird jumps	it jumps	it jumps	it jumps	it jumps
+matched	now the bird reads	it reads	it reads	it reads	it reads
+matched	now the child runs	it runs	it runs	it runs	it runs
+matched	now the child drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the child jumps	it jumps	it jumps	it jumps	it jumps
+matched	now the child sings	it sings	it sings	it sings	it sings
+matched	now the man eats	it eats	it eats	it eats	it eats
+matched	now the woman eats	it eats	it eats	it eats	it eats
+matched	now the woman walks	it walks	it walks	it walks	it walks
+matched	now the woman reads	it reads	it reads	it reads	it reads
+matched	now the woman sings	it sings	it sings	it sings	it sings
+matched	now the rabbit runs	it runs	it runs	it runs	it runs
+matched	now the rabbit sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+matched	now the rabbit drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the rabbit walks	it walks	it walks	it walks	it walks
+matched	now the rabbit sings	it sings	it sings	it sings	it sings
+matched	now the horse eats	it eats	it eats	it eats	it eats
+matched	now the horse drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the horse plays	it plays	it plays	it plays	it plays
+matched	now the horse walks	it walks	it walks	it walks	it walks
+matched	now the horse sings	it sings	it sings	it sings	it sings
+matched	now the bear plays	it plays	it plays	it plays	it plays
+matched	now the bear walks	it walks	it walks	it walks	it walks
+matched	now the bear sings	it sings	it sings	it sings	it sings
+matched	now the mouse drinks	it drinks	it drinks	it drinks	it drinks
+matched	now the mouse walks	it walks	it walks	it walks	it walks
+matched	now the mouse reads	it reads	it reads	it reads	it reads
+matched	now the mouse sings	it sings	it sings	it sings	it sings
+transfer	name the capital city of france	paris	paris	paris	paris
+transfer	what country has the capital paris	france	france	france	france
+transfer	name the capital city of italy	rome	rome	rome	rome
+transfer	what country has the capital rome	italy	italy	italy	italy
+transfer	name the capital city of japan	tokyo	tokyo	tokyo	tokyo
+transfer	what country has the capital tokyo	japan	japan	japan	japan
+transfer	name the capital city of germany	berlin	berlin	berlin	berlin
+transfer	what country has the capital berlin	germany	germany	germany	germany
+transfer	name the capital city of spain	madrid	madrid	madrid	madrid
+transfer	what country has the capital madrid	spain	italy	spain	spain
+transfer	name the capital city of canada	ottawa	ottawa	ottawa	ottawa
+transfer	what country has the capital ottawa	canada	canada	canada	canada
+transfer	book is red hat is green what color is book	red	green	green	yellow
+transfer	book is red hat is green what color is hat	green	green	green	yellow
+transfer	book is green hat is white what color is book	green	white	green	green
+transfer	book is green hat is white what color is hat	white	white	green	green
+transfer	book is blue hat is red what color is book	blue	red	red	blue
+transfer	book is blue hat is red what color is hat	red	yellow	black	blue
+transfer	book is white hat is yellow what color is book	white	green	yellow	yellow
+transfer	book is white hat is yellow what color is hat	yellow	green	yellow	yellow
+transfer	book is yellow hat is black what color is book	yellow	blue	blue	blue
+transfer	book is yellow hat is black what color is hat	black	yellow	blue	blue
+transfer	book is black hat is blue what color is book	black	blue	blue	blue
+transfer	book is black hat is blue what color is hat	blue	blue	blue	blue
+transfer	which number is greater 3 or 7	7	7	7	7
+transfer	i have 3 and get 7 more how many	10	hello 7	6	10
+transfer	which number is greater 6 or 4	6	6	6	6
+transfer	i have 6 and get 4 more how many	10	i i do not know	10	10
+transfer	which number is greater 2 or 9	9	9	9	9
+transfer	i have 2 and get 9 more how many	11	hello 7	11	11
+transfer	which number is greater 3 or 1	3	3	3	3
+transfer	i have 3 and get 1 more how many	4	i do not know	2	4
+transfer	which number is greater 10 or 14	14	26	10	12
+transfer	i have 10 and get 14 more how many	24	toy	8	10
+transfer	which number is greater 13 or 11	13	26	11	11
+transfer	i have 13 and get 11 more how many	24	fine	12	22
+transfer	what word has the opposite meaning of cold	hot	hot	hot	hot
+transfer	what word has the opposite meaning of happy	sad	sad	sad	sad
+transfer	what word has the opposite meaning of light	dark	dark	dark	dark
+transfer	what word has the opposite meaning of down	up	up	up	up
+transfer	what word has the opposite meaning of big	small	small	small	small
+transfer	what word has the opposite meaning of clean	dirty	dirty	dirty	dirty
+transfer	replace the subject with it the cat runs	it runs	it runs	it plays	hello there
+transfer	replace the subject with it the cow eats	it eats	it runs	i do not know	hello there
+transfer	replace the subject with it the sheep sleeps	it sleeps	it hard	i i do not know	hello there
+transfer	replace the subject with it the lion drinks	it drinks	drinks	i do not know	i do not know
+transfer	replace the subject with it the mouse walks	it walks	it walks	i i do not know	drinks
+transfer	replace the subject with it the dog sits	it sits	it sits	it an	hello runs
+transfer	hi how are you today	i am fine	i am fine	i am fine	i am fine
+transfer	thanks for helping	you are welcome	am no	fine	you are welcome
+transfer	i need a drink	drink some water	animal	hello there	do not know
+transfer	i would like to sleep	sleep well	woof	do not open	do am sorry
+transfer	do you have a name	shortcut lm	i like books	walks	i
+transfer	who am i	i do not know	i do not know	i do not know	i do not know
+transfer	will a shirt outside in rain get wet	yes	24	wet	do
+transfer	can you see without any light	no	canada	22	22
+transfer	what puts out a fire	water	22	city	in
+transfer	can an animal breathe without air	no	india	not wet	flower
+transfer	is water a kind of animal	no	9	6	can
+transfer	will an ice cube melt in the sun	yes	ground	warm	2
+fast	capital city for italy please	rome	hello	ireland	rome
+fast	rome is in what country	italy	you	italy	italy
+fast	capital city for japan please	tokyo	15	eat some	vehicle
+fast	tokyo is in what country	japan	are	japan	japan
+fast	capital city for canada please	ottawa	animal	6	6
+fast	ottawa is in what country	canada	am	canada	canada
+fast	capital city for france please	paris	shortcut	star	paris
+fast	paris is in what country	france	lm	france	france
+fast	capital city for germany please	berlin	get	gas	insect
+fast	berlin is in what country	germany	sleep	germany	germany
+fast	capital city for brazil please	brasilia	cold	england	brasilia
+fast	brasilia is in what country	brazil	are	brazil	brazil
+fast	there is a red boat tell me its color	red	red	red	red
+fast	tom has one red bike what is its color	red	yellow	yellow	red
+fast	there is a blue boat tell me its color	blue	blue	blue	blue
+fast	tom has one blue bike what is its color	blue	blue	yellow	red
+fast	there is a yellow boat tell me its color	yellow	yellow	yellow	yellow
+fast	tom has one yellow bike what is its color	yellow	yellow	yellow	red
+fast	there is a green boat tell me its color	green	green	green	green
+fast	tom has one green bike what is its color	green	yellow	yellow	red
+fast	there is a black boat tell me its color	black	black	black	black
+fast	tom has one black bike what is its color	black	blue	18	red
+fast	there is a white boat tell me its color	white	white	white	white
+fast	tom has one white bike what is its color	white	yellow	yellow	nose
+fast	does 7 count as greater than 4	yes	yes	yes	yes
+fast	please add up 7 and 4	11	11	9	11
+fast	does 3 count as greater than 6	no	yes	no	yes
+fast	please add up 3 and 6	9	6	9	9
+fast	does 10 count as greater than 2	yes	yes	yes	yes
+fast	please add up 10 and 2	12	10	10	12
+fast	does 8 count as greater than 9	no	no	no	no
+fast	please add up 8 and 9	17	17	17	17
+fast	does 4 count as greater than 1	yes	yes	yes	yes
+fast	please add up 4 and 1	5	full	dry	5
+fast	does 2 count as greater than 11	no	no	no	no
+fast	please add up 2 and 11	13	place	21	13
+fast	what group is a cow in	animal	no	food	animal
+fast	what group is a fish in	animal	animal	animal	animal
+fast	what group is a green in	color	new	no	color
+fast	what group is a cheese in	food	food	food	food
+fast	what group is a doll in	toy	toy	food	body
+fast	what group is a nose in	body part	out	body	body part
+fast	hi how do you feel today	i am fine	i am fine	i am fine	i am fine
+fast	many thanks to you	you are welcome	down	you are welcome	lm
+fast	tell me your name please	shortcut lm	shortcut lm	shortcut lm	shortcut lm
+fast	i feel hungry now	eat some food	know	eat some food	eat some food
+fast	a ball left in rain gets	wet	wet	wet	wet
+fast	when the hat is in snow it gets	cold	cold	cold	cold
+new	hey there pal	hello there	hello there	hello there	hello there
+new	hey my good friend	hello there	that is good	that is good	hello there
+new	hey from here	hello there	i do not know	i do not know	i do not know
+new	hey little model	hello there	hello there	i do not know	hello there
+new	yo there pal	hello there	hello there	hello there	hello there
+new	yo my good friend	hello there	that is good	that is good	model
+new	yo from here	hello there	i do not know	i do not know	i do not know
+new	yo little model	hello there	hello there	i do not know	hello there
+new	sup there pal	hello there	hello there	hello there	hello there
+new	sup my good friend	hello there	that is good	that is good	hello there
+new	sup from here	hello there	i do not know	i do not know	i do not know
+new	sup little model	hello there	hello there	i do not know	hello there
+new	heyyy there pal	hello there	hello there	hello there	hello there
+new	heyyy my good friend	hello there	that is good	that is good	hello there
+new	heyyy from here	hello there	i do not know	i do not know	hello
+new	heyyy little model	hello there	hello there	i do not know	hello there
+new	hii there pal	hello there	hello there	hello there	hello there
+new	hii my good friend	hello there	that is good	that is good	hello there
+new	hii from here	hello there	i do not know	i do not know	hello
+new	hii little model	hello there	hello there	i do not know	hello there
+new	howdy there pal	hello there	hello there	hello there	hello there
+new	howdy my good friend	hello there	model	that is good	hello there
+new	howdy from here	hello there	i do not know	i do not know	i do not know
+new	howdy little model	hello there	hello there	i do not know	hello there
+new	hello there pal	hello there	hello there	hello there	hello there
+new	hello my good friend	hello there	that is good	that is good	hello there
+new	hello from here	hello there	i do not know	i do not know	hello
+new	hello little model	hello there	hello there	hello there	hello there
+new	there is one yellow book what colour is this	yellow	yellow	blue	rain
+new	there is one yellow hat what colour is this	yellow	yellow	yellow	rain
+new	there is one yellow car what colour is this	yellow	blue	yellow	blue
+new	there is one yellow house what colour is this	yellow	blue	blue	rain
+new	there is one red book what colour is this	red	yellow	rain	nose
+new	there is one red hat what colour is this	red	yellow	rain	red
+new	there is one red car what colour is this	red	black	blue	red
+new	there is one red house what colour is this	red	black	eyes	eyes
+new	there is one brown book what colour is this	brown	drink	brown	rain
+new	there is one brown hat what colour is this	brown	pink	drink	eyes
+new	there is one brown car what colour is this	brown	drink	soft	rain
+new	there is one brown house what colour is this	brown	china	brown	eyes
+new	there is one pink book what colour is this	pink	drink	pink	rain
+new	there is one pink hat what colour is this	pink	pink	drink	rain
+new	there is one pink car what colour is this	pink	drink	pink	eyes
+new	there is one pink house what colour is this	pink	drink	pink	eyes
+new	there is one green book what colour is this	green	yellow	green	rain
+new	there is one green hat what colour is this	green	yellow	city	rain
+new	there is one green car what colour is this	green	blue	blue	blue
+new	there is one green house what colour is this	green	blue	blue	rain
+new	there is one white book what colour is this	white	yellow	yellow	rain
+new	there is one white hat what colour is this	white	yellow	blue	rain
+new	there is one white car what colour is this	white	blue	blue	rain
+new	there is one white house what colour is this	white	black	blue	rain
+new	there is one black book what colour is this	black	black	beijing	rain
+new	there is one black hat what colour is this	black	blue	beijing	rain
+new	there is one black car what colour is this	black	blue	rain	ears
+new	there is one black house what colour is this	black	black	beijing	3
+new	there is one blue book what colour is this	blue	blue	rain	rain
+new	there is one blue hat what colour is this	blue	blue	rain	blue
+new	there is one blue car what colour is this	blue	blue	rain	rain
+new	there is one blue house what colour is this	blue	black	blue	rain
+new	whats your name today	shortcut lm	shortcut lm	shortcut lm	shortcut lm
+new	hello how r u doing	i am fine	i am fine	i am fine	i am fine
+new	many thx	you are welcome	shortcut lm	you are welcome	well
+new	do u know my name	i do not know	i do not know	i do not know	i do not know
+new	im feeling hungry	eat some food	eat some food	eat some food	i do not know
+new	hru today	i am fine	i am fine	i am fine	i am fine
+new	how r u my friend	i am fine	i i i hello there	i am fine	i i do not know
+new	whats the capital of italy please	rome	rome	rome	rome
+new	what colour is the grass today	green	green	green	green
+new	tell me the capital city of japan now	tokyo	tokyo	tokyo	tokyo
+exploratory	hi		hi there	hi there	hi there
+exploratory	yo		hello there	hello there	hello there
+exploratory	whats up		hello there	hello there	hello there
+exploratory	hru		i am fine	i am fine	i am fine
+exploratory	hello world		hello there	hello there	hello there
+exploratory	idk		i do not know	i do not know	i do not know
+exploratory	why		am canberra	i do not know	i do not know
+exploratory	what		color	i do not know	i do not know
+exploratory	apple		a	sorry	morning
+exploratory	cat		animal	animal	animal
+exploratory	crazy		i do not know	i do not know	i do not know
+exploratory	bro		hello there	hello there	hello there
+exploratory	do you speak english		i do not know	i do not know	i do not know
+exploratory	what can you do		i can help	i can help	i can help
+exploratory	joke		why did the chicken cross the road	why did the chicken cross the road	why did the chicken cross the road
+exploratory	what is my name		i do not know	i do not know	i do not know
+exploratory	what is your name		shortcut lm	shortcut lm	shortcut lm
+exploratory	what is the capital of france		paris	paris	paris
+exploratory	what is 2 plus 2		4	4	4
+exploratory	i love you		that is good	that is good	that is good
+exploratory	🦊		i do not know	i do not know	i do not know
+exploratory	unseenwords		i do not know	i do not know	i do not know
+exploratory	qzxvpl		i do not know	i do not know	i do not know
+exploratory	你好		i do not know	i do not know	i do not know
+exploratory	?!?!		i do not know	i do not know	i do not know
+exploratory	heyyyy		hello there	hello there	hello there
+exploratory	helo		hello there	hello there	hello there
+exploratory	sup		hello there	hello there	hello there
+exploratory	thank you		you are welcome	you are welcome	you are welcome

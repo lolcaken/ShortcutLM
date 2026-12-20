@@ -1,0 +1,7 @@
+matched 352 {'NanoV4': 279, 'MicroV4': 257, 'ExperimentalV4': 286}
+transfer 60 {'NanoV4': 28, 'MicroV4': 29, 'ExperimentalV4': 33}
+fast 48 {'NanoV4': 20, 'MicroV4': 29, 'ExperimentalV4': 34}
+new 70 {'NanoV4': 24, 'MicroV4': 32, 'ExperimentalV4': 24}
+NanoV4 314 {'prompt': 'hello', 'answer': 'hello there', 'steps': 437, 'max_error': 3.401467552066606e-09}
+MicroV4 428 {'prompt': 'hello', 'answer': 'hello there', 'steps': 649, 'max_error': 7.83034082019185e-09}
+ExperimentalV4 599 {'prompt': 'hello', 'answer': 'hello there', 'steps': 967, 'max_error': 4.656929064594806e-09}

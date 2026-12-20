@@ -1,0 +1,113 @@
+{
+  "static": 599,
+  "bounds": [
+    8,
+    150,
+    398
+  ],
+  "cases": [
+    {
+      "prompt": "hello",
+      "answer": "hello there",
+      "steps": 967,
+      "max_error": 5.335902386605085e-09
+    },
+    {
+      "prompt": "yo",
+      "answer": "hello there",
+      "steps": 967,
+      "max_error": 5.0929855888171005e-09
+    },
+    {
+      "prompt": "hru",
+      "answer": "i am fine",
+      "steps": 1417,
+      "max_error": 6.146098741055539e-09
+    },
+    {
+      "prompt": "what is the capital of france",
+      "answer": "paris",
+      "steps": 1934,
+      "max_error": 7.986848515884049e-09
+    },
+    {
+      "prompt": "how r u",
+      "answer": "i am fine",
+      "steps": 1979,
+      "max_error": 9.222546282217081e-09
+    },
+    {
+      "prompt": "what color is grass",
+      "answer": "green",
+      "steps": 1372,
+      "max_error": 8.657529804168007e-09
+    },
+    {
+      "prompt": "what is your name",
+      "answer": "shortcut lm",
+      "steps": 1810,
+      "max_error": 7.463391682449583e-09
+    },
+    {
+      "prompt": "thank you",
+      "answer": "you are welcome",
+      "steps": 1704,
+      "max_error": 5.918675327620804e-09
+    },
+    {
+      "prompt": "xyzzy",
+      "answer": "i do not know",
+      "steps": 1874,
+      "max_error": 5.255458290776005e-09
+    },
+    {
+      "prompt": "\ud83e\udd72",
+      "answer": "i do not know",
+      "steps": 1870,
+      "max_error": 6.685958453545027e-09
+    },
+    {
+      "prompt": "!!!",
+      "answer": "i do not know",
+      "steps": 1866,
+      "max_error": 6.685958453545027e-09
+    },
+    {
+      "prompt": "\u4f60\u597d",
+      "answer": "i do not know",
+      "steps": 1870,
+      "max_error": 6.685958453545027e-09
+    },
+    {
+      "prompt": "im hungry",
+      "answer": "eat some food",
+      "steps": 1707,
+      "max_error": 6.151779530227941e-09
+    },
+    {
+      "prompt": "give me a joke",
+      "answer": "why did the chicken cross the road",
+      "steps": 4072,
+      "max_error": 1.1230881113988289e-08
+    },
+    {
+      "prompt": "hey friend",
+      "answer": "hello there",
+      "steps": 1248,
+      "max_error": 5.620922394200534e-09
+    },
+    {
+      "prompt": "what is a cat",
+      "answer": "animal",
+      "steps": 1357,
+      "max_error": 4.85737317035273e-09
+    },
+    {
+      "prompt": "hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello hello ",
+      "answer": "hi hello",
+      "steps": 7361,
+      "max_error": 1.5984106482846983e-08
+    }
+  ],
+  "bytes": 21464075
+}
