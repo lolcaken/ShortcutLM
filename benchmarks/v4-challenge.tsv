@@ -1,0 +1,2001 @@
+group	prompt	expected	NanoFast	MicroFast	ExperimentalFast	NanoV4	MicroV4	ExperimentalV4
+sums	can you add 10 to 2	12	10	10	10	26	2	animal
+sums	can you add 6 to 9	15	15	7	15	7	16	7
+sums	can you add 8 to 10	18	18	18	18	10	10	10
+sums	can you add 9 to 3	12	color	toy	8	7	black	7
+sums	can you add 8 to 9	17	15	17	17	9	21	9
+sums	can you add 6 to 0	6	6	6	7	early	fast	animal
+sums	can you add 4 to 2	6	long	in	short	early	2	day
+sums	can you add 3 to 15	18	15	14	18	7	up	19
+sums	can you add 13 to 0	13	7	8	food	27	3	no
+sums	can you add 14 to 5	19	11	19	19	6	21	15
+sums	can you add 11 to 11	22	toy	22	6	22	10	6
+sums	can you add 7 to 4	11	11	11	15	11	15	yes
+sums	can you add 10 to 0	10	10	color	6	26	early	animal
+sums	can you add 1 to 15	16	15	hot	16	8	small	17
+sums	can you add 3 to 4	7	animal	hard	7	dark	15	dark
+sums	can you add 13 to 15	28	23	24	12	solid	open	28
+sums	can you add 7 to 15	22	30	22	6	24	26	22
+sums	can you add 8 to 5	13	7	9	9	7	body	food
+sums	can you add 11 to 8	19	19	11	19	7	19	10
+sums	can you add 9 to 12	21	place	13	17	8	24	8
+sums	can you add 12 to 13	25	7	25	25	22	29	25
+sums	can you add 0 to 6	6	6	6	7	6	animal	animal
+sums	can you add 6 to 3	9	8	9	7	7	15	no
+sums	can you add 12 to 3	15	6	6	15	23	15	15
+sums	can you add 12 to 14	26	6	26	26	star	26	26
+sums	can you add 5 to 3	8	no	8	7	dark	far	7
+sums	can you add 12 to 5	17	15	17	17	7	17	17
+sums	can you add 4 to 14	18	10	14	18	6	big	6
+sums	can you add 4 to 5	9	8	13	7	yes	down	food
+sums	can you add 15 to 6	21	19	7	9	6	19	13
+sums	can you add 8 to 6	14	16	6	6	6	14	6
+sums	can you add 1 to 1	2	2	2	on	less	3	warm
+sums	can you add 0 to 10	10	10	color	7	10	color	color
+sums	can you add 14 to 0	14	6	14	14	22	2	animal
+sums	can you add 15 to 3	18	15	6	14	23	beijing	15
+sums	can you add 14 to 2	16	6	hot	14	22	2	no
+sums	can you add 1 to 14	15	6	cold	15	6	small	6
+sums	can you add 12 to 9	21	7	13	21	9	20	17
+sums	can you add 14 to 10	24	6	24	6	22	10	24
+sums	can you add 0 to 11	11	body	11	11	11	place	yes
+sums	can you add 0 to 5	5	5	5	1	less	new	1
+sums	can you add 14 to 15	29	23	dry	13	satellite	closed	slow
+sums	can you add 9 to 9	18	model	6	14	6	18	7
+sums	can you add 9 to 6	15	15	7	15	6	15	7
+sums	can you add 14 to 13	27	11	27	11	star	slow	23
+sums	can you add 8 to 12	20	14	20	20	8	8	20
+sums	can you add 3 to 2	5	first	5	3	less	3	dirty
+sums	can you add 4 to 7	11	8	11	7	11	19	yes
+sums	can you add 1 to 11	12	toy	12	10	11	color	7
+sums	can you add 13 to 8	21	15	9	21	9	20	8
+sums	can you add 7 to 5	12	10	12	7	11	6	place
+sums	can you add 5 to 11	16	8	16	14	6	14	15
+sums	can you add 3 to 7	10	12	6	7	7	18	yes
+sums	can you add 7 to 8	15	15	7	15	7	15	6
+sums	can you add 6 to 13	19	19	19	19	6	toy	7
+sums	can you add 15 to 4	19	15	15	19	10	19	cold
+sums	can you add 14 to 12	26	6	26	10	star	22	26
+sums	can you add 12 to 8	20	14	20	20	8	20	16
+sums	can you add 4 to 4	8	8	toy	9	no	16	no
+sums	can you add 15 to 11	26	22	26	27	star	10	22
+sums	can you add 5 to 7	12	12	12	10	11	18	place
+sums	can you add 2 to 0	2	2	3	warm	less	2	before
+sums	can you add 6 to 5	11	11	11	11	11	7	7
+sums	can you add 1 to 3	4	4	4	3	less	3	warm
+sums	can you add 12 to 7	19	15	19	15	7	19	cold
+sums	can you add 4 to 13	17	7	17	17	7	hot	25
+sums	can you add 14 to 1	15	6	hot	15	22	3	animal
+sums	can you add 0 to 0	0	0	1	1	off	0	clean
+sums	can you add 2 to 11	13	13	13	11	7	out	7
+sums	can you add 10 to 8	18	18	18	18	6	18	14
+sums	can you add 10 to 7	17	14	17	15	6	11	cold
+sums	can you add 7 to 11	18	20	18	14	6	10	6
+sums	can you add 8 to 13	21	7	9	17	7	toy	9
+sums	can you add 4 to 12	16	8	16	16	8	16	16
+sums	can you add 15 to 0	15	cold	cold	15	dark	3	yes
+sums	can you add 13 to 1	14	yes	14	14	22	3	yes
+sums	can you add 2 to 6	8	6	8	7	6	part	no
+sums	can you add 11 to 12	23	7	23	9	22	23	22
+sums	can you add 9 to 14	23	7	23	7	22	26	22
+sums	can you add 7 to 7	14	16	6	15	7	15	yes
+sums	can you add 8 to 4	12	6	8	8	12	16	no
+sums	can you add 12 to 10	22	6	6	6	22	6	22
+sums	can you add 8 to 2	10	8	6	6	10	2	animal
+sums	can you add 0 to 12	12	12	12	8	12	8	toy
+sums	can you add 10 to 1	11	10	10	place	26	empty	place
+sums	can you add 12 to 2	14	8	14	14	22	14	animal
+sums	can you add 4 to 8	12	8	8	9	8	20	no
+sums	can you add 3 to 3	6	first	in	yes	less	3	dark
+sums	can you add 13 to 10	23	7	7	7	22	10	22
+sums	can you add 4 to 15	19	15	brasilia	19	7	small	yes
+sums	can you add 0 to 4	4	4	4	1	more	0	0
+sums	can you add 0 to 2	2	4	2	warm	less	2	2
+sums	can you add 5 to 0	5	hard	1	5	less	3	late
+sums	can you add 7 to 1	8	6	no	7	7	cold	yes
+sums	can you add 15 to 1	16	cold	16	16	22	3	cold
+sums	can you add 7 to 12	19	15	19	15	7	14	10
+sums	can you add 10 to 6	16	14	6	14	6	18	8
+sums	can you add 5 to 10	15	7	15	15	6	18	15
+sums	can you add 7 to 0	7	animal	yes	7	less	cold	animal
+sums	can you add 2 to 4	6	old	first	bad	wet	part	day
+sums	can you add 0 to 8	8	8	8	9	8	no	no
+sums	can you add 7 to 3	10	8	10	7	11	19	yes
+sums	can you add 2 to 13	15	7	14	paris	7	night	7
+sums	can you add 11 to 9	20	are	10	20	6	20	13
+sums	can you add 6 to 7	13	8	9	7	7	7	9
+sums	can you add 6 to 4	10	6	10	6	6	14	6
+sums	can you add 13 to 11	24	8	22	24	star	6	24
+sums	can you add 11 to 15	26	23	26	26	22	wet	26
+sums	can you add 9 to 4	13	place	9	15	9	17	food
+sums	can you add 7 to 14	21	19	7	15	22	19	no
+sums	can you add 2 to 15	17	15	down	17	9	small	food
+sums	can you add 0 to 1	1	4	1	1	less	3	1
+sums	can you add 7 to 6	13	13	9	7	7	19	9
+sums	can you add 3 to 8	11	7	7	7	7	18	6
+sums	can you add 8 to 7	15	15	7	15	7	15	7
+sums	can you add 13 to 3	16	8	8	14	6	brasilia	15
+sums	can you add 10 to 5	15	7	7	15	6	19	15
+sums	can you add 12 to 1	13	6	12	13	29	2	toy
+sums	can you add 1 to 9	10	animal	12	7	6	color	yes
+sums	can you add 0 to 9	9	food	food	9	7	food	food
+sums	can you add 10 to 10	20	10	10	18	26	color	10
+sums	can you add 10 to 13	23	7	7	23	22	color	23
+sums	can you add 1 to 12	13	11	13	place	9	8	8
+sums	can you add 10 to 3	13	10	13	11	26	empty	7
+sums	can you add 6 to 2	8	6	8	6	10	part	no
+sums	can you add 9 to 11	20	up	12	20	6	10	8
+sums	can you add 6 to 15	21	15	17	13	24	small	9
+sums	can you add 8 to 0	8	8	8	8	clean	on	no
+sums	can you add 6 to 14	20	18	16	12	6	up	8
+sums	can you add 0 to 3	3	4	3	warm	less	3	3
+sums	can you add 6 to 10	16	14	16	6	10	6	16
+sums	can you add 12 to 15	27	23	27	11	star	wet	27
+sums	can you add 1 to 8	9	7	9	7	8	animal	no
+sums	can you add 1 to 10	11	color	color	place	10	place	7
+sums	can you add 11 to 10	21	11	13	21	26	11	13
+sums	can you add 2 to 14	16	6	hot	14	6	up	8
+sums	can you add 14 to 9	23	7	23	7	22	27	23
+sums	can you add 14 to 11	25	9	23	23	star	23	25
+sums	can you add 8 to 3	11	6	11	7	11	far	7
+sums	can you add 4 to 1	5	long	4	3	less	3	1
+sums	can you add 1 to 6	7	6	6	7	6	yes	animal
+sums	can you add 15 to 8	23	paris	7	9	22	26	6
+sums	can you add 3 to 10	13	6	13	11	11	color	7
+sums	can you add 13 to 7	20	18	8	21	7	18	13
+sums	can you add 2 to 8	10	6	6	7	6	up	animal
+sums	can you add 0 to 14	14	6	14	6	6	color	6
+sums	can you add 9 to 10	19	19	11	19	10	10	7
+sums	can you add 6 to 8	14	6	6	6	6	14	6
+sums	can you add 13 to 5	18	11	10	18	6	14	15
+sums	can you add 15 to 15	30	sad	day	30	star	left	22
+sums	can you add 9 to 13	22	place	6	6	22	22	24
+sums	can you add 13 to 4	17	15	9	15	9	17	down
+sums	can you add 6 to 1	7	6	6	7	26	cold	animal
+sums	can you add 12 to 12	24	6	8	8	24	24	24
+sums	can you add 10 to 9	19	11	11	19	6	big	19
+sums	can you add 1 to 0	1	0	1	1	less	3	0
+sums	can you add 10 to 15	25	7	25	7	24	place	25
+sums	can you add 10 to 11	21	13	13	19	26	place	9
+sums	can you add 11 to 3	14	toy	6	14	6	19	7
+sums	can you add 12 to 6	18	14	18	18	6	18	14
+sums	can you add 2 to 9	11	place	7	11	7	body	yes
+sums	can you add 0 to 7	7	9	7	7	7	yes	yes
+sums	can you add 10 to 14	24	6	24	22	22	color	24
+sums	can you add 3 to 1	4	2	4	3	less	3	3
+sums	can you add 11 to 5	16	6	16	16	6	16	15
+sums	can you add 11 to 7	18	20	10	18	6	18	11
+sums	can you add 2 to 10	12	10	12	color	26	color	10
+sums	can you add 4 to 3	7	8	hard	delhi	less	bad	dark
+sums	can you add 5 to 5	10	6	10	6	7	15	yes
+sums	can you add 14 to 8	22	6	6	6	22	20	6
+sums	can you add 11 to 13	24	animal	22	24	22	22	23
+sums	can you add 1 to 7	8	8	no	7	7	yes	yes
+sums	can you add 5 to 4	9	6	13	7	yes	white	yes
+sums	can you add 3 to 12	15	7	15	15	7	14	15
+sums	can you add 1 to 2	3	2	3	3	less	3	on
+sums	can you add 11 to 1	12	toy	12	10	26	3	11
+sums	can you add 7 to 10	17	15	17	15	11	6	15
+sums	can you add 9 to 7	16	14	16	17	7	15	9
+sums	can you add 15 to 13	28	closed	24	24	star	open	28
+sums	can you add 9 to 15	24	dark	24	8	24	wet	24
+sums	can you add 7 to 2	9	9	yes	7	11	brasilia	yes
+sums	can you add 3 to 14	17	6	17	15	6	small	16
+sums	can you add 1 to 4	5	4	5	3	more	last	warm
+sums	can you add 15 to 7	22	30	6	14	22	26	6
+sums	can you add 1 to 5	6	first	city	yes	closed	short	yes
+sums	can you add 3 to 13	16	10	16	16	6	hot	15
+sums	can you add 6 to 6	12	12	8	7	6	18	8
+sums	can you add 3 to 9	12	color	no	10	6	big	11
+sums	can you add 15 to 5	20	19	20	20	26	big	21
+sums	can you add 3 to 0	3	2	3	3	less	3	before
+sums	can you add 4 to 10	14	6	6	14	6	6	14
+sums	can you add 2 to 3	5	2	5	3	less	3	warm
+sums	can you add 14 to 6	20	18	8	20	6	18	8
+sums	can you add 10 to 4	14	10	6	14	6	14	14
+sums	can you add 5 to 9	14	cold	6	14	6	14	15
+sums	can you add 13 to 13	26	place	26	26	22	22	22
+sums	can you add 8 to 15	23	7	23	7	22	wet	23
+sums	can you add 9 to 8	17	15	17	17	9	21	9
+sums	can you add 4 to 6	10	8	10	11	6	18	6
+sums	can you add 0 to 15	15	15	15	15	23	small	7
+sums	can you add 15 to 12	27	paris	23	7	satellite	22	26
+sums	can you add 15 to 14	29	27	dry	25	star	closed	28
+sums	can you add 13 to 14	27	7	closed	27	star	26	26
+sums	can you add 8 to 1	9	8	8	9	7	3	food
+sums	can you add 3 to 11	14	toy	6	14	7	color	15
+sums	can you add 5 to 2	7	animal	yes	yes	closed	3	yes
+sums	can you add 15 to 9	24	like	22	8	22	wet	24
+sums	can you add 12 to 11	23	7	23	7	23	22	23
+sums	can you add 2 to 5	7	yes	short	yes	dark	out	yes
+sums	can you add 14 to 3	17	6	9	15	6	black	17
+sums	can you add 9 to 5	14	18	6	14	6	14	7
+sums	can you add 6 to 11	17	17	17	15	7	animal	17
+sums	can you add 2 to 7	9	9	food	7	7	17	yes
+sums	can you add 4 to 11	15	9	15	15	7	part	15
+sums	can you add 5 to 1	6	hard	city	animal	less	3	yes
+sums	can you add 15 to 10	25	7	23	7	22	place	8
+sums	can you add 12 to 0	12	6	12	12	more	2	no
+sums	can you add 15 to 2	17	15	down	17	22	3	down
+sums	can you add 14 to 14	28	10	24	26	star	28	28
+sums	can you add 3 to 6	9	6	9	7	6	18	no
+sums	can you add 2 to 1	3	2	3	3	less	3	warm
+sums	can you add 14 to 4	18	10	14	18	6	14	14
+sums	can you add 9 to 1	10	animal	10	7	6	far	yes
+sums	can you add 5 to 6	11	9	11	11	6	19	10
+sums	can you add 8 to 14	22	6	22	6	22	12	22
+sums	can you add 13 to 2	15	7	15	15	6	3	animal
+sums	can you add 3 to 5	8	animal	8	7	yes	big	7
+sums	can you add 11 to 0	11	color	11	11	26	3	place
+sums	can you add 0 to 13	13	body	toy	food	7	food	food
+sums	can you add 11 to 4	15	7	7	15	6	15	15
+sums	can you add 7 to 9	16	14	8	17	6	16	15
+sums	can you add 5 to 8	13	7	9	13	8	20	9
+sums	can you add 6 to 12	18	14	18	10	6	14	16
+sums	can you add 12 to 4	16	14	8	16	8	16	hot
+sums	can you add 11 to 2	13	12	13	11	10	3	yes
+sums	can you add 9 to 2	11	place	7	11	10	far	yes
+sums	can you add 11 to 6	17	17	9	15	6	19	13
+sums	can you add 2 to 12	14	10	14	14	6	14	6
+sums	can you add 1 to 13	14	color	14	14	6	yes	7
+sums	can you add 7 to 13	20	18	20	17	6	12	9
+sums	can you add 5 to 14	19	7	19	19	6	up	14
+sums	can you add 14 to 7	21	6	7	17	7	19	body
+sums	can you add 9 to 0	9	yes	food	9	yes	3	food
+sums	can you add 4 to 9	13	yes	9	15	7	big	food
+sums	can you add 5 to 12	17	7	17	17	9	16	17
+sums	can you add 13 to 12	25	7	25	25	satellite	24	24
+sums	can you add 13 to 9	22	there	6	6	6	26	6
+sums	can you add 11 to 14	25	7	23	23	22	11	light
+sums	can you add 8 to 11	19	19	19	19	7	color	10
+sums	can you add 10 to 12	22	10	22	6	22	6	22
+comparison	is 8 a smaller number than 8	no	no	no	yes	no	no	no
+comparison	is 0 a smaller number than 14	yes	yes	yes	yes	yes	no	no
+comparison	is 1 a smaller number than 8	yes	yes	yes	yes	no	no	animal
+comparison	is 12 a smaller number than 6	no	no	no	no	no	animal	yes
+comparison	is 15 a smaller number than 8	no	no	no	no	no	yes	animal
+comparison	is 2 a smaller number than 13	yes	yes	yes	yes	yes	no	no
+comparison	is 10 a smaller number than 4	no	animal	no	no	no	yes	yes
+comparison	is 9 a smaller number than 14	yes	animal	animal	yes	yes	no	animal
+comparison	is 0 a smaller number than 0	no	animal	no	no	no	yes	animal
+comparison	is 14 a smaller number than 15	yes	no	no	animal	yes	body	no
+comparison	is 7 a smaller number than 6	no	animal	food	food	no	no	yes
+comparison	is 4 a smaller number than 13	yes	yes	yes	yes	yes	no	no
+comparison	is 6 a smaller number than 6	no	animal	no	animal	no	no	yes
+comparison	is 3 a smaller number than 9	yes	yes	yes	yes	yes	no	no
+comparison	is 8 a smaller number than 1	no	animal	no	no	no	yes	yes
+comparison	is 13 a smaller number than 15	yes	no	no	animal	yes	food	no
+comparison	is 14 a smaller number than 14	no	no	no	no	yes	toy	animal
+comparison	is 6 a smaller number than 5	no	animal	food	animal	no	no	yes
+comparison	is 2 a smaller number than 15	yes	yes	yes	yes	yes	no	no
+comparison	is 3 a smaller number than 12	yes	yes	yes	yes	yes	hot	animal
+comparison	is 14 a smaller number than 9	no	no	no	no	no	yes	animal
+comparison	is 7 a smaller number than 10	yes	yes	yes	yes	yes	no	no
+comparison	is 6 a smaller number than 15	yes	yes	yes	yes	yes	down	no
+comparison	is 5 a smaller number than 7	yes	yes	yes	yes	no	no	animal
+comparison	is 4 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 5 a smaller number than 4	no	animal	no	no	no	no	yes
+comparison	is 0 a smaller number than 12	yes	yes	yes	yes	yes	no	animal
+comparison	is 6 a smaller number than 8	yes	yes	yes	yes	no	no	animal
+comparison	is 15 a smaller number than 6	no	no	no	no	no	food	place
+comparison	is 15 a smaller number than 1	no	no	no	no	no	no	yes
+comparison	is 9 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 6 a smaller number than 2	no	animal	no	no	no	no	yes
+comparison	is 9 a smaller number than 6	no	no	no	yes	no	no	yes
+comparison	is 3 a smaller number than 8	yes	yes	yes	yes	no	no	animal
+comparison	is 2 a smaller number than 11	yes	yes	yes	yes	yes	no	no
+comparison	is 3 a smaller number than 6	yes	yes	food	yes	animal	no	no
+comparison	is 4 a smaller number than 0	no	yes	no	no	no	animal	animal
+comparison	is 1 a smaller number than 13	yes	yes	yes	yes	yes	no	animal
+comparison	is 2 a smaller number than 3	yes	yes	no	yes	animal	no	food
+comparison	is 12 a smaller number than 11	no	no	no	no	yes	yes	yes
+comparison	is 1 a smaller number than 11	yes	yes	yes	yes	yes	no	no
+comparison	is 4 a smaller number than 7	yes	yes	yes	yes	no	no	yes
+comparison	is 12 a smaller number than 10	no	no	no	no	food	animal	no
+comparison	is 5 a smaller number than 14	yes	yes	yes	yes	yes	no	no
+comparison	is 13 a smaller number than 1	no	animal	no	no	no	yes	yes
+comparison	is 3 a smaller number than 0	no	animal	no	no	no	yes	yes
+comparison	is 4 a smaller number than 11	yes	yes	yes	yes	yes	hot	no
+comparison	is 5 a smaller number than 9	yes	yes	yes	yes	yes	no	animal
+comparison	is 11 a smaller number than 10	no	no	no	no	yes	no	no
+comparison	is 6 a smaller number than 7	yes	animal	yes	yes	no	no	yes
+comparison	is 5 a smaller number than 10	yes	yes	yes	yes	yes	no	animal
+comparison	is 7 a smaller number than 5	no	no	no	no	animal	no	yes
+comparison	is 4 a smaller number than 1	no	animal	no	no	no	animal	yes
+comparison	is 13 a smaller number than 14	yes	no	no	yes	yes	yes	yes
+comparison	is 12 a smaller number than 4	no	animal	no	no	no	yes	yes
+comparison	is 3 a smaller number than 4	yes	yes	no	yes	yes	no	animal
+comparison	is 2 a smaller number than 9	yes	yes	yes	yes	yes	no	animal
+comparison	is 10 a smaller number than 15	yes	animal	yes	yes	yes	food	no
+comparison	is 4 a smaller number than 4	no	yes	no	no	animal	no	yes
+comparison	is 12 a smaller number than 7	no	no	no	no	no	yes	yes
+comparison	is 7 a smaller number than 7	no	animal	no	no	no	no	no
+comparison	is 7 a smaller number than 13	yes	animal	yes	yes	yes	no	no
+comparison	is 10 a smaller number than 5	no	animal	no	no	no	yes	yes
+comparison	is 13 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 1 a smaller number than 4	yes	yes	yes	yes	yes	animal	yes
+comparison	is 9 a smaller number than 11	yes	yes	no	yes	yes	no	no
+comparison	is 11 a smaller number than 7	no	no	no	no	no	no	animal
+comparison	is 5 a smaller number than 1	no	animal	no	no	no	no	yes
+comparison	is 13 a smaller number than 0	no	animal	no	no	no	yes	yes
+comparison	is 5 a smaller number than 6	yes	animal	yes	yes	no	no	yes
+comparison	is 5 a smaller number than 11	yes	yes	yes	yes	yes	no	no
+comparison	is 1 a smaller number than 14	yes	yes	yes	yes	yes	no	no
+comparison	is 8 a smaller number than 14	yes	no	no	yes	yes	animal	no
+comparison	is 4 a smaller number than 8	yes	yes	yes	yes	no	no	no
+comparison	is 2 a smaller number than 0	no	yes	no	no	no	animal	animal
+comparison	is 15 a smaller number than 10	no	no	no	no	no	food	no
+comparison	is 7 a smaller number than 8	yes	animal	food	yes	no	food	no
+comparison	is 0 a smaller number than 7	yes	yes	yes	yes	no	no	yes
+comparison	is 5 a smaller number than 0	no	animal	no	no	no	animal	yes
+comparison	is 12 a smaller number than 9	no	no	no	no	no	yes	yes
+comparison	is 4 a smaller number than 14	yes	yes	yes	yes	yes	animal	no
+comparison	is 13 a smaller number than 4	no	animal	no	no	no	yes	yes
+comparison	is 1 a smaller number than 0	no	animal	food	no	no	yes	animal
+comparison	is 8 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 8 a smaller number than 5	no	no	no	no	yes	yes	yes
+comparison	is 9 a smaller number than 12	yes	animal	no	yes	yes	no	animal
+comparison	is 11 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 7 a smaller number than 14	yes	animal	yes	yes	yes	no	no
+comparison	is 10 a smaller number than 11	yes	animal	no	yes	yes	no	no
+comparison	is 0 a smaller number than 10	yes	yes	no	yes	yes	no	yes
+comparison	is 1 a smaller number than 5	yes	yes	yes	yes	yes	no	yes
+comparison	is 14 a smaller number than 13	no	no	no	no	yes	body	dark
+comparison	is 13 a smaller number than 3	no	animal	no	no	no	yes	yes
+comparison	is 7 a smaller number than 0	no	no	no	no	no	yes	yes
+comparison	is 6 a smaller number than 4	no	animal	no	no	no	animal	yes
+comparison	is 10 a smaller number than 10	no	animal	no	no	yes	no	toy
+comparison	is 0 a smaller number than 15	yes	yes	yes	yes	yes	animal	no
+comparison	is 11 a smaller number than 4	no	animal	no	no	no	yes	yes
+comparison	is 7 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 13 a smaller number than 7	no	no	no	no	no	food	animal
+comparison	is 14 a smaller number than 3	no	no	no	no	no	animal	yes
+comparison	is 10 a smaller number than 12	yes	animal	no	yes	yes	no	no
+comparison	is 4 a smaller number than 9	yes	yes	yes	yes	yes	no	no
+comparison	is 6 a smaller number than 0	no	animal	no	no	no	yes	animal
+comparison	is 2 a smaller number than 7	yes	yes	yes	yes	no	no	no
+comparison	is 0 a smaller number than 9	yes	yes	yes	yes	yes	animal	yes
+comparison	is 4 a smaller number than 2	no	yes	no	no	no	no	yes
+comparison	is 14 a smaller number than 12	no	no	no	no	yes	yes	yes
+comparison	is 3 a smaller number than 2	no	animal	no	food	no	no	yes
+comparison	is 0 a smaller number than 4	yes	yes	no	yes	yes	animal	yes
+comparison	is 10 a smaller number than 9	no	animal	no	no	no	toy	animal
+comparison	is 11 a smaller number than 8	no	animal	no	no	no	yes	animal
+comparison	is 12 a smaller number than 2	no	animal	no	no	no	yes	yes
+comparison	is 8 a smaller number than 13	yes	no	food	yes	yes	animal	no
+comparison	is 0 a smaller number than 5	yes	yes	food	yes	yes	animal	yes
+comparison	is 10 a smaller number than 8	no	animal	no	no	no	no	animal
+comparison	is 11 a smaller number than 14	yes	animal	no	yes	yes	no	no
+comparison	is 14 a smaller number than 4	no	no	no	no	no	yes	yes
+comparison	is 13 a smaller number than 6	no	no	no	no	no	food	yes
+comparison	is 7 a smaller number than 15	yes	animal	yes	yes	yes	no	no
+comparison	is 0 a smaller number than 6	yes	yes	yes	yes	yes	no	yes
+comparison	is 11 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 5 a smaller number than 3	no	animal	no	no	no	no	yes
+comparison	is 11 a smaller number than 9	no	no	no	no	no	no	no
+comparison	is 4 a smaller number than 6	yes	yes	food	yes	animal	no	animal
+comparison	is 1 a smaller number than 2	yes	yes	food	yes	no	food	yes
+comparison	is 7 a smaller number than 9	yes	animal	no	yes	no	yes	no
+comparison	is 8 a smaller number than 11	yes	yes	food	yes	yes	yes	no
+comparison	is 15 a smaller number than 2	no	no	no	no	no	food	yes
+comparison	is 3 a smaller number than 7	yes	yes	yes	yes	no	no	no
+comparison	is 12 a smaller number than 8	no	no	no	no	no	yes	yes
+comparison	is 1 a smaller number than 12	yes	yes	yes	yes	yes	no	animal
+comparison	is 2 a smaller number than 2	no	yes	no	no	no	no	no
+comparison	is 4 a smaller number than 12	yes	yes	yes	yes	yes	hot	no
+comparison	is 3 a smaller number than 11	yes	yes	yes	yes	yes	hot	no
+comparison	is 10 a smaller number than 1	no	animal	no	no	no	food	yes
+comparison	is 8 a smaller number than 9	yes	no	no	yes	no	yes	animal
+comparison	is 9 a smaller number than 13	yes	no	no	yes	yes	no	animal
+comparison	is 3 a smaller number than 1	no	animal	no	no	no	animal	yes
+comparison	is 9 a smaller number than 10	yes	animal	no	yes	yes	toy	animal
+comparison	is 11 a smaller number than 11	no	animal	no	no	yes	no	no
+comparison	is 9 a smaller number than 9	no	no	no	no	no	animal	animal
+comparison	is 12 a smaller number than 14	yes	animal	no	yes	yes	animal	animal
+comparison	is 0 a smaller number than 13	yes	yes	yes	yes	yes	no	animal
+comparison	is 3 a smaller number than 5	yes	yes	food	yes	yes	no	no
+comparison	is 9 a smaller number than 0	no	animal	no	no	no	yes	yes
+comparison	is 10 a smaller number than 6	no	animal	no	no	no	no	yes
+comparison	is 2 a smaller number than 4	yes	yes	no	yes	yes	no	animal
+comparison	is 11 a smaller number than 6	no	animal	no	no	no	no	yes
+comparison	is 6 a smaller number than 14	yes	yes	yes	yes	yes	big	no
+comparison	is 1 a smaller number than 9	yes	yes	yes	yes	yes	no	animal
+comparison	is 1 a smaller number than 10	yes	yes	yes	yes	yes	no	animal
+comparison	is 15 a smaller number than 15	no	no	no	no	yes	no	no
+comparison	is 12 a smaller number than 3	no	animal	no	no	no	yes	yes
+comparison	is 13 a smaller number than 5	no	no	no	no	no	yes	yes
+comparison	is 12 a smaller number than 0	no	animal	no	no	no	animal	yes
+comparison	is 3 a smaller number than 10	yes	yes	no	yes	yes	no	no
+comparison	is 9 a smaller number than 5	no	no	no	animal	yes	no	yes
+comparison	is 7 a smaller number than 11	yes	yes	yes	yes	yes	no	no
+comparison	is 9 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 11 a smaller number than 1	no	animal	no	no	no	food	yes
+comparison	is 10 a smaller number than 0	no	animal	no	no	no	animal	yes
+comparison	is 0 a smaller number than 11	yes	yes	yes	yes	yes	no	yes
+comparison	is 14 a smaller number than 7	no	no	no	no	no	food	place
+comparison	is 10 a smaller number than 13	yes	animal	no	yes	yes	no	animal
+comparison	is 8 a smaller number than 12	yes	no	no	yes	yes	no	no
+comparison	is 1 a smaller number than 7	yes	yes	yes	yes	no	no	animal
+comparison	is 2 a smaller number than 8	yes	yes	yes	yes	no	no	no
+comparison	is 3 a smaller number than 14	yes	yes	yes	yes	yes	no	no
+comparison	is 7 a smaller number than 3	no	animal	no	no	no	animal	no
+comparison	is 14 a smaller number than 8	no	no	no	no	no	yes	animal
+comparison	is 6 a smaller number than 13	yes	yes	yes	yes	yes	hot	no
+comparison	is 11 a smaller number than 5	no	no	no	no	no	food	no
+comparison	is 0 a smaller number than 8	yes	yes	yes	yes	no	no	animal
+comparison	is 15 a smaller number than 14	no	no	no	no	yes	food	place
+comparison	is 14 a smaller number than 5	no	no	no	no	no	yes	yes
+comparison	is 3 a smaller number than 15	yes	yes	yes	yes	yes	down	no
+comparison	is 6 a smaller number than 12	yes	yes	yes	yes	yes	hot	animal
+comparison	is 8 a smaller number than 7	no	no	no	yes	no	yes	yes
+comparison	is 6 a smaller number than 10	yes	yes	no	yes	yes	no	animal
+comparison	is 0 a smaller number than 2	yes	yes	food	yes	no	yes	yes
+comparison	is 10 a smaller number than 14	yes	animal	no	yes	yes	no	no
+comparison	is 15 a smaller number than 12	no	no	no	no	yes	yes	yes
+comparison	is 3 a smaller number than 3	no	animal	no	food	no	no	no
+comparison	is 6 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 4 a smaller number than 15	yes	yes	yes	yes	yes	yes	no
+comparison	is 8 a smaller number than 15	yes	no	yes	yes	yes	yes	no
+comparison	is 14 a smaller number than 0	no	animal	no	no	no	animal	yes
+comparison	is 8 a smaller number than 10	yes	yes	no	yes	yes	animal	no
+comparison	is 5 a smaller number than 15	yes	yes	yes	yes	yes	food	no
+comparison	is 15 a smaller number than 11	no	no	no	no	yes	food	animal
+comparison	is 9 a smaller number than 15	yes	animal	yes	yes	yes	food	no
+comparison	is 13 a smaller number than 12	no	no	no	no	yes	yes	yes
+comparison	is 14 a smaller number than 10	no	no	no	no	no	no	no
+comparison	is 10 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 7 a smaller number than 4	no	animal	no	no	animal	animal	yes
+comparison	is 7 a smaller number than 12	yes	animal	yes	yes	yes	no	no
+comparison	is 6 a smaller number than 1	no	animal	no	no	no	yes	yes
+comparison	is 9 a smaller number than 7	no	no	no	no	no	food	animal
+comparison	is 6 a smaller number than 11	yes	yes	yes	yes	yes	no	no
+comparison	is 15 a smaller number than 5	no	no	no	no	no	food	place
+comparison	is 14 a smaller number than 2	no	animal	no	no	no	food	yes
+comparison	is 2 a smaller number than 6	yes	yes	yes	yes	yes	no	no
+comparison	is 11 a smaller number than 12	yes	no	no	animal	yes	animal	no
+comparison	is 1 a smaller number than 15	yes	yes	yes	yes	yes	no	no
+comparison	is 4 a smaller number than 5	yes	yes	food	yes	animal	no	yes
+comparison	is 8 a smaller number than 0	no	animal	no	no	no	yes	animal
+comparison	is 11 a smaller number than 15	yes	animal	yes	yes	yes	food	animal
+comparison	is 2 a smaller number than 10	yes	yes	yes	yes	yes	no	no
+comparison	is 15 a smaller number than 7	no	no	no	no	no	no	animal
+comparison	is 15 a smaller number than 13	no	no	no	no	yes	food	color
+comparison	is 3 a smaller number than 13	yes	yes	yes	yes	yes	hot	no
+comparison	is 5 a smaller number than 13	yes	yes	yes	yes	yes	no	animal
+comparison	is 15 a smaller number than 4	no	no	no	no	no	yes	yes
+comparison	is 9 a smaller number than 1	no	animal	no	no	no	no	yes
+comparison	is 0 a smaller number than 1	yes	animal	food	yes	no	yes	yes
+comparison	is 12 a smaller number than 1	no	animal	no	no	no	yes	yes
+comparison	is 2 a smaller number than 12	yes	yes	yes	yes	yes	hot	animal
+comparison	is 15 a smaller number than 9	no	no	no	no	no	yes	no
+comparison	is 15 a smaller number than 3	no	no	no	no	no	no	yes
+comparison	is 9 a smaller number than 8	no	no	no	no	no	yes	yes
+comparison	is 2 a smaller number than 1	no	yes	no	no	no	no	yes
+comparison	is 14 a smaller number than 6	no	no	no	no	no	no	yes
+comparison	is 13 a smaller number than 13	no	no	no	no	yes	food	day
+comparison	is 5 a smaller number than 2	no	animal	no	no	no	no	yes
+comparison	is 1 a smaller number than 3	yes	animal	food	yes	animal	animal	yes
+comparison	is 12 a smaller number than 15	yes	animal	yes	yes	yes	yes	no
+comparison	is 2 a smaller number than 5	yes	yes	food	yes	yes	no	yes
+comparison	is 11 a smaller number than 0	no	animal	no	no	no	yes	yes
+comparison	is 6 a smaller number than 9	yes	yes	yes	yes	no	no	animal
+comparison	is 5 a smaller number than 5	no	animal	food	no	no	no	yes
+comparison	is 5 a smaller number than 8	yes	yes	yes	yes	no	no	no
+comparison	is 10 a smaller number than 7	no	animal	no	no	no	no	yes
+comparison	is 8 a smaller number than 6	no	no	no	no	no	no	yes
+comparison	is 15 a smaller number than 0	no	no	no	no	no	animal	yes
+comparison	is 11 a smaller number than 13	yes	no	no	yes	yes	no	no
+comparison	is 1 a smaller number than 6	yes	yes	yes	yes	yes	no	yes
+comparison	is 12 a smaller number than 5	no	no	no	no	no	yes	yes
+comparison	is 0 a smaller number than 3	yes	yes	food	yes	animal	animal	yes
+comparison	is 8 a smaller number than 2	no	animal	no	no	no	yes	yes
+comparison	is 12 a smaller number than 12	no	no	no	no	yes	light	animal
+comparison	is 9 a smaller number than 4	no	animal	no	no	no	yes	yes
+comparison	is 4 a smaller number than 10	yes	yes	yes	yes	yes	no	no
+comparison	is 8 a smaller number than 4	no	animal	no	no	animal	animal	yes
+comparison	is 14 a smaller number than 1	no	animal	no	no	light	yes	yes
+comparison	is 13 a smaller number than 8	no	no	no	no	no	yes	place
+comparison	is 12 a smaller number than 13	yes	no	no	yes	yes	yes	animal
+comparison	is 1 a smaller number than 1	no	animal	food	no	no	yes	animal
+comparison	is 10 a smaller number than 3	no	animal	no	no	no	animal	yes
+comparison	is 2 a smaller number than 14	yes	yes	yes	yes	yes	no	no
+context	sam sees a yellow tree what color is it	yellow	0	yellow	yellow	yellow	blue	yellow
+context	mia sees a yellow tree what color is it	yellow	0	red	yellow	yellow	yellow	yellow
+context	john sees a pink book what color is it	pink	pink	pink	pink	pink	did	pink
+context	alice sees a brown tree what color is it	brown	some	brown	brown	brown	welcome	brown
+context	kim sees a brown book what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	peter sees a green ball what color is it	green	green	green	green	green	green	green
+context	bob sees a black fish what color is it	black	short	lisbon	black	black	blue	black
+context	kim sees a black book what color is it	black	black	black	black	black	black	black
+context	sam sees a red book what color is it	red	red	red	red	red	red	red
+context	john sees a green coat what color is it	green	green	green	good	green	blue	green
+context	mia sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	yellow	yellow
+context	rose sees a yellow coat what color is it	yellow	good	yellow	yellow	yellow	18	yellow
+context	lily sees a red tree what color is it	red	last	red	red	red	red	red
+context	john sees a brown coat what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	peter sees a pink coat what color is it	pink	pink	pink	pink	pink	are	pink
+context	john sees a blue fish what color is it	blue	hard	city	first	city	blue	blue
+context	kim sees a white box what color is it	white	sun	white	white	white	white	white
+context	kim sees a white fish what color is it	white	new	white	white	white	brasilia	green
+context	sam sees a red box what color is it	red	red	red	red	red	red	red
+context	sam sees a black ball what color is it	black	dublin	dublin	black	black	black	black
+context	alice sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	18	yellow
+context	peter sees a black book what color is it	black	black	black	black	black	black	black
+context	rose sees a white fish what color is it	white	new	cairo	bad	white	city	green
+context	john sees a black fish what color is it	black	short	ottawa	far	brasilia	blue	black
+context	bob sees a pink book what color is it	pink	pink	pink	pink	pink	are	pink
+context	peter sees a brown book what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	rose sees a red fish what color is it	red	last	green	black	brasilia	blue	red
+context	peter sees a green book what color is it	green	green	green	green	green	city	green
+context	lily sees a green ball what color is it	green	green	green	green	green	green	green
+context	lily sees a brown coat what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	sam sees a pink ball what color is it	pink	pink	pink	pink	know	sleep	pink
+context	peter sees a red fish what color is it	red	last	brasilia	black	brasilia	blue	red
+context	lily sees a white box what color is it	white	sun	white	white	white	white	white
+context	john sees a yellow fish what color is it	yellow	long	city	first	city	blue	yellow
+context	john sees a blue box what color is it	blue	early	blue	blue	blue	blue	blue
+context	john sees a blue ball what color is it	blue	far	blue	blue	blue	blue	blue
+context	lily sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	yellow	yellow
+context	lily sees a blue coat what color is it	blue	up	blue	first	blue	blue	blue
+context	mia sees a pink book what color is it	pink	pink	pink	pink	pink	drink	pink
+context	lily sees a pink ball what color is it	pink	pink	pink	pink	pink	sleep	pink
+context	rose sees a brown coat what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	lily sees a blue fish what color is it	blue	hard	ottawa	first	city	blue	blue
+context	sam sees a brown coat what color is it	brown	some	brown	brown	brown	welcome	brown
+context	bob sees a yellow book what color is it	yellow	4	yellow	yellow	yellow	blue	yellow
+context	sam sees a blue coat what color is it	blue	part	blue	blue	blue	blue	blue
+context	alice sees a brown coat what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	sue sees a yellow box what color is it	yellow	yellow	yellow	yellow	yellow	yellow	yellow
+context	john sees a yellow tree what color is it	yellow	0	yellow	big	yellow	blue	yellow
+context	kim sees a green coat what color is it	green	good	green	green	green	city	green
+context	rose sees a yellow book what color is it	yellow	eyes	yellow	yellow	yellow	18	yellow
+context	alice sees a yellow book what color is it	yellow	eyes	yellow	yellow	yellow	18	yellow
+context	bob sees a brown box what color is it	brown	brown	brown	brown	brown	well	brown
+context	alice sees a blue coat what color is it	blue	part	blue	first	blue	18	blue
+context	mia sees a green coat what color is it	green	green	green	green	green	green	green
+context	lily sees a white fish what color is it	white	new	delhi	bad	white	brasilia	white
+context	alice sees a blue fish what color is it	blue	hard	city	first	city	blue	blue
+context	rose sees a red tree what color is it	red	last	red	21	red	red	red
+context	lily sees a black ball what color is it	black	black	black	black	black	black	black
+context	kim sees a brown coat what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	lily sees a pink fish what color is it	pink	eat	books	pink	pink	are	pink
+context	sue sees a yellow tree what color is it	yellow	good	yellow	near	yellow	blue	yellow
+context	sam sees a white coat what color is it	white	last	white	white	last	white	white
+context	sue sees a brown coat what color is it	brown	well	brown	brown	brown	welcome	brown
+context	mia sees a red fish what color is it	red	new	athens	black	white	ben	red
+context	mia sees a blue coat what color is it	blue	14	blue	first	blue	blue	blue
+context	sam sees a red tree what color is it	red	last	red	red	red	red	red
+context	sue sees a green coat what color is it	green	green	green	good	green	city	green
+context	mia sees a green tree what color is it	green	long	white	16	green	green	green
+context	sam sees a green coat what color is it	green	green	green	green	green	green	green
+context	mia sees a blue ball what color is it	blue	empty	blue	blue	blue	blue	blue
+context	sue sees a green book what color is it	green	green	green	green	green	green	green
+context	lily sees a brown fish what color is it	brown	some	sorry	brown	some	ana	brown
+context	john sees a green box what color is it	green	cairo	green	green	green	green	green
+context	sam sees a green tree what color is it	green	long	green	green	green	green	green
+context	rose sees a blue coat what color is it	blue	up	blue	blue	blue	18	blue
+context	peter sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	sue sees a brown box what color is it	brown	brown	brown	brown	brown	well	brown
+context	alice sees a white tree what color is it	white	last	white	down	white	black	white
+context	sam sees a brown fish what color is it	brown	some	know	some	some	welcome	brown
+context	lily sees a green fish what color is it	green	long	city	good	city	city	green
+context	lily sees a yellow fish what color is it	yellow	good	city	first	blue	blue	yellow
+context	peter sees a brown box what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	kim sees a red ball what color is it	red	red	red	red	red	red	red
+context	bob sees a brown ball what color is it	brown	brown	brown	brown	brown	are	brown
+context	john sees a yellow coat what color is it	yellow	good	yellow	blue	yellow	18	yellow
+context	alice sees a red coat what color is it	red	after	red	19	white	black	red
+context	john sees a green ball what color is it	green	green	green	green	green	green	green
+context	sue sees a black fish what color is it	black	empty	city	far	black	blue	black
+context	rose sees a pink fish what color is it	pink	eat	eat	pink	pink	did	pink
+context	alice sees a white coat what color is it	white	last	white	last	white	black	red
+context	sam sees a green ball what color is it	green	cairo	green	green	green	green	green
+context	bob sees a red coat what color is it	red	after	red	black	red	black	red
+context	rose sees a green box what color is it	green	green	green	green	green	green	green
+context	bob sees a black box what color is it	black	less	black	black	black	black	black
+context	lily sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	kim sees a blue ball what color is it	blue	first	blue	blue	blue	blue	blue
+context	sue sees a white coat what color is it	white	last	white	white	white	black	white
+context	alice sees a pink book what color is it	pink	pink	pink	pink	pink	did	pink
+context	bob sees a white book what color is it	white	last	white	white	white	black	white
+context	rose sees a pink coat what color is it	pink	pink	pink	pink	pink	did	pink
+context	kim sees a red box what color is it	red	nose	red	red	red	red	red
+context	sam sees a red ball what color is it	red	red	red	red	red	red	red
+context	peter sees a green fish what color is it	green	long	city	in	city	city	green
+context	bob sees a white coat what color is it	white	good	athens	white	white	black	white
+context	peter sees a pink box what color is it	pink	pink	pink	pink	pink	are	pink
+context	kim sees a white coat what color is it	white	last	white	white	white	brasilia	white
+context	john sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	18	yellow
+context	rose sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	20	yellow
+context	sam sees a blue box what color is it	blue	early	blue	blue	blue	blue	blue
+context	kim sees a pink ball what color is it	pink	pink	pink	pink	pink	are	pink
+context	kim sees a black ball what color is it	black	black	black	black	black	black	black
+context	lily sees a green coat what color is it	green	good	green	good	green	city	green
+context	sue sees a yellow coat what color is it	yellow	near	yellow	yellow	yellow	blue	yellow
+context	john sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	alice sees a black ball what color is it	black	black	black	black	black	black	black
+context	mia sees a pink box what color is it	pink	pink	pink	pink	pink	pink	pink
+context	lily sees a brown tree what color is it	brown	some	brown	brown	brown	welcome	brown
+context	sue sees a blue ball what color is it	blue	blue	blue	blue	blue	blue	blue
+context	lily sees a blue box what color is it	blue	2	blue	blue	blue	blue	blue
+context	peter sees a pink ball what color is it	pink	pink	pink	pink	pink	are	pink
+context	rose sees a white coat what color is it	white	last	white	white	white	red	white
+context	john sees a red fish what color is it	red	last	brasilia	black	brasilia	blue	red
+context	sue sees a blue coat what color is it	blue	up	blue	first	blue	blue	blue
+context	sam sees a yellow fish what color is it	yellow	long	green	blue	blue	blue	yellow
+context	mia sees a black coat what color is it	black	brasilia	dublin	black	black	an	black
+context	peter sees a white coat what color is it	white	last	white	last	white	black	white
+context	rose sees a brown fish what color is it	brown	eat	know	get	some	are	brown
+context	alice sees a brown ball what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	alice sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	rose sees a yellow tree what color is it	yellow	0	yellow	yellow	yellow	18	yellow
+context	rose sees a white tree what color is it	white	last	white	17	white	white	white
+context	sam sees a green book what color is it	green	cairo	green	green	green	green	green
+context	john sees a white box what color is it	white	sun	white	white	white	white	white
+context	sue sees a white book what color is it	white	white	white	white	white	brasilia	white
+context	rose sees a pink tree what color is it	pink	eat	eat	pink	pink	did	pink
+context	lily sees a red box what color is it	red	nose	red	red	red	red	red
+context	lily sees a yellow book what color is it	yellow	eyes	yellow	yellow	yellow	blue	yellow
+context	alice sees a green box what color is it	green	cairo	green	green	green	green	green
+context	alice sees a pink ball what color is it	pink	pink	pink	pink	pink	did	pink
+context	peter sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	did	yellow
+context	mia sees a pink fish what color is it	pink	eat	books	pink	pink	are	pink
+context	mia sees a red coat what color is it	red	last	red	red	red	red	red
+context	rose sees a brown book what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	mia sees a white ball what color is it	white	athens	athens	white	white	white	white
+context	bob sees a red book what color is it	red	after	red	red	red	black	red
+context	kim sees a blue box what color is it	blue	2	blue	blue	blue	blue	blue
+context	lily sees a black coat what color is it	black	bad	black	black	black	black	black
+context	john sees a green tree what color is it	green	long	white	hot	green	blue	yellow
+context	peter sees a white box what color is it	white	sun	white	white	white	white	white
+context	john sees a brown ball what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	bob sees a brown tree what color is it	brown	some	brown	brown	brown	welcome	brown
+context	john sees a white coat what color is it	white	last	white	last	white	black	red
+context	mia sees a yellow fish what color is it	yellow	long	green	yellow	blue	blue	yellow
+context	sam sees a red fish what color is it	red	new	cairo	brasilia	white	black	red
+context	sam sees a white box what color is it	white	sun	white	white	white	white	white
+context	mia sees a brown tree what color is it	brown	some	brown	brown	brown	brown	brown
+context	sam sees a yellow box what color is it	yellow	0	yellow	yellow	yellow	yellow	yellow
+context	mia sees a brown ball what color is it	brown	brown	brown	brown	brown	brown	brown
+context	kim sees a green fish what color is it	green	long	green	green	city	city	green
+context	bob sees a pink ball what color is it	pink	pink	pink	pink	pink	are	pink
+context	peter sees a blue ball what color is it	blue	far	blue	blue	blue	blue	blue
+context	peter sees a black ball what color is it	black	black	black	black	black	black	black
+context	kim sees a brown box what color is it	brown	brown	brown	brown	brown	well	brown
+context	sue sees a red book what color is it	red	after	red	red	red	red	red
+context	bob sees a brown fish what color is it	brown	that	know	get	brown	ana	brown
+context	kim sees a brown fish what color is it	brown	some	know	brown	some	welcome	brown
+context	john sees a white book what color is it	white	white	white	white	white	brasilia	red
+context	mia sees a green box what color is it	green	cairo	green	green	green	green	green
+context	peter sees a blue book what color is it	blue	blue	blue	blue	blue	blue	blue
+context	alice sees a yellow tree what color is it	yellow	0	yellow	big	yellow	18	yellow
+context	peter sees a pink fish what color is it	pink	eat	eat	left	pink	are	pink
+context	alice sees a white book what color is it	white	white	white	white	white	brasilia	white
+context	rose sees a black tree what color is it	black	bad	black	black	black	blue	black
+context	kim sees a green box what color is it	green	green	green	green	green	green	green
+context	peter sees a blue coat what color is it	blue	part	blue	first	blue	blue	blue
+context	rose sees a blue fish what color is it	blue	hard	city	first	city	blue	blue
+context	mia sees a black box what color is it	black	delhi	black	black	black	black	black
+context	mia sees a green fish what color is it	green	long	cairo	good	green	green	green
+context	bob sees a black ball what color is it	black	dublin	black	black	black	black	black
+context	alice sees a black box what color is it	black	black	black	19	black	black	black
+context	bob sees a blue ball what color is it	blue	early	blue	blue	blue	blue	blue
+context	alice sees a pink coat what color is it	pink	pink	pink	pink	pink	are	pink
+context	mia sees a brown coat what color is it	brown	some	brown	brown	brown	brown	brown
+context	lily sees a blue tree what color is it	blue	fast	black	first	blue	blue	blue
+context	alice sees a red box what color is it	red	red	red	red	red	red	red
+context	kim sees a white book what color is it	white	white	white	white	white	brasilia	white
+context	peter sees a yellow tree what color is it	yellow	0	yellow	big	yellow	blue	yellow
+context	bob sees a blue fish what color is it	blue	old	lisbon	first	blue	blue	blue
+context	john sees a blue tree what color is it	blue	day	black	up	blue	blue	blue
+context	kim sees a yellow tree what color is it	yellow	0	yellow	yellow	yellow	blue	yellow
+context	sam sees a blue book what color is it	blue	early	blue	blue	blue	blue	blue
+context	kim sees a green tree what color is it	green	good	green	16	green	green	green
+context	kim sees a green book what color is it	green	green	green	green	green	green	green
+context	lily sees a pink book what color is it	pink	pink	pink	pink	pink	are	pink
+context	sue sees a black book what color is it	black	black	black	black	black	black	black
+context	lily sees a brown book what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	kim sees a blue tree what color is it	blue	fast	blue	first	blue	blue	blue
+context	john sees a brown fish what color is it	brown	you	know	get	some	ana	brown
+context	sam sees a blue fish what color is it	blue	hard	ottawa	blue	blue	blue	blue
+context	alice sees a green coat what color is it	green	green	green	good	green	blue	green
+context	peter sees a yellow fish what color is it	yellow	long	city	first	city	blue	yellow
+context	bob sees a black tree what color is it	black	short	black	19	black	black	black
+context	rose sees a black ball what color is it	black	black	black	black	black	blue	black
+context	sam sees a red coat what color is it	red	last	red	red	red	red	red
+context	john sees a red box what color is it	red	red	red	red	red	red	red
+context	bob sees a blue book what color is it	blue	early	blue	blue	blue	blue	blue
+context	sam sees a yellow book what color is it	yellow	the	yellow	yellow	yellow	blue	yellow
+context	sue sees a yellow fish what color is it	yellow	near	green	first	blue	blue	yellow
+context	john sees a brown tree what color is it	brown	some	brown	brown	brown	welcome	brown
+context	sue sees a black tree what color is it	black	small	black	far	black	black	black
+context	alice sees a brown box what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	john sees a brown book what color is it	brown	brown	brown	brown	brown	welcome	brown
+context	alice sees a blue book what color is it	blue	blue	blue	blue	blue	18	blue
+context	sue sees a white ball what color is it	white	white	white	white	white	white	white
+context	mia sees a pink coat what color is it	pink	pink	pink	pink	pink	drink	pink
+context	john sees a green fish what color is it	green	long	city	in	city	city	green
+context	mia sees a green ball what color is it	green	cairo	green	green	green	green	green
+context	sue sees a blue tree what color is it	blue	up	blue	first	blue	blue	blue
+context	rose sees a green fish what color is it	green	long	green	good	city	city	green
+context	alice sees a red book what color is it	red	red	red	red	red	black	red
+context	mia sees a red ball what color is it	red	red	red	red	red	red	red
+context	peter sees a red box what color is it	red	red	red	red	red	red	red
+context	mia sees a blue book what color is it	blue	honey	blue	blue	blue	blue	blue
+context	kim sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	peter sees a yellow coat what color is it	yellow	good	yellow	blue	yellow	18	yellow
+context	mia sees a brown book what color is it	brown	brown	brown	brown	brown	brown	brown
+context	rose sees a white ball what color is it	white	white	white	white	white	brasilia	white
+context	john sees a blue coat what color is it	blue	part	blue	first	blue	blue	blue
+context	rose sees a blue box what color is it	blue	2	blue	blue	blue	blue	blue
+context	bob sees a green tree what color is it	green	long	green	hot	green	blue	green
+context	mia sees a brown fish what color is it	brown	some	sorry	brown	some	brown	brown
+context	rose sees a red book what color is it	red	red	red	red	red	red	red
+context	john sees a black tree what color is it	black	bad	black	small	black	black	black
+context	sam sees a blue tree what color is it	blue	day	blue	blue	blue	blue	blue
+context	alice sees a green tree what color is it	green	long	white	hot	green	blue	yellow
+context	lily sees a green book what color is it	green	green	green	green	green	green	green
+context	alice sees a black coat what color is it	black	cold	black	black	black	black	black
+context	mia sees a blue tree what color is it	blue	before	black	first	blue	blue	blue
+context	bob sees a white fish what color is it	white	short	delhi	bad	white	city	green
+context	sue sees a pink tree what color is it	pink	eat	eat	pink	pink	are	pink
+context	peter sees a black coat what color is it	black	cold	black	black	black	black	black
+context	alice sees a white fish what color is it	white	new	delhi	bad	white	brasilia	green
+context	sue sees a blue book what color is it	blue	blue	blue	blue	blue	blue	blue
+context	sue sees a brown fish what color is it	brown	small	know	welcome	brown	welcome	pink
+context	bob sees a yellow ball what color is it	yellow	near	yellow	yellow	yellow	blue	yellow
+context	kim sees a pink book what color is it	pink	pink	pink	pink	pink	are	pink
+context	kim sees a red tree what color is it	red	last	red	21	red	red	red
+context	john sees a red tree what color is it	red	last	red	21	red	black	red
+context	bob sees a green coat what color is it	green	good	green	good	green	blue	green
+context	sam sees a pink tree what color is it	pink	eat	eat	pink	pink	drink	pink
+binding	john sees a green tree and a blue pen what color is the tree	green	green	15	small	red	blue	blue
+binding	rose sees a blue fish and a green pen what color is the fish	blue	14	6	animal	green	city	city
+binding	sam sees a red book and a green pen what color is the book	red	white	20	15	white	yellow	yellow
+binding	mia sees a pink tree and a green pen what color is the tree	pink	hot	dark	hot	down	yellow	yellow
+binding	john sees a pink coat and a green pen what color is the coat	pink	hot	know	place	hot	yellow	yellow
+binding	mia sees a white box and a green pen what color is the box	white	white	white	17	white	white	green
+binding	john sees a green box and a blue pen what color is the box	green	green	blue	19	blue	blue	blue
+binding	rose sees a black coat and a green pen what color is the coat	black	white	18	delhi	green	brasilia	city
+binding	peter sees a red coat and a green pen what color is the coat	red	17	small	11	green	yellow	yellow
+binding	bob sees a red ball and a green pen what color is the ball	red	yellow	20	20	green	yellow	green
+binding	sam sees a blue ball and a green pen what color is the ball	blue	green	20	first	green	yellow	city
+binding	mia sees a brown tree and a green pen what color is the tree	brown	down	slow	down	down	green	near
+binding	rose sees a blue tree and a green pen what color is the tree	blue	16	14	15	white	green	city
+binding	rose sees a black box and a green pen what color is the box	black	green	brasilia	15	white	white	city
+binding	bob sees a black book and a green pen what color is the book	black	green	18	19	14	black	city
+binding	sam sees a red coat and a green pen what color is the coat	red	white	big	7	green	yellow	yellow
+binding	bob sees a yellow tree and a green pen what color is the tree	yellow	16	place	17	white	green	yellow
+binding	john sees a pink book and a green pen what color is the book	pink	green	sleep	up	hot	20	yellow
+binding	peter sees a blue tree and a green pen what color is the tree	blue	16	15	15	white	city	city
+binding	peter sees a red box and a green pen what color is the box	red	red	brasilia	19	white	yellow	yellow
+binding	sam sees a pink box and a green pen what color is the box	pink	green	pink	high	happy	yellow	yellow
+binding	sam sees a blue book and a green pen what color is the book	blue	green	blue	brasilia	city	yellow	blue
+binding	bob sees a pink tree and a green pen what color is the tree	pink	hot	closed	small	down	yellow	yellow
+binding	john sees a yellow coat and a green pen what color is the coat	yellow	16	small	place	green	yellow	yellow
+binding	peter sees a yellow fish and a green pen what color is the fish	yellow	14	ottawa	yes	16	green	yellow
+binding	mia sees a yellow box and a green pen what color is the box	yellow	green	green	16	green	yellow	yellow
+binding	bob sees a green fish and a blue pen what color is the fish	green	in	6	old	8	lisbon	city
+binding	john sees a white tree and a green pen what color is the tree	white	16	15	cold	white	green	yellow
+binding	rose sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	20	yellow
+binding	peter sees a red fish and a green pen what color is the fish	red	16	6	yes	16	green	green
+binding	alice sees a green ball and a blue pen what color is the ball	green	yellow	yellow	first	18	blue	city
+binding	lily sees a brown book and a green pen what color is the book	brown	white	sleep	small	hot	20	near
+binding	john sees a blue coat and a green pen what color is the coat	blue	green	up	place	green	blue	city
+binding	bob sees a red fish and a green pen what color is the fish	red	part	6	yes	white	green	green
+binding	bob sees a brown book and a green pen what color is the book	brown	white	big	small	hot	20	near
+binding	mia sees a yellow coat and a green pen what color is the coat	yellow	green	place	11	green	yellow	yellow
+binding	sue sees a blue fish and a green pen what color is the fish	blue	14	city	hard	green	ottawa	city
+binding	mia sees a pink box and a green pen what color is the box	pink	yellow	pink	big	happy	yellow	yellow
+binding	lily sees a green fish and a blue pen what color is the fish	green	in	ottawa	in	8	lisbon	city
+binding	mia sees a yellow book and a green pen what color is the book	yellow	green	yellow	16	16	yellow	yellow
+binding	alice sees a white box and a green pen what color is the box	white	white	brasilia	15	white	white	green
+binding	lily sees a brown box and a green pen what color is the box	brown	london	brown	night	happy	yellow	near
+binding	kim sees a black coat and a green pen what color is the coat	black	white	18	15	green	brasilia	city
+binding	kim sees a brown tree and a green pen what color is the tree	brown	hot	soft	down	down	green	yellow
+binding	alice sees a green coat and a blue pen what color is the coat	green	green	ears	small	green	blue	blue
+binding	lily sees a brown tree and a green pen what color is the tree	brown	hot	soft	cold	down	green	near
+binding	sam sees a white book and a green pen what color is the book	white	white	20	15	16	white	green
+binding	sue sees a green ball and a blue pen what color is the ball	green	yellow	yellow	first	blue	blue	city
+binding	kim sees a red box and a green pen what color is the box	red	red	white	17	white	yellow	yellow
+binding	sue sees a blue tree and a green pen what color is the tree	blue	16	18	brasilia	white	city	blue
+binding	lily sees a blue ball and a green pen what color is the ball	blue	yellow	20	first	green	yellow	city
+binding	sue sees a red coat and a green pen what color is the coat	red	down	up	7	green	yellow	yellow
+binding	rose sees a white book and a green pen what color is the book	white	white	20	17	16	white	green
+binding	peter sees a green tree and a blue pen what color is the tree	green	green	15	small	red	blue	blue
+binding	alice sees a blue fish and a green pen what color is the fish	blue	14	6	animal	green	city	city
+binding	alice sees a red box and a green pen what color is the box	red	red	brasilia	19	white	yellow	yellow
+binding	sam sees a yellow book and a green pen what color is the book	yellow	green	yellow	14	16	yellow	yellow
+binding	mia sees a green ball and a blue pen what color is the ball	green	yellow	20	first	blue	yellow	city
+binding	lily sees a yellow ball and a green pen what color is the ball	yellow	yellow	yellow	near	green	yellow	yellow
+binding	mia sees a blue ball and a green pen what color is the ball	blue	green	20	up	green	yellow	city
+binding	sue sees a green fish and a blue pen what color is the fish	green	in	city	in	8	lisbon	city
+binding	sue sees a green tree and a blue pen what color is the tree	green	16	15	city	red	blue	blue
+binding	sam sees a black box and a green pen what color is the box	black	green	brasilia	brasilia	white	white	city
+binding	rose sees a red tree and a green pen what color is the tree	red	16	19	17	white	yellow	green
+binding	kim sees a green book and a blue pen what color is the book	green	green	blue	up	16	blue	blue
+binding	rose sees a yellow book and a green pen what color is the book	yellow	green	yellow	17	16	yellow	yellow
+binding	peter sees a white coat and a green pen what color is the coat	white	17	place	yes	16	white	green
+binding	kim sees a green tree and a blue pen what color is the tree	green	green	15	cold	green	blue	blue
+binding	john sees a black fish and a green pen what color is the fish	black	city	6	yes	16	brasilia	city
+binding	peter sees a white book and a green pen what color is the book	white	white	20	cold	16	white	green
+binding	lily sees a red tree and a green pen what color is the tree	red	16	19	15	white	green	yellow
+binding	alice sees a brown book and a green pen what color is the book	brown	white	big	small	hot	20	near
+binding	bob sees a black fish and a green pen what color is the fish	black	city	6	yes	green	brasilia	city
+binding	kim sees a blue fish and a green pen what color is the fish	blue	city	ottawa	animal	16	city	city
+binding	mia sees a black coat and a green pen what color is the coat	black	white	10	dublin	green	black	city
+binding	rose sees a black tree and a green pen what color is the tree	black	16	18	15	white	city	city
+binding	sue sees a pink coat and a green pen what color is the coat	pink	hot	pink	color	hot	yellow	yellow
+binding	john sees a blue tree and a green pen what color is the tree	blue	16	15	15	white	city	city
+binding	lily sees a yellow tree and a green pen what color is the tree	yellow	16	15	15	white	green	yellow
+binding	bob sees a brown tree and a green pen what color is the tree	brown	hot	soft	down	down	green	near
+binding	rose sees a yellow coat and a green pen what color is the coat	yellow	16	up	small	green	yellow	yellow
+binding	bob sees a black ball and a green pen what color is the ball	black	yellow	18	up	green	black	city
+binding	sue sees a yellow fish and a green pen what color is the fish	yellow	16	city	part	16	green	yellow
+binding	peter sees a white fish and a green pen what color is the fish	white	14	6	yes	16	white	city
+binding	lily sees a green ball and a blue pen what color is the ball	green	yellow	yellow	first	18	yellow	city
+binding	peter sees a blue ball and a green pen what color is the ball	blue	yellow	20	up	green	yellow	city
+binding	alice sees a yellow ball and a green pen what color is the ball	yellow	yellow	yellow	near	green	yellow	yellow
+binding	sam sees a red fish and a green pen what color is the fish	red	part	6	yes	white	green	green
+binding	mia sees a white ball and a green pen what color is the ball	white	yellow	16	green	16	green	white
+binding	alice sees a white book and a green pen what color is the book	white	white	20	cold	16	white	yellow
+binding	kim sees a black book and a green pen what color is the book	black	green	blue	15	14	black	city
+binding	mia sees a pink coat and a green pen what color is the coat	pink	hot	know	color	hot	yellow	yellow
+binding	sam sees a green coat and a blue pen what color is the coat	green	green	blue	blue	green	blue	blue
+binding	rose sees a yellow box and a green pen what color is the box	yellow	green	green	17	green	yellow	yellow
+binding	kim sees a green ball and a blue pen what color is the ball	green	yellow	yellow	first	18	blue	city
+binding	rose sees a yellow tree and a green pen what color is the tree	yellow	16	15	17	white	yellow	yellow
+binding	alice sees a yellow box and a green pen what color is the box	yellow	green	city	19	green	yellow	yellow
+binding	sue sees a white box and a green pen what color is the box	white	white	brasilia	white	white	white	green
+binding	sue sees a pink box and a green pen what color is the box	pink	eyes	pink	big	hot	yellow	yellow
+binding	mia sees a white fish and a green pen what color is the fish	white	16	6	cold	16	white	green
+binding	rose sees a yellow ball and a green pen what color is the ball	yellow	yellow	20	near	green	yellow	yellow
+binding	lily sees a black box and a green pen what color is the box	black	green	brasilia	brasilia	white	brasilia	city
+binding	lily sees a black fish and a green pen what color is the fish	black	city	ottawa	short	16	brasilia	city
+binding	lily sees a yellow book and a green pen what color is the book	yellow	green	yellow	14	16	yellow	yellow
+binding	kim sees a brown coat and a green pen what color is the coat	brown	hot	pink	small	happy	20	yellow
+binding	lily sees a pink box and a green pen what color is the box	pink	yellow	pink	high	hot	yellow	yellow
+binding	peter sees a white ball and a green pen what color is the ball	white	yellow	16	good	green	green	green
+binding	sue sees a black fish and a green pen what color is the fish	black	14	ottawa	short	green	brasilia	city
+binding	kim sees a green fish and a blue pen what color is the fish	green	in	ottawa	part	8	lisbon	city
+binding	sam sees a brown fish and a green pen what color is the fish	brown	hot	light	animal	hot	good	green
+binding	lily sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	20	yellow
+binding	sue sees a brown ball and a green pen what color is the ball	brown		sleep	big	hot	20	near
+binding	peter sees a black box and a green pen what color is the box	black	green	brasilia	15	white	brasilia	city
+binding	bob sees a white fish and a green pen what color is the fish	white	part	6	yes	16	white	city
+binding	alice sees a blue ball and a green pen what color is the ball	blue	yellow	20	up	green	yellow	city
+binding	lily sees a yellow fish and a green pen what color is the fish	yellow	14	ottawa	part	16	cairo	yellow
+binding	john sees a white box and a green pen what color is the box	white	white	brasilia	15	white	white	green
+binding	lily sees a red fish and a green pen what color is the fish	red	part	6	yes	16	cairo	green
+binding	sam sees a blue fish and a green pen what color is the fish	blue	city	6	hard	green	city	city
+binding	lily sees a yellow box and a green pen what color is the box	yellow	green	city	16	green	yellow	yellow
+binding	sam sees a white coat and a green pen what color is the coat	white	white	12	brasilia	16	white	green
+binding	lily sees a white coat and a green pen what color is the coat	white	17	11	brasilia	16	white	green
+binding	mia sees a yellow ball and a green pen what color is the ball	yellow	yellow	20	near	green	yellow	yellow
+binding	kim sees a blue box and a green pen what color is the box	blue	green	blue	15	green	yellow	blue
+binding	bob sees a blue fish and a green pen what color is the fish	blue	14	6	animal	green	ottawa	city
+binding	alice sees a yellow fish and a green pen what color is the fish	yellow	14	ottawa	yes	16	green	yellow
+binding	bob sees a pink fish and a green pen what color is the fish	pink	part	light	animal	no	yellow	yellow
+binding	kim sees a pink box and a green pen what color is the box	pink	yellow	pink	big	hot	yellow	yellow
+binding	alice sees a pink coat and a green pen what color is the coat	pink	hot	know	place	hot	yellow	yellow
+binding	alice sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	20	yellow
+binding	sue sees a black book and a green pen what color is the book	black	green	blue	brasilia	14	brasilia	blue
+binding	peter sees a blue book and a green pen what color is the book	blue	green	18	yes	city	blue	blue
+binding	bob sees a white box and a green pen what color is the box	white	white	brasilia	17	white	white	green
+binding	rose sees a yellow fish and a green pen what color is the fish	yellow	14	ottawa	yes	16	cairo	green
+binding	bob sees a green ball and a blue pen what color is the ball	green	yellow	20	first	blue	yellow	city
+binding	rose sees a red book and a green pen what color is the book	red	white	20	17	17	yellow	yellow
+binding	sam sees a pink fish and a green pen what color is the fish	pink	part	light	animal	no	good	yellow
+binding	rose sees a black book and a green pen what color is the book	black	green	18	15	14	black	city
+binding	rose sees a black fish and a green pen what color is the fish	black	city	6	yes	16	brasilia	city
+binding	sue sees a green box and a blue pen what color is the box	green	green	blue	blue	blue	blue	blue
+binding	sam sees a yellow box and a green pen what color is the box	yellow	green	city	green	green	yellow	yellow
+binding	lily sees a black ball and a green pen what color is the ball	black	yellow	18	first	green	black	city
+binding	alice sees a pink fish and a green pen what color is the fish	pink	part	no	animal	hot	yellow	yellow
+binding	rose sees a brown ball and a green pen what color is the ball	brown		sleep	big	no	20	yellow
+binding	peter sees a pink tree and a green pen what color is the tree	pink	hot	sad	small	down	yellow	yellow
+binding	sam sees a pink book and a green pen what color is the book	pink	green	sleep	up	hot	20	yellow
+binding	sue sees a pink fish and a green pen what color is the fish	pink	hot	no	animal	hot	yellow	yellow
+binding	john sees a red tree and a green pen what color is the tree	red	16	19	15	white	green	yellow
+binding	bob sees a blue tree and a green pen what color is the tree	blue	16	place	7	white	city	city
+binding	peter sees a brown coat and a green pen what color is the coat	brown	hot	high	place	happy	yellow	yellow
+binding	alice sees a red book and a green pen what color is the book	red	white	20	19	17	yellow	yellow
+binding	lily sees a brown fish and a green pen what color is the fish	brown	part	light	yes	hot	good	yellow
+binding	bob sees a black box and a green pen what color is the box	black	green	brasilia	15	brasilia	white	city
+binding	lily sees a blue tree and a green pen what color is the tree	blue	16	6	brasilia	white	city	city
+binding	alice sees a black fish and a green pen what color is the fish	black	city	6	yes	16	brasilia	city
+binding	kim sees a white ball and a green pen what color is the ball	white	yellow	16	green	16	green	green
+binding	rose sees a green book and a blue pen what color is the book	green	green	blue	19	16	blue	blue
+binding	bob sees a red tree and a green pen what color is the tree	red	hot	small	17	white	green	yellow
+binding	mia sees a brown book and a green pen what color is the book	brown	white	big	night	hot	20	near
+binding	mia sees a blue book and a green pen what color is the book	blue	green	blue	14	city	yellow	blue
+binding	john sees a brown coat and a green pen what color is the coat	brown	hot	high	place	happy	yellow	near
+binding	peter sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	20	yellow
+binding	alice sees a pink box and a green pen what color is the box	pink	yellow	pink	up	hot	yellow	yellow
+binding	lily sees a white book and a green pen what color is the book	white	white	20	15	16	white	green
+binding	kim sees a black tree and a green pen what color is the tree	black	green	19	15	white	city	city
+binding	bob sees a black coat and a green pen what color is the coat	black	white	color	dublin	city	brasilia	city
+binding	bob sees a red coat and a green pen what color is the coat	red	17	small	11	green	yellow	yellow
+binding	alice sees a white ball and a green pen what color is the ball	white	yellow	16	good	green	green	green
+binding	alice sees a brown box and a green pen what color is the box	brown	nose	some	night	down	yellow	near
+binding	alice sees a pink tree and a green pen what color is the tree	pink	hot	sad	small	down	yellow	yellow
+binding	sam sees a white ball and a green pen what color is the ball	white	yellow	16	green	16	green	white
+binding	kim sees a brown book and a green pen what color is the book	brown	white	sleep	night	hot	20	near
+binding	kim sees a white coat and a green pen what color is the coat	white	17	big	15	16	white	green
+binding	lily sees a pink book and a green pen what color is the book	pink	green	pink	up	hot	20	yellow
+binding	rose sees a green coat and a blue pen what color is the coat	green	green	blue	black	green	blue	city
+binding	rose sees a brown fish and a green pen what color is the fish	brown	part	light	yes	hot	good	green
+binding	mia sees a brown box and a green pen what color is the box	brown	london	some	night	happy	yellow	near
+binding	kim sees a red tree and a green pen what color is the tree	red	16	19	17	white	green	yellow
+binding	sue sees a brown box and a green pen what color is the box	brown		some	night	right	yellow	near
+binding	bob sees a yellow box and a green pen what color is the box	yellow	green	yellow	21	green	yellow	yellow
+binding	sam sees a black ball and a green pen what color is the ball	black	yellow	18	first	green	red	city
+binding	mia sees a green box and a blue pen what color is the box	green	green	city	blue	blue	blue	blue
+binding	mia sees a red ball and a green pen what color is the ball	red	yellow	20	20	green	yellow	green
+binding	alice sees a black ball and a green pen what color is the ball	black	yellow	18	up	green	black	green
+binding	kim sees a pink fish and a green pen what color is the fish	pink	part	light	animal	no	near	yellow
+binding	lily sees a green box and a blue pen what color is the box	green	green	blue	blue	blue	blue	blue
+binding	rose sees a blue ball and a green pen what color is the ball	blue	yellow	20	first	green	yellow	city
+binding	mia sees a blue fish and a green pen what color is the fish	blue	14	ottawa	hard	green	city	city
+binding	lily sees a blue coat and a green pen what color is the coat	blue	16	18	dublin	green	blue	city
+binding	kim sees a yellow book and a green pen what color is the book	yellow	green	yellow	16	16	yellow	yellow
+binding	sam sees a green box and a blue pen what color is the box	green	green	blue	blue	blue	blue	blue
+binding	peter sees a blue coat and a green pen what color is the coat	blue	green	up	place	green	blue	city
+binding	john sees a yellow fish and a green pen what color is the fish	yellow	14	ottawa	yes	16	green	yellow
+binding	kim sees a white book and a green pen what color is the book	white	white	20	17	16	white	green
+binding	rose sees a green ball and a blue pen what color is the ball	green	yellow	20	first	18	yellow	city
+binding	john sees a white ball and a green pen what color is the ball	white	yellow	16	good	green	green	green
+binding	rose sees a white tree and a green pen what color is the tree	white	16	15	17	white	green	green
+binding	john sees a red fish and a green pen what color is the fish	red	16	6	yes	16	green	green
+binding	john sees a yellow ball and a green pen what color is the ball	yellow	yellow	yellow	near	green	yellow	yellow
+binding	kim sees a white tree and a green pen what color is the tree	white	16	15	17	17	green	green
+binding	bob sees a brown box and a green pen what color is the box	brown	4	brown	night	happy	yellow	near
+binding	sue sees a brown coat and a green pen what color is the coat	brown	hot	pink	small	happy	yellow	near
+binding	bob sees a white coat and a green pen what color is the coat	white	16	place	15	16	white	green
+binding	kim sees a black fish and a green pen what color is the fish	black	city	ottawa	yes	16	brasilia	city
+binding	rose sees a white fish and a green pen what color is the fish	white	part	6	cold	16	white	city
+binding	kim sees a yellow ball and a green pen what color is the ball	yellow	yellow	yellow	near	green	yellow	yellow
+binding	bob sees a green tree and a blue pen what color is the tree	green	green	27	18	red	blue	blue
+binding	peter sees a green fish and a blue pen what color is the fish	green	in	ottawa	animal	8	lisbon	city
+binding	kim sees a black ball and a green pen what color is the ball	black	yellow	20	first	green	black	city
+binding	rose sees a blue book and a green pen what color is the book	blue	green	blue	15	city	yellow	city
+binding	bob sees a blue box and a green pen what color is the box	blue	green	blue	black	green	yellow	blue
+binding	peter sees a black tree and a green pen what color is the tree	black	16	19	15	white	city	city
+binding	john sees a red box and a green pen what color is the box	red	red	brasilia	19	white	yellow	yellow
+binding	sam sees a yellow ball and a green pen what color is the ball	yellow	yellow	20	near	green	yellow	yellow
+binding	bob sees a red book and a green pen what color is the book	red	white	big	19	17	yellow	yellow
+binding	sam sees a pink tree and a green pen what color is the tree	pink	hot	happy	part	down	yellow	yellow
+binding	alice sees a brown coat and a green pen what color is the coat	brown	hot	high	place	happy	20	near
+binding	john sees a blue fish and a green pen what color is the fish	blue	14	6	animal	green	city	city
+binding	sue sees a yellow tree and a green pen what color is the tree	yellow	16	15	17	white	green	yellow
+binding	bob sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	20	yellow
+binding	alice sees a blue coat and a green pen what color is the coat	blue	green	up	place	green	blue	blue
+binding	john sees a green fish and a blue pen what color is the fish	green	in	ottawa	animal	8	lisbon	city
+binding	sue sees a green book and a blue pen what color is the book	green	green	blue	blue	16	blue	blue
+binding	alice sees a black box and a green pen what color is the box	black	green	brasilia	15	white	brasilia	city
+binding	john sees a pink tree and a green pen what color is the tree	pink	hot	sad	small	down	yellow	yellow
+binding	mia sees a red book and a green pen what color is the book	red	white	20	21	17	yellow	yellow
+binding	rose sees a white coat and a green pen what color is the coat	white	17	toy	15	16	white	green
+binding	mia sees a red box and a green pen what color is the box	red	red	brasilia	21	white	yellow	yellow
+binding	bob sees a white ball and a green pen what color is the ball	white	yellow	16	16	16	green	green
+binding	mia sees a black fish and a green pen what color is the fish	black	city	6	yes	green	brasilia	city
+binding	kim sees a black box and a green pen what color is the box	black	white	brasilia	15	white	white	city
+binding	bob sees a yellow ball and a green pen what color is the ball	yellow	yellow	20	big	green	yellow	yellow
+binding	peter sees a blue fish and a green pen what color is the fish	blue	14	6	animal	green	ottawa	city
+binding	peter sees a green box and a blue pen what color is the box	green	green	blue	19	blue	blue	blue
+binding	lily sees a green book and a blue pen what color is the book	green	green	blue	blue	16	blue	blue
+binding	mia sees a red coat and a green pen what color is the coat	red	white	place	11	green	yellow	yellow
+binding	bob sees a blue book and a green pen what color is the book	blue	green	18	19	city	yellow	blue
+binding	peter sees a green coat and a blue pen what color is the coat	green	green	ears	small	green	blue	blue
+binding	bob sees a green box and a blue pen what color is the box	green	green	blue	blue	blue	blue	blue
+binding	rose sees a brown box and a green pen what color is the box	brown	london	brown	night	happy	yellow	yellow
+binding	sam sees a blue coat and a green pen what color is the coat	blue	green	18	delhi	green	blue	city
+binding	mia sees a pink ball and a green pen what color is the ball	pink	yellow	sleep	big	no	big	yellow
+binding	lily sees a red coat and a green pen what color is the coat	red	white	small	11	green	yellow	yellow
+binding	sue sees a green coat and a blue pen what color is the coat	green	16	black	blue	green	blue	blue
+binding	bob sees a white tree and a green pen what color is the tree	white	hot	7	17	17	green	green
+binding	alice sees a yellow tree and a green pen what color is the tree	yellow	16	15	cold	white	green	yellow
+binding	alice sees a pink book and a green pen what color is the book	pink	green	sleep	up	hot	20	yellow
+binding	lily sees a blue book and a green pen what color is the book	blue	green	blue	brasilia	city	yellow	blue
+binding	mia sees a brown fish and a green pen what color is the fish	brown	hot	light	animal	hot	good	green
+binding	mia sees a blue coat and a green pen what color is the coat	blue	16	10	dublin	green	blue	city
+physical	if the shirt is left in ice it gets	cold	right	cold	last	is	part	cold
+physical	if the box is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the kite is left in ice it gets	cold	right	cold	down	sad	part	cold
+physical	how does the key feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the book feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	if the shirt is left in fire it gets	hot	happy	happy	hot	hot	hot	hot
+physical	how does the blanket feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the train feel after being in sun	warm	gets	warm	warm	before	3	fast
+physical	how does the cup feel after being in water	wet	early	wet	wet	27	wet	wet
+physical	how does the ribbon feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the window feel after being in ice	cold	bad	sad	sad	help	dark	fast
+physical	if the doll is left in sun it gets	warm	0	warm	1	warm	on	on
+physical	if the doll is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	if the key is left in ice it gets	cold	down	bad	down	sad	part	yes
+physical	how does the paper feel after being in ice	cold	bad	sad	cold	help	23	fast
+physical	if the book is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the toy feel after being in ice	cold	last	sad	sad	help	23	fast
+physical	how does the ribbon feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the bed feel after being in sun	warm	gets	warm	warm	dirty	3	fast
+physical	how does the doll feel after being in ice	cold	down	sad	sad	help	23	fast
+physical	how does the box feel after being in sun	warm	gets	warm	warm	before	3	fast
+physical	if the paper is left in rain it gets	wet	left	early	wet	wet	left	wet
+physical	if the towel is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the bag is left in rain it gets	wet	left	wet	high	wet	left	wet
+physical	if the cup is left in ice it gets	cold	right	bad	last	cold	cold	cold
+physical	how does the window feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the shirt feel after being in snow	cold	bad	sad	cold	cold	cold	sad
+physical	how does the dress feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the paper feel after being in rain	wet	wet	wet	wet	wet	wet	wet
+physical	how does the toy feel after being in water	wet	wet	wet	wet	closed	wet	wet
+physical	if the stick is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the shoe feel after being in fire	hot	hot	happy	hot	animal	light	happy
+physical	if the kite is left in snow it gets	cold	right	down	down	cold	cold	down
+physical	how does the bed feel after being in snow	cold	sits	sad	sad	cold	cold	sad
+physical	how does the shirt feel after being in rain	wet	2	wet	wet	wet	wet	wet
+physical	how does the flower feel after being in water	wet	early	wet	wet	27	wet	wet
+physical	if the blanket is left in ice it gets	cold	down	bad	down	sad	part	cold
+physical	if the doll is left in snow it gets	cold	hot	cold	down	cold	cold	down
+physical	how does the sock feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the shoe feel after being in rain	wet	wet	wet	wet	wet	wet	wet
+physical	if the chair is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the book is left in rain it gets	wet	left	wet	left	wet	left	wet
+physical	if the bag is left in ice it gets	cold	right	down	last	is	cold	cold
+physical	if the cup is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the chair feel after being in ice	cold	bad	sad	sad	help	23	day
+physical	how does the train feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	if the window is left in fire it gets	hot	hot	hot	hot	happy	hot	hot
+physical	if the flower is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the book is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the cup is left in snow it gets	cold	right	cold	down	cold	cold	down
+physical	if the dress is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the doll is left in rain it gets	wet	left	wet	open	wet	wet	wet
+physical	if the paper is left in fire it gets	hot	hot	good	hot	hot	hot	hot
+physical	how does the train feel after being in snow	cold	sits	sad	cold	cold	cold	sad
+physical	if the toy is left in water it gets	wet	left	wet	day	wet	drink	wet
+physical	if the bed is left in water it gets	wet	left	wet	left	wet	pink	wet
+physical	if the key is left in water it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the box feel after being in ice	cold	last	sad	sad	help	23	fast
+physical	if the bed is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the ribbon is left in ice it gets	cold	down	bad	down	sad	part	cold
+physical	if the box is left in water it gets	wet	left	wet	left	wet	drink	wet
+physical	how does the cup feel after being in sun	warm	gets	warm	warm	before	3	fast
+physical	how does the train feel after being in ice	cold	sits	sad	cold	help	23	fast
+physical	if the hat is left in ice it gets	cold	happy	bad	last	sad	part	dark
+physical	how does the window feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the key feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the sock is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the blanket feel after being in water	wet	early	wet	wet	27	wet	wet
+physical	if the sock is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the key feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	if the sock is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	if the paper is left in ice it gets	cold	right	bad	last	sad	cold	cold
+physical	if the shirt is left in sun it gets	warm	warm	warm	1	warm	warm	warm
+physical	how does the sock feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	if the stick is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the chair feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the hat feel after being in ice	cold	bad	sad	cold	help	23	fast
+physical	how does the paper feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the ribbon is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the stick is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the bed feel after being in water	wet	early	wet	closed	27	wet	wet
+physical	if the bed is left in snow it gets	cold	right	cold	last	cold	cold	cold
+physical	if the dress is left in snow it gets	cold	down	cold	down	cold	cold	cold
+physical	how does the flower feel after being in sun	warm	gets	warm	warm	before	3	on
+physical	if the shoe is left in ice it gets	cold	right	bad	bad	sad	part	cold
+physical	if the towel is left in ice it gets	cold	down	bad	down	sad	part	cold
+physical	how does the shirt feel after being in water	wet	2	wet	wet	closed	wet	wet
+physical	how does the toy feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	if the doll is left in ice it gets	cold	hot	cold	last	cold	part	part
+physical	how does the chair feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the flower is left in rain it gets	wet	left	wet	left	wet	left	wet
+physical	if the hat is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the bag feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	if the window is left in water it gets	wet	left	wet	wet	wet	left	wet
+physical	if the window is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the shirt feel after being in sun	warm	warm	warm	warm	dirty	3	fast
+physical	if the train is left in water it gets	wet	left	left	left	wet	drink	wet
+physical	if the key is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	if the towel is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the chair is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the stick feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the kite is left in rain it gets	wet	left	wet	high	wet	wet	wet
+physical	how does the kite feel after being in snow	cold	good	sad	cold	cold	cold	cold
+physical	if the toy is left in snow it gets	cold	some	cold	cold	cold	cold	cold
+physical	how does the sock feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the flower feel after being in snow	cold	sits	sad	cold	cold	cold	cold
+physical	if the blanket is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	how does the cup feel after being in ice	cold	last	sad	sad	help	23	part
+physical	if the shoe is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the train feel after being in fire	hot	hot	happy	hot	animal	light	happy
+physical	if the hat is left in rain it gets	wet	left	wet	left	wet	left	wet
+physical	if the box is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the shoe feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	how does the doll feel after being in fire	hot	hot	happy	hot	animal	light	happy
+physical	if the ribbon is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the toy feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the flower is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the table feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	if the book is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the dress is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	if the kite is left in water it gets	wet	left	wet	open	wet	pink	wet
+physical	if the towel is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the hat feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	if the table is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the table is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	if the train is left in rain it gets	wet	left	2	pink	wet	left	wet
+physical	if the chair is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the flower feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the paper is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the stick is left in ice it gets	cold	down	bad	down	sad	part	cold
+physical	if the key is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the flower feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the shirt feel after being in ice	cold	bad	sad	cold	help	paris	fast
+physical	if the table is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the bag is left in sun it gets	warm	warm	1	1	warm	warm	warm
+physical	if the towel is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the book is left in water it gets	wet	left	wet	left	wet	drink	wet
+physical	how does the table feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the blanket feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the paper feel after being in water	wet	wet	wet	wet	closed	wet	wet
+physical	how does the ribbon feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the key feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the box feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the book feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	how does the towel feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	how does the doll feel after being in sun	warm	0	warm	warm	before	3	fast
+physical	if the sock is left in ice it gets	cold	down	bad	down	sad	part	yes
+physical	how does the towel feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	if the sock is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the sock feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the table is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the blanket is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the book feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the bag feel after being in water	wet	2	wet	wet	closed	wet	wet
+physical	how does the sock feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	how does the hat feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the stick is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the shoe is left in sun it gets	warm	0	warm	warm	warm	warm	warm
+physical	how does the kite feel after being in ice	cold	good	sad	sad	help	sad	fast
+physical	how does the cup feel after being in snow	cold	bad	sad	sad	cold	cold	cold
+physical	if the cup is left in sun it gets	warm	0	warm	1	warm	warm	on
+physical	if the key is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the hat feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the stick feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	if the stick is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the book feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the box is left in fire it gets	hot	hot	hot	hot	happy	hot	hot
+physical	how does the chair feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	if the shirt is left in rain it gets	wet	left	wet	high	wet	left	wet
+physical	how does the flower feel after being in ice	cold	sits	sad	cold	help	23	fast
+physical	how does the bed feel after being in ice	cold	sits	sad	sad	help	paris	fast
+physical	how does the chair feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	how does the hat feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the stick feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the dress feel after being in water	wet	wet	wet	wet	closed	wet	wet
+physical	how does the chair feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the window is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the stick feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the shirt is left in water it gets	wet	left	wet	left	wet	drink	wet
+physical	if the blanket is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the book feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the ribbon is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the paper is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the blanket is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	how does the dress feel after being in snow	cold	bad	sad	cold	cold	cold	sad
+physical	how does the box feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the paper feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the ribbon feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the towel feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	if the toy is left in sun it gets	warm	1	warm	warm	warm	warm	warm
+physical	if the train is left in fire it gets	hot	hot	hot	hot	happy	hot	hot
+physical	if the hat is left in snow it gets	cold	right	cold	last	cold	cold	cold
+physical	if the towel is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	if the kite is left in sun it gets	warm	4	5	1	warm	warm	warm
+physical	how does the bag feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the bed is left in ice it gets	cold	1	bad	last	cold	cold	day
+physical	if the bag is left in fire it gets	hot	happy	happy	hot	hot	hot	hot
+physical	how does the dress feel after being in rain	wet	wet	wet	wet	wet	wet	wet
+physical	if the dress is left in ice it gets	cold	down	cold	down	sad	cold	cold
+physical	how does the towel feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	how does the window feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the hat is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	if the bag is left in snow it gets	cold	sad	down	down	cold	cold	cold
+physical	if the bed is left in rain it gets	wet	left	early	left	wet	left	wet
+physical	how does the cup feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the hat is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the shoe feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the stick feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the window is left in ice it gets	cold	down	bad	down	sad	part	cold
+physical	how does the shirt feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the chair is left in rain it gets	wet	left	early	wet	wet	left	wet
+physical	how does the blanket feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the shoe is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	if the dress is left in water it gets	wet	left	wet	wet	wet	drink	wet
+physical	how does the box feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the cup feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the key is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the towel feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	how does the table feel after being in rain	wet	early	wet	wet	wet	wet	wet
+physical	if the flower is left in ice it gets	cold	right	bad	last	cold	cold	dark
+physical	if the train is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the table is left in rain it gets	wet	left	wet	wet	wet	left	wet
+physical	if the ribbon is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	if the sock is left in water it gets	wet	left	wet	wet	wet	left	wet
+physical	if the cup is left in water it gets	wet	left	wet	left	wet	pink	wet
+physical	if the window is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	if the paper is left in snow it gets	cold	right	cold	down	cold	cold	cold
+physical	how does the sock feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the train is left in ice it gets	cold	right	bad	last	sad	cold	cold
+physical	how does the towel feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	if the chair is left in ice it gets	cold	hot	bad	down	sad	cold	cold
+physical	how does the ribbon feel after being in snow	cold	bad	sad	sad	cold	cold	cold
+physical	how does the bag feel after being in rain	wet	2	wet	wet	wet	wet	wet
+physical	how does the doll feel after being in water	wet	wet	wet	wet	closed	wet	wet
+physical	how does the kite feel after being in rain	wet	wet	wet	wet	wet	wet	wet
+physical	if the cup is left in rain it gets	wet	left	early	wet	wet	left	wet
+physical	how does the box feel after being in snow	cold	bad	sad	sad	cold	cold	cold
+physical	if the chair is left in sun it gets	warm	0	warm	1	warm	warm	warm
+physical	how does the blanket feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	if the book is left in ice it gets	cold	right	bad	down	sad	part	dark
+physical	how does the key feel after being in ice	cold	bad	sad	sad	help	23	fast
+physical	how does the toy feel after being in rain	wet	wet	day	wet	wet	wet	wet
+physical	how does the doll feel after being in snow	cold	part	sad	sad	cold	cold	sad
+physical	how does the kite feel after being in fire	hot	hot	happy	hot	6	light	happy
+physical	how does the key feel after being in water	wet	early	wet	wet	closed	wet	wet
+physical	how does the window feel after being in sun	warm	warm	warm	warm	before	3	fast
+physical	how does the doll feel after being in rain	wet	wet	wet	wet	wet	wet	wet
+physical	how does the table feel after being in snow	cold	bad	sad	sad	cold	cold	sad
+physical	if the flower is left in fire it gets	hot	hot	hot	hot	hot	hot	hot
+physical	how does the bag feel after being in ice	cold	bad	sad	sad	help	sad	fast
+grammar	the happy man sings today	it sings	reads it	it joe	it sings	hello tom	it sings	it sings
+grammar	the happy bird sings today	it sings	reads it	reads it sings	it reads	hello runs	it sings	it sings
+grammar	today a little bird drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little cat walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	today a little bear walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	today a little woman plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little girl sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy fox walks today	it walks	bye books books sings sings	it walks	it	hello hard	it sleeps	it walks
+grammar	today a little dog eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	the happy child walks today	it walks	tom model eat some athens	it walks	it walks	it sings	it sleeps	it walks
+grammar	today a little cat jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little girl reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	the happy mouse runs today	it runs	tom shortcut	it runs	it runs	it model	it runs	it runs
+grammar	the happy dog reads today	it reads	reads reads	reads it reads	it reads	hello dirty	it reads	it reads
+grammar	today a little dog jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little wolf plays	it plays	it plays	it plays	drinks drinks empty empty empty	it jumps	drinks	it plays
+grammar	today a little woman reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little fox plays	it plays	hello hard	hello there	it plays	it plays	it plays	it plays
+grammar	the happy woman sleeps today	it sleeps	it sleeps	it eats	it sleeps	tom that is good	it sleeps	it sleeps
+grammar	today a little cat eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	today a little girl sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	the happy rabbit reads today	it reads	reads reads	it sits	it reads	hello hard	it it	it reads
+grammar	the happy mouse walks today	it walks	bye bye books eat eat	it walks	it drinks	reads	it sleeps	it walks
+grammar	the happy boy reads today	it reads	reads reads	it sits	it reads	hello fire	it reads	it reads
+grammar	the happy mouse reads today	it reads	reads reads	it reads	it reads	hello hard	it it	it reads
+grammar	the happy bird eats today	it eats	it joe	runs runs runs runs runs	it eats	hello short	it eats	it eats
+grammar	the happy cat sleeps today	it sleeps	it sleeps	it joe	it it	hello short	it sleeps	it sleeps
+grammar	today a little fox sleeps	it sleeps	hello it	hello there	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little man sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy girl drinks today	it drinks	it reads	it an	it drinks	tom that is in	it drinks	it drinks
+grammar	today a little child plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	the happy cat jumps today	it jumps	hello gets	runs runs runs runs	runs runs runs runs plays	hello short	it jumps	it jumps
+grammar	the happy cat sings today	it sings	reads it	reads it sings	it reads	hello fire	it sings	it sings
+grammar	today a little woman jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little bird walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	today a little boy sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little woman eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	the happy wolf sings today	it sings	reads	ground sits reads reads reads	it sings	hello bye	it sings	it sings
+grammar	today a little rabbit eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	today a little cat runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little rabbit drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	the happy mouse jumps today	it jumps	hello fire	it jumps	it jumps	it hi	it runs	it plays
+grammar	the happy wolf runs today	it runs	it sits	fire runs runs runs	it runs	model	it runs	it runs
+grammar	today a little mouse eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	the happy dog sleeps today	it sleeps	tom hi	it joe	it sleeps	hello short	it sleeps	it sleeps
+grammar	the happy bear reads today	it reads	reads reads	it reads	it reads	hello hard	it it	it reads
+grammar	the happy man walks today	it walks	tom model eat some athens	it walks	it walks	ground ground ground ground ground ground ground ground	it walks	it walks
+grammar	today a little fox eats	it eats	hello fire	hello there	it eats	it eats	it eats	it eats
+grammar	today a little bear eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	today a little wolf sings	it sings	it sue	it sings	it sings	sleeps	it sings	it sings
+grammar	today a little man plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little wolf sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy dog sits today	it sits	reads sits	runs runs runs runs	reads ground gets dark	hello dirty	it sits	it sits
+grammar	today a little fox jumps	it jumps	hello fire	hello there	it jumps	it jumps	it jumps	it jumps
+grammar	today a little child walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	the happy cat drinks today	it drinks	it reads	it an	it drinks	hello short	it drinks	it drinks
+grammar	the happy girl jumps today	it jumps	hello fire	runs runs runs runs	runs runs runs plays plays	hard	it jumps	it jumps
+grammar	today a little cat sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy bear plays today	it plays	it sits	runs runs runs runs	it plays	hello hard	it runs	it plays
+grammar	the happy mouse sleeps today	it sleeps	it sleeps	it sleeps	it it	it sleeps	it sleeps	it sleeps
+grammar	the happy fox runs today	it runs	bye that eat you is	runs runs runs runs	it runs	hello before	it runs	it runs
+grammar	the happy girl sings today	it sings	reads it	it joe	it sings	hello tom	it sings	it sings
+grammar	the happy bear sings today	it sings	reads it	it joe	it sings	it lm	it sings	it sings
+grammar	today a little rabbit reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	the happy cat runs today	it runs	tom shortcut eat	it sits	it runs	hello short	it runs	it runs
+grammar	today a little dog sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	the happy bear sleeps today	it sleeps	it sleeps	it joe	it eats	hello hard	it it	it sleeps
+grammar	today a little rabbit walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	the happy bird sits today	it sits	reads sits sits shortcut model	runs runs runs runs	it sits	hello short	it sits	it sits
+grammar	today a little man sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy cat walks today	it walks	tom model eat some athens	it sue	it drinks	hello runs	it walks	it walks
+grammar	the happy wolf plays today	it plays	there shortcut	runs runs runs	it plays	hello short	it plays	it plays
+grammar	today a little dog sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	today a little boy runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little boy drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	the happy woman drinks today	it drinks	it it	it an	it drinks	it hello	it drinks	it drinks
+grammar	the happy girl plays today	it plays	it sits	runs runs runs runs	it plays	hello short	it plays	it plays
+grammar	today a little bear jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little boy walks	it walks	it walks	it walks	it walks	it walks	drinks	it walks
+grammar	the happy woman jumps today	it jumps	it eats	runs runs runs runs	runs runs runs runs plays	it you	it jumps	it jumps
+grammar	the happy dog plays today	it plays	it sits	runs runs runs runs	it plays	animal	it plays	it plays
+grammar	today a little rabbit jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	the happy fox drinks today	it drinks	hello ground	runs runs runs there	it	hello hard	it drinks	it drinks
+grammar	the happy bird runs today	it runs	tom shortcut eat	runs runs runs runs	it runs	hello short	it runs	it runs
+grammar	the happy man plays today	it plays	it sits	runs runs runs	it plays	hello short	it plays	it plays
+grammar	the happy dog runs today	it runs	tom shortcut	runs runs runs runs	it runs	it yes	it runs	it runs
+grammar	today a little dog sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little dog reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little bird sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy mouse plays today	it plays	it sits	runs runs runs runs	it plays	hello short	it runs	it plays
+grammar	today a little cat plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little child sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy fox jumps today	it jumps	hello fire	runs runs runs short	it jumps	animal	it plays	it jumps
+grammar	the happy woman eats today	it eats	it joe	runs runs runs runs runs	it eats	tom that is good	it eats	it eats
+grammar	the happy mouse sings today	it sings	reads it	reads it sings	it sings	hello it	it sings	it sings
+grammar	the happy dog eats today	it eats	it joe	runs runs runs runs runs	it eats	hello dirty	it eats	it eats
+grammar	the happy bear runs today	it runs	it sits	it runs	it runs	hello hard	it runs	it runs
+grammar	the happy child jumps today	it jumps	it eats	runs runs runs it	it jumps	it eats	it jumps	it jumps
+grammar	today a little mouse drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little boy sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy child drinks today	it drinks	it reads	it an	it drinks	it hello	it drinks	it drinks
+grammar	the happy woman sits today	it sits	reads sits reads sits	runs runs runs runs	it sits	model	it sits	it sits
+grammar	the happy boy walks today	it walks	tom is bad bad bad	it walks	it walks	hello it	it walks	it walks
+grammar	the happy woman reads today	it reads	reads reads	it sits	it reads	hello tom	it reads	it reads
+grammar	the happy rabbit eats today	it eats	it joe	runs runs runs	it eats	hello short	it runs	it eats
+grammar	the happy boy drinks today	it drinks	it reads	it an	it drinks	hello it	it drinks	it drinks
+grammar	today a little bird sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	the happy girl reads today	it reads	reads reads	it sits	it reads	hello short	it reads	it reads
+grammar	the happy man sits today	it sits	reads sits sits shortcut model	runs runs runs runs	it sits	model	it sits	it sits
+grammar	the happy bear walks today	it walks	bye bye light happy happy	it walks	it walks	hello it	it it	it walks
+grammar	the happy rabbit sleeps today	it sleeps	it sleeps	it joe	it sleeps	it hi	it it	it sleeps
+grammar	the happy cat eats today	it eats	it joe	runs runs runs runs runs	it eats	bye	it eats	it eats
+grammar	the happy wolf walks today	it walks	bye books eat some athens	it ben	it walks	hello hello	it walks	it walks
+grammar	the happy bird jumps today	it jumps	it eats	runs runs runs runs	it ben	hello short	it jumps	it jumps
+grammar	today a little boy reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	the happy wolf reads today	it reads	reads in	reads it sits	it reads	hello before	it reads	it reads
+grammar	today a little child runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	the happy woman sings today	it sings	reads it	it joe	it sings	hello tom	it sings	it sings
+grammar	the happy cat sits today	it sits	reads sits	runs runs runs runs	it sits	hello dirty	it sits	it sits
+grammar	today a little woman walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	today a little man sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	the happy rabbit sits today	it sits	reads sits	runs runs runs	it sits	hello short	it runs	it sits
+grammar	today a little fox drinks	it drinks	hello it	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little child sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy boy eats today	it eats	it joe	runs runs runs runs	it eats	bye	it eats	it eats
+grammar	today a little girl sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	today a little girl runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	the happy bear sits today	it sits	reads sits	runs runs runs runs	it sits	model	it runs	it sits
+grammar	today a little bird jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little mouse sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little child sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little bear runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little rabbit sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little fox sits	it sits	hello reads	hello sits	it sits	it sits	it sits	it sits
+grammar	the happy wolf sleeps today	it sleeps	sleeps hi there	it joe	it sleeps	bye	it sleeps	it sleeps
+grammar	the happy bear drinks today	it drinks	it it	it an	it drinks	hello hard	it it	it drinks
+grammar	today a little boy eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	the happy child reads today	it reads	reads reads	it sits	it reads	hello hard	it it	it reads
+grammar	today a little bird eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	the happy girl eats today	it eats	it joe	runs runs runs runs runs	it eats	before	it eats	it eats
+grammar	today a little bear plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	the happy boy jumps today	it jumps	hello fire	runs runs runs runs	runs runs runs runs plays	hello runs	it jumps	it jumps
+grammar	the happy boy sits today	it sits	reads sits sits shortcut model	runs runs runs runs	it sits	model	it sits	it sits
+grammar	the happy man reads today	it reads	reads reads	it sits	it reads	model	it it	it reads
+grammar	the happy dog walks today	it walks	tom that eat you some	it ben	it sue	hello short	it walks	it walks
+grammar	the happy dog jumps today	it jumps	hello fire	runs runs runs runs	it ben	animal	it jumps	it jumps
+grammar	today a little fox runs	it runs	animal	it runs	it runs	it runs	it runs	it runs
+grammar	today a little woman runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little woman sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy child runs today	it runs	it sits	runs runs runs runs	it runs	ground ground ground ground ground gets warm	it runs	it runs
+grammar	the happy fox sings today	it sings	reads it	bye hello joe	it sings	hello before	it sings	it
+grammar	the happy rabbit runs today	it runs	it sits	it runs	it runs	hello short	it runs	it runs
+grammar	the happy man runs today	it runs	it sits	runs runs runs runs	it runs	ground ground ground ground ground ground gets warm	it runs	it runs
+grammar	today a little mouse sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy dog sings today	it sings	reads it	ground reads it joe	it reads	hello hard	it sings	it sings
+grammar	today a little bear reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little rabbit runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little mouse plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little wolf walks	it walks	hello jumps	it walks	drinks drinks old full full	sleeps	drinks	it walks
+grammar	the happy man eats today	it eats	it joe	runs runs runs runs	it eats	tom is an	it eats	it eats
+grammar	the happy bird plays today	it plays	it sits	runs runs runs runs	it an	hello short	it plays	it plays
+grammar	the happy fox reads today	it reads	reads in	runs runs runs	it reads	hello before	it it	it reads
+grammar	today a little child jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little bird sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little rabbit sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	today a little rabbit plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	the happy boy sings today	it sings	reads it	it joe	it reads	hello ground	it sings	it sings
+grammar	today a little dog walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	the happy cat reads today	it reads	reads reads	reads it reads	it reads	hello dirty	it reads	it reads
+grammar	the happy man jumps today	it jumps	it eats	runs runs runs runs	runs runs runs runs plays	it joe	it jumps	it jumps
+grammar	today a little woman drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little boy jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	the happy girl sleeps today	it sleeps	it sleeps	it joe	it sleeps	tom that is good	it sleeps	it sleeps
+grammar	today a little mouse walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	the happy wolf eats today	it eats	it joe	runs runs runs	it joe	bye	it eats	it eats
+grammar	the happy mouse eats today	it eats	it joe	it eats	it eats	it hi	it runs	it eats
+grammar	today a little man reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little girl walks	it walks	it walks	it walks	it walks	it walks	it walks	it walks
+grammar	today a little rabbit sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little dog plays	it plays	it plays	it plays	it plays	runs	it plays	it plays
+grammar	the happy wolf sits today	it sits	reads bad	sits reads reads it sits	sits fire fire like	hello dirty	it sits	it sits
+grammar	today a little child reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	the happy fox plays today	it plays	hello gets	there there there	it plays	hello dirty	it plays	it plays
+grammar	the happy rabbit drinks today	it drinks	it it	it an	it drinks	hello hard	it it	it drinks
+grammar	the happy wolf drinks today	it drinks	hello gets	tom is sits sits an	it drinks	bye	it drinks	it drinks
+grammar	today a little boy sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	today a little cat sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little dog drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little girl eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	today a little bear sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy mouse drinks today	it drinks	it it	it plays	it drinks	it hello	it it	it drinks
+grammar	today a little bird runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little bird reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little fox walks	it walks	hello it	it walks	it walks	it walks	it walks	it walks
+grammar	today a little cat drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little girl plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	the happy bear eats today	it eats	it eats	runs runs runs runs runs	it eats	hello it	it runs	it eats
+grammar	today a little child drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little boy plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little wolf drinks	it drinks	it drinks	it drinks	it drinks	it walks	drinks	it drinks
+grammar	the happy cat plays today	it plays	it sits	runs runs runs runs	it plays	hello dirty	it plays	it plays
+grammar	the happy girl runs today	it runs	tom shortcut eat	it runs	it runs	ground ground ground ground ground warm	it runs	it runs
+grammar	the happy rabbit walks today	it walks	tom hello gets	it sue	it walks	it hi	it it	it walks
+grammar	the happy girl sits today	it sits	reads sits sits shortcut model	runs runs runs runs	it sits	hello short	it sits	it sits
+grammar	the happy bird drinks today	it drinks	it reads	it an	it ana	hello short	it drinks	it drinks
+grammar	the happy rabbit jumps today	it jumps	it eats	runs runs runs	it jumps	it there	it runs	it eats
+grammar	today a little wolf eats	it eats	it eats	it eats	it eats	sleeps	it eats	it eats
+grammar	today a little fox sings	it sings	it sings	hello shortcut	it sings	it sings	it sings	it sings
+grammar	the happy fox eats today	it eats	hello gets	runs runs runs	it eats	hello before	it runs	it eats
+grammar	the happy boy runs today	it runs	tom shortcut eat	it runs	it runs	hello short	it runs	it runs
+grammar	the happy woman walks today	it walks	it sleeps	it walks	it walks	reads	it walks	it walks
+grammar	the happy bird reads today	it reads	reads reads	reads it reads	it reads	hello short	it reads	it reads
+grammar	today a little bird plays	it plays	it plays	it plays	it plays	it plays	it plays	it plays
+grammar	today a little mouse sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	the happy rabbit plays today	it plays	it sits	runs runs runs	it plays	hello short	it runs	it plays
+grammar	today a little bear drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	today a little wolf reads	it reads	it reads	it reads	it ana	it reads	it reads	it reads
+grammar	today a little child eats	it eats	it eats	it eats	it eats	it eats	it eats	it eats
+grammar	today a little man runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little cat sits	it sits	it sits	it sits	it sits	it sits	it sits	it sits
+grammar	the happy dog drinks today	it drinks	it reads	it an	it drinks	hello short	it drinks	it drinks
+grammar	the happy boy sleeps today	it sleeps	tom model eat	it joe	it it	hello it	it sleeps	it sleeps
+grammar	today a little man jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	the happy child eats today	it eats	it joe	runs runs runs runs	it eats	tom is an	it eats	it eats
+grammar	today a little woman sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little girl drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	the happy fox sits today	it sits	reads reads	runs runs runs runs	it sits	hello dirty	it runs	it sits
+grammar	the happy child sleeps today	it sleeps	it sleeps	it eats	it sleeps	tom that is good	it sleeps	it sleeps
+grammar	the happy mouse sits today	it sits	reads sits	runs runs runs runs	it sits	reads	it runs	it sits
+grammar	today a little dog runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	the happy woman runs today	it runs	it sits	runs runs runs runs	it runs	reads	it runs	it runs
+grammar	today a little mouse jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps	it jumps
+grammar	today a little cat reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	today a little bear sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little woman sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	today a little fox reads	it reads	animal animal	hello shortcut	it reads	it reads	it reads	it reads
+grammar	the happy man sleeps today	it sleeps	it sleeps	it eats	it eats	tom that is good	it sleeps	it sleeps
+grammar	the happy fox sleeps today	it sleeps	hi there	it eats	it sleeps	hello before	it sleeps	it sleeps
+grammar	the happy bird walks today	it walks	tom that eat you some	it sue	it walks	hello short	it walks	it walks
+grammar	today a little mouse reads	it reads	it reads	it reads	it reads	it reads	it reads	it reads
+grammar	the happy child plays today	it plays	runs bye fast that eat	runs runs runs	it plays	hello short	it plays	it plays
+grammar	today a little wolf jumps	it jumps	hello jumps	it jumps	drinks drinks drinks empty empty	sleeps	drinks	it jumps
+grammar	today a little man drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	the happy rabbit sings today	it sings	reads it	reads it sings	it sings	it sings	it reads	it
+grammar	the happy woman plays today	it plays	it sits	runs runs runs runs	it plays	hello short	it plays	it plays
+grammar	the happy man drinks today	it drinks	it reads	it an	it drinks	tom that is in	it drinks	it drinks
+grammar	today a little mouse runs	it runs	it runs	it runs	it runs	it runs	it runs	it runs
+grammar	today a little bear sings	it sings	it sings	it sings	it sings	it sings	it sings	it sings
+grammar	today a little wolf runs	it runs	it runs	it runs	it plays	it eats	it runs	it runs
+grammar	the happy bird sleeps today	it sleeps	tom hi there	it joe	it sleeps	hello short	it sleeps	it sleeps
+category	give the category for eye	body part	after after far small far	body part	toy no no hot hot	a animal	toy	a model
+category	which class contains snake	reptile	color	open	dirty	sorry	well	a model
+category	which class contains cow	animal	animal	6	animal	i do not know	i i do not know	i do not know
+category	name the type of soup	food	down	eats	food	food	france	greece
+category	what group contains puzzle	toy	toy	toy	toy	fine	toy	toy
+category	give the category for snake	reptile	that	no	animal	can	reptile	some mexico
+category	what group contains duck	animal	animal	animal	animal	hello yes	animal	animal
+category	what group contains black	color	color	color	color	i i i i i i i i	color	color
+category	name the type of white	color	color	animal	old	color	good	hello there
+category	what category does this belong to apple	food	17	right	dry	right	sorry	fruit
+category	which class contains black	color	old	10	19	i i i i i i i i	i do not know	i i do not know
+category	which class contains banana	food	21	0	new	a model	i i do not know	fine
+category	what category does this belong to fruit	food	some	right	dry	down	food	9
+category	name the type of garden	place	place	place	place	place	small	i
+category	name the type of fox	animal	animal	hello	animal	day	day	hello
+category	which class contains leg	body part	after	a blue	off out late late can	fine	i i i not know	i i do not know
+category	what group contains ear	body part	body part	body part	body part	body part	place	body part
+category	which class contains mouse	animal	animal	no	hard	hello	hello there	i do not know
+category	what group contains brown	color	open	color	color	i do not know	color	color
+category	name the type of arm	body part	down last last white white	jumps empty empty plays am	toy no no	body part	night	body part
+category	what group contains school	place	place	place	place	am color	place	place
+category	which class contains carrot	food	23	dry	dark	hi	hello there	hello
+category	which class contains city	place	11	place	dublin	i do not know	i do not know	am color
+category	what category does this belong to cheese	food	italy	right	dry	down	food	food
+category	give the category for cat	animal	it	hello	animal	hello	animal	hello there
+category	what category does this belong to steam	gas	on	sad	fast	gas	gas	gas
+category	name the type of monkey	animal	animal	hello	animal	animal	fast	hello
+category	what group contains salmon	fish	color	color	toy	do	are	fish
+category	what category does this belong to bee	insect	on	sad	fast	get	insect	insect
+category	which class contains eye	body part	after	a 14	off late off mexico delhi	fine	fine	i i do not know
+category	give the category for house	place	small	place	color	am	color	am up
+category	give the category for salmon	fish	that	no	animal	solid	fish	drink france
+category	name the type of ice	solid	cold	short	delhi	star	17	hi there
+category	what group contains dog	animal	animal	animal	animal	hello yes	animal	animal
+category	name the type of pear	food	17	eats	food	food	1	india
+category	which class contains horse	animal	animal	hard	it	hello animal	i do not know	hello there
+category	give the category for farm	place	small	yes	place	i do not know	am fine	am
+category	what category does this belong to cow	animal	happy	fast	part	animal	animal	animal
+category	name the type of foot	body part	last bad bad brasilia brasilia	walks walks hi there	full full out sleeps walks	body part	after	body part
+category	which class contains bear	animal	animal	animal	hard	color	hello there	hello hello
+category	what category does this belong to eye	body part	1 1 1 italy 1	night	right	body part	body part	body part
+category	what group contains green	color	color	toy	color	color	color	color
+category	name the type of frog	animal	animal	animal	animal	day	fast	hello
+category	name the type of eye	body part	out food food food food	out out full full full	full full more new	body part	night	body part
+category	give the category for school	place	small	place	place	am 10	place	i do not know
+category	what group contains house	place	place	place	place	place	place	place
+category	what category does this belong to ice	solid	sad	warm	cold	vehicle	solid	solid
+category	name the type of cow	animal	animal	hello	animal	animal	part	hello
+category	which class contains eagle	bird	color	open	dirty	brown	pink	sorry
+category	which class contains rabbit	animal	animal	long	it	hello hello	i do not know	hello there
+category	what category does this belong to car	vehicle	warm	sad	sad	is	vehicle	vehicle
+category	give the category for bear	animal	it	hello	hello	animal	animal	hello there
+category	which class contains ear	body part	after	sorry sorry brown	slow dry dry dry dry	fine	i i do not know	i i do not know
+category	which class contains fruit	food	right	food	dry	morning	hi there	there
+category	give the category for hand	body part	well brown brown brown brown	a happy	toy no hot short good	a animal	toy	am toy
+category	what group contains cow	animal	animal	animal	animal	hello yes	animal	animal
+category	which class contains hand	body part	after	sorry spain germany	off empty off off empty	fine	i i do not know	am 12
+category	what group contains fruit	food	dry	food	food	food	food	food
+category	what group contains foot	body part	body part	body part	body part	body part	body part	body part
+category	what group contains kite	toy	toy	toy	toy	fine	color	toy
+category	which class contains oak	tree	color	open	dirty	books	pink	flower
+category	what group contains pear	food	food	food	food	food	food	food
+category	what category does this belong to pig	animal	on	fast	fast	animal	day	animal
+category	what group contains nose	body part	body part	body part	body part	body part	body part	body part
+category	name the type of apple	food	food	new	food	29	reptile	liquid
+category	what category does this belong to frog	animal	fast	fast	part	animal	animal	animal
+category	what group contains monkey	animal	animal	animal	animal	hello yes	animal	animal
+category	what category does this belong to eagle	bird	on	sad	fast	bird	bird	bird
+category	which class contains fish	animal	animal	no	on	i do not know	hello there	i do not know
+category	name the type of leg	body part	down last last brasilia white	jumps out full full full	full full out hi am	body part	night	fine
+category	name the type of farm	place	cold	place	place	place	low	am
+category	name the type of park	place	place	place	empty	11	low	am
+category	what group contains whale	mammal	color	color	toy	pink	pink	pink
+category	which class contains yellow	color	up	lisbon	lisbon	i i i i i i i i	i do do not know	i i do not know
+category	give the category for egg	food	down	no	food	morning	hi	food
+category	what group contains pink	color	open	color	color	color	color	color
+category	what category does this belong to city	place	sad	warm	low	small	place	place
+category	name the type of doll	toy	toy	toy	toy	color	hot	fine
+category	give the category for tiger	animal	animal	animal	animal	animal	animal	hello there
+category	which class contains cat	animal	animal	long	hard	i	hello there	hello there
+category	give the category for rose	flower	that	hi	no	know	flower	know
+category	name the type of kite	toy	20	light	toy	toy	eat	toy
+category	name the type of ball	toy	fly	canberra	full	toy	rain	toy
+category	what category does this belong to cat	animal	ground	sad	fast	animal	animal	i do not know
+category	give the category for pig	animal	day	animal	animal	animal	color	hello there
+category	what group contains bear	animal	animal	animal	animal	animal	animal	animal
+category	what category does this belong to bird	animal	ground	sad	fast	part	color	animal
+category	what category does this belong to kite	toy	fast	1	happy	sleep	wet	28
+category	give the category for car	vehicle	first	brown pink hot	no	like	like pink	help
+category	which class contains pig	animal	animal	animal	yes	i do not know	i do not know	hello there
+category	what category does this belong to yellow	color	left	part	up	color	color	color
+category	what category does this belong to beach	place	15	sad	closed	small	place	place
+category	which class contains frog	animal	animal	6	animal	hello there	i do not know	i do not know
+category	which class contains sun	star	2	nose	ears	hi	i	i
+category	what category does this belong to black	color	2	up	small	place	color	color
+category	what category does this belong to doll	toy	happy	right	high	toy	toy	28
+category	name the type of head	body part	food food down down last	empty empty empty empty far	toy no no	body part	after	fine
+category	name the type of pink	color	day	bye	do	wet	eat	hello there
+category	name the type of oak	tree	animal	hard	color	tree	tree	tree
+category	name the type of ear	body part	down last last brasilia white	jumps out out full full	toy no no	body part	night	a model
+category	what group contains farm	place	place	place	place	color	place	place
+category	give the category for kite	toy	yellow	light	no	fine	fine	fine
+category	what category does this belong to rice	food	17	down	dry	down	food	food
+category	what category does this belong to sun	star	warm	warm	on	30	solid	star
+category	what category does this belong to park	place	paris	sad	small	place	place	color
+category	what category does this belong to duck	animal	on	fast	animal	animal	day	animal
+category	name the type of salmon	fish	animal	hard	color	fish	fish	fish
+category	give the category for monkey	animal	part	animal	animal	hello	animal	hello hello
+category	which class contains steam	gas	color	open	dirty	i	i do not know	portugal
+category	what group contains hand	body part	body part	body part	body part	toy	body part	body part
+category	name the type of black	color	old	color	color	color	beijing	i
+category	what category does this belong to town	place	sad	place	low	am	place	i do not know
+category	what category does this belong to carrot	food		dry	dry	happy	star	planet
+category	what category does this belong to monkey	animal	on	fast	part	animal	day	animal
+category	what group contains earth	planet	color	color	toy	there	like	planet
+category	name the type of car	vehicle	in	model are	early	planet	vehicle	vehicle
+category	which class contains blue	color	up	blue	empty	i i i i i i i i	i do not know	i i do not know
+category	give the category for nose	body part	well well well a on	a happy	toy no hot hot yes	a animal	toy	fine
+category	what group contains ball	toy	open	toy	toy	fine	toy	toy
+category	name the type of bird	animal	hard	hello runs	animal	22	part	hello like
+category	which class contains garden	place	place	place	closed	i do not know	i i do not know	am color
+category	what category does this belong to soup	food	tokyo	dry	right	down	food	food
+category	give the category for frog	animal	animal	animal	animal	animal	i do not know	hello there
+category	name the type of mouse	animal	animal	it walks	hard	animal	animal	hello
+category	name the type of steam	gas	animal	hard	color	gas	gas	hello there
+category	give the category for green	color	wet	animal	old	color	color	i do not know
+category	name the type of bee	insect	animal	hard	color	gas	insect	insect
+category	what category does this belong to green	color	left	part	part	color	color	wet
+category	what category does this belong to arm	body part	1 1 1 1 italy	right	dry	well	body part	body part
+category	what group contains rose	flower	day	toy	toy	fine	flower	know
+category	name the type of sun	star	2	blue	blue	22	fish	ireland
+category	what group contains today	body part	animal	color	color	i do not know	color	color
+category	give the category for oak	tree	that	no	animal	satellite	eat eat some	eat some 9
+category	what category does this belong to whale	mammal	on	sad	fast	mammal	mammal	mammal
+category	what category does this belong to nose	body part	italy 1 italy 1 1	right	right	meow	place	body part
+category	what category does this belong to cake	food	17	right	dry	down	yes	food
+category	what group contains egg	food	food	food	food	food	food	food
+category	what group contains car	vehicle	toy	toy	color	right	shortcut	is
+category	give the category for horse	animal	hard	hello	it	animal	color	hello runs
+category	what category does this belong to school	place	low	dark	small	welcome	i do not know	fine
+category	what category does this belong to hand	body part	italy 1 1 italy 1	right	right	sorry	place	body part
+category	name the type of city	place	color	color	place	place	low	color
+category	give the category for arm	body part	night small far far small	a in	no hot no good books	a animal	toy	a part
+category	which class contains pink	color	left	know	drink	fine	i do do not know	i i do not know
+category	give the category for duck	animal	part	animal	animal	animal	animal	hello there
+category	what category does this belong to today	body part	on	sad	fast	part	i bye	color
+category	name the type of beach	place	place	place	place	place	less	i
+category	give the category for ear	body part	night small small far far	toy morning morning a on	no no hot hot hot	a animal	toy	a part
+category	what group contains horse	animal	animal	animal	animal	animal	animal	animal
+category	what group contains carrot	food	dry	food	food	morning	yes	there
+category	what group contains frog	animal	animal	animal	animal	hello yes	color	animal
+category	which class contains cheese	food	new	no	food	morning	fine	there
+category	name the type of hand	body part	new delhi	out out full full full	full full full off	body part	after	a model
+category	which class contains dog	animal	hard	no	hard	animal	animal	i i do not know
+category	what category does this belong to water	liquid	left	wet	wet	liquid	planet	open
+category	which class contains soup	food	17	food	dry	morning	fine	toy
+category	name the type of rose	flower	hard	hello	color	flower	flower	flower
+category	give the category for rabbit	animal	tom	hello	hello	hello	i do not know	hello there
+category	which class contains head	body part	out body	a in	out light body	a animal	fine	i i do not know
+category	which class contains kite	toy	big	eyes	rest	i do do woof	i do do not know	fine
+category	give the category for garden	place	small	place	place	am 10	place	am i
+category	which class contains duck	animal	animal	before	animal	i do not know	hello there	i do not know
+category	name the type of moon	satellite	animal	hard	color	satellite	satellite	satellite
+category	give the category for moon	satellite	that	no	animal	books	books	books
+category	give the category for eagle	bird	that	no	animal	fruit	pink	brown
+category	give the category for head	body part	body part	no food am night	no hot no good bye	a animal	toy	fine
+category	what category does this belong to rabbit	animal	ground	sad	part	animal	animal	animal
+category	what category does this belong to ball	toy	france	sad	big	night	toy	toy
+category	name the type of town	place	small	place	color	am	small	am
+category	what group contains city	place	place	place	place	color	place	place
+category	what group contains tiger	animal	animal	animal	animal	hello yes	animal	animal
+category	which class contains beach	place	place	place	closed	am i	i i do not know	am color
+category	give the category for rice	food	down	food	food	food	no	morning
+category	which class contains house	place	small	place	closed	am i	i i do not know	i i do not know
+category	what category does this belong to earth	planet	on	sad	fast	planet	planet	color
+category	what group contains mouse	animal	animal	animal	animal	animal	animal	hello
+category	which class contains today	body part	hard	walks	woof	i do not know	i i do not know	i i do not know
+category	give the category for apple	food	down	no	food	sorry	fine	sorry
+category	what category does this belong to puzzle	toy	happy	cold	big	toy	toy	toy
+category	name the type of green	color	6	animal	old	color	part	hello there
+category	what group contains oak	tree	color	color	toy	books	eat	tree
+category	name the type of brown	color	fast	do	do	wet	is	hello there
+category	what group contains soup	food	food	food	food	food	food	food
+category	what group contains arm	body part	body part	body part	body part	body part	body part	body part
+category	which class contains puzzle	toy	toy	toy	canberra	fine	fine	fine
+category	which class contains water	liquid	wet	wet	wet	liquid	hi	fine
+category	which class contains monkey	animal	animal	day	animal	i do not know	i do not know	i do not know
+category	name the type of blue	color	18	color	color	color	up	hello like
+category	give the category for beach	place	place	yes	color	am do	am fine	am i
+category	what category does this belong to fish	animal	on	fast	fast	animal	animal	i do not know
+category	what category does this belong to sheep	animal	fast	fast	part	animal	animal	animal
+category	give the category for pink	color	left	i	i	do	color	i
+category	name the type of red	color	up	color	color	place	left	hello there
+category	give the category for cow	animal	part	animal	animal	animal	animal	hello there
+category	what category does this belong to horse	animal	on	sad	animal	animal	animal	animal
+category	what group contains park	place	place	place	place	place	place	place
+category	what group contains pig	animal	animal	animal	animal	hello food	animal	animal
+category	what category does this belong to lion	animal	on	fast	part	animal	day	animal
+category	what group contains steam	gas	color	color	toy	am	am ireland	gas
+category	what category does this belong to brown	color	left	dark	left	am	i	wet
+category	give the category for carrot	food	books	no	day	hi there	star	that
+category	name the type of pig	animal	animal	hello	animal	animal	day	hello like
+category	what category does this belong to blue	color	on	part	color	color	color	do not know
+category	what category does this belong to bear	animal	on	sad	part	animal	animal	wet
+category	give the category for leg	body part	night far far small far	fine a up	no no good hello	a animal	toy	am sleep well
+category	what category does this belong to foot	body part	1 italy 1 1 italy	right	down	soft	place	body part
+category	what group contains head	body part	body part	body part	body part	body part	body part	body part
+category	name the type of earth	planet	animal	hard	color	planet	planet	planet
+category	give the category for brown	color	left	i	i	do	i	i
+category	what category does this belong to leg	body part	1 1 italy 1 italy	right	down night night night night	ben gets day	place	body part
+category	what group contains blue	color	color	color	color	i do not do	color	color
+category	give the category for fox	animal	day	animal	animal	hello	hello like	hello there
+category	name the type of banana	food	cold	new	food	8	near	ireland
+category	give the category for fruit	food	some	food	food	food	no	hi there
+category	which class contains earth	planet	color	open	dirty	not	i not know	planet
+category	give the category for dog	animal	tom	hello	hello	animal	animal	hello runs
+category	give the category for cake	food	food	no	no	morning	food	a model
+category	give the category for red	color	first	color	color	color	color	i do not know
+category	give the category for bee	insect	that	no	animal	gas	get	get some rest
+category	what group contains yellow	color	color	color	color	i do not know	color	color
+category	give the category for today	body part	hello	hello	hello	i do not know	i do not know	i do not know
+category	what category does this belong to white	color	2	part	cold	color	color	color
+category	name the type of bear	animal	animal	hello runs	hard	animal	animal	hello like
+category	what category does this belong to pink	color	left	sad	left	do	i	closed
+category	give the category for fish	animal	in	animal	animal	hello	animal	i do not know
+category	what group contains beach	place	place	place	place	color	place	place
+category	what category does this belong to moon	satellite	on	sad	fast	satellite	satellite	satellite
+category	what group contains rabbit	animal	animal	animal	animal	hello food	animal	animal
+category	which class contains fox	animal	animal	light	hard	i	i do not know	i do not know
+category	give the category for mouse	animal	tom	hello	animal	hello	hello	hello there
+category	give the category for town	place	small	place	animal	am color	color	am
+category	give the category for soup	food	down	food	no	food	no	food
+category	what group contains eye	body part	body part	body part	body part	body part	body part	body part
+category	what category does this belong to salmon	fish	on	sad	fast	fish	fish	fish
+category	what category does this belong to farm	place	15	small	closed	small	place	11
+category	give the category for bread	food	some	no	no	morning	no	food
+category	what group contains red	color	color	color	color	i do not know	color	color
+category	which class contains school	place	11	place	place	i i do not know	i am fine	am color
+category	what category does this belong to rose	flower	ground	fast	happy	flower	solid	flower
+category	name the type of today	body part	hard	it jumps	old	26	fast	hello there
+category	what group contains eagle	bird	color	color	toy	brown	brown	bird
+category	which class contains bread	food	9	food	dry	a	hi	yes
+category	give the category for park	place	small	yes	short	place	i do not know	am
+category	what group contains bread	food	food	food	food	food	food	food
+category	what group contains doll	toy	toy	toy	toy	fine	toy	toy
+category	what group contains cheese	food	food	food	food	food	food	food
+category	name the type of house	place	cold	place	color	place	15	am
+category	what group contains cake	food	food	food	food	food	food	food
+category	give the category for sun	star	2	1	blue	bye	solid	bye
+category	what category does this belong to tiger	animal	on	sad	animal	animal	animal	animal
+opposite	give the opposite for left	right	right	right	right	can	books	right
+opposite	the opposite word for dark	light	light	light	light	bye	books	light
+opposite	give the opposite for no	yes	yes	yes	yes	yes	i do not know	i do not know
+opposite	reverse the meaning of bad	good	good	sings	green	good	good	good
+opposite	the opposite word for old	new	long	new	new	food	food	new
+opposite	give the opposite for in	out	out	out	out	empty	toy	full
+opposite	reverse the meaning of yes	no	no	no	no	toy	no	toy
+opposite	reverse the meaning of before	after	after	after	after	red	after	near
+opposite	what is the reverse of up	down	down	down	down	hot	food	down
+opposite	say a word opposite to new	old	old	old	old	old	old	old
+opposite	say a word opposite to old	new	new	new	new	new	new	new
+opposite	please provide an opposite of old	new	short short short bad bad	new	new	new	short	short
+opposite	please provide an opposite of hot	cold	bad	bad	cold	is	cold	cold
+opposite	what is the reverse of empty	full	canberra	full	full	full	full	full
+opposite	reverse the meaning of day	night	night	night	night	night	night	night
+opposite	say a word opposite to small	big	toy	toy	big	big	big	big
+opposite	reverse the meaning of hot	cold	gets	runs	bad	brasilia	cold	welcome
+opposite	please provide an opposite of before	after	far	after	after	after	after	after
+opposite	say a word opposite to empty	full	full	full	full	full	full	full
+opposite	please provide an opposite of night	day	left	before	day	books	day	day
+opposite	what is the reverse of after	before	before	before	before	before	before	before
+opposite	give the opposite for small	big	big	big	big	toy	toy	big
+opposite	the opposite word for night	day	animal	day	day	bye	do	day
+opposite	the opposite word for closed	open	open	open	open	do	know	know
+opposite	say a word opposite to day	night	toy	big	night	night	night	night
+opposite	give the opposite for clean	dirty	dirty	dirty	dirty	fire	bye	dirty
+opposite	the opposite word for right	left	up	left	left	drink	drink	left
+opposite	the opposite word for in	out	toy	out	new	empty	toy	out
+opposite	say a word opposite to late	early	early	early	early	early	early	early
+opposite	reverse the meaning of light	dark	dark	dark	dark	dark	dark	not
+opposite	the opposite word for yes	no	no	no	no	animal	fine	color
+opposite	give the opposite for empty	full	full	full	full	toy	fine	walks
+opposite	give the opposite for new	old	old	long	old	color	color	i do not know
+opposite	say a word opposite to no	yes	yes	yes	yes	yes	yes	yes
+opposite	reverse the meaning of short	long	long	sleeps	long	cairo	long	long
+opposite	give the opposite for dark	light	light	light	light	bye	books	books
+opposite	give the opposite for before	after	after	after	after	after	near	near
+opposite	the opposite word for on	off	rest	off	off	off	know	off
+opposite	what is the reverse of off	on	ground	on	on	on	on	on
+opposite	give the opposite for last	first	first	in	first	first	i	ana cold
+opposite	say a word opposite to in	out	out	out	new	body	out	out
+opposite	what is the reverse of in	out	out	out	out	out	out	out
+opposite	please provide an opposite of yes	no	hot	no	no	no	animal	no
+opposite	please provide an opposite of open	closed	low	closed	closed	closed	closed	closed
+opposite	the opposite word for good	bad	bad	bad	in delhi	part	that is good	i do not know
+opposite	give the opposite for near	far	far	far	far	far	far	an
+opposite	give the opposite for on	off	off	off	off	off	fly	more
+opposite	what is the reverse of slow	fast	part	fast	fast	fast	fast	fast
+opposite	what is the reverse of first	last	last	last	last	last	last	last
+opposite	say a word opposite to before	after	out	after	after	after	after	after
+opposite	give the opposite for off	on	on	on	on	day	on	ground ground gets
+opposite	the opposite word for clean	dirty	dirty	dirty	dirty	fire	bye	dirty
+opposite	say a word opposite to dirty	clean	clean	clean	clean	clean	clean	clean
+opposite	the opposite word for early	late	late	late	late	can	books	late
+opposite	give the opposite for old	new	new	new	new	food	food	eats
+opposite	the opposite word for empty	full	full	full	full	toy	fine	walks
+opposite	reverse the meaning of long	short	short short short short short	short	short	delhi	short	short
+opposite	say a word opposite to high	low	low	low	closed	low	low	low
+opposite	give the opposite for open	closed	closed	closed	closed	not	do not	closed
+opposite	please provide an opposite of dry	wet	left	wet	wet	wet	wet	wet
+opposite	the opposite word for fast	slow	28	slow	slow	closed	sorry	open
+opposite	reverse the meaning of open	closed	closed	closed	closed	27	closed	closed
+opposite	say a word opposite to clean	dirty	dirty	dirty	dirty	dirty	dirty	dirty
+opposite	reverse the meaning of on	off	off	off	off	ice	off	off
+opposite	give the opposite for late	early	early	early	early	do	do	bob drink is an
+opposite	reverse the meaning of last	first	first	first	first	blue	first	ana
+opposite	what is the reverse of hot	cold	gets	short	short	bad	cold	cold
+opposite	say a word opposite to big	small	place	place	small	small	small	small
+opposite	please provide an opposite of down	up	left	up	up	up	up	up
+opposite	please provide an opposite of in	out	after	out	out	off	empty	out
+opposite	please provide an opposite of near	far	far	far	far	far	far	far
+opposite	the opposite word for happy	sad	fast	sad	sad	is	that	sad
+opposite	what is the reverse of down	up	up	up	up	up	up	up
+opposite	give the opposite for dirty	clean	clean	clean	clean	books	light	clean
+opposite	say a word opposite to off	on	on	on	on	on	fast	on
+opposite	say a word opposite to less	more	more	more	more	more	more	more
+opposite	reverse the meaning of happy	sad	gets	sad	sad	sad	sad	get
+opposite	what is the reverse of old	new	new	new	new	new	new	new
+opposite	what is the reverse of day	night	night	body	night	night	night	night
+opposite	reverse the meaning of fast	slow	soft	slow	slow	slow	slow	open
+opposite	say a word opposite to dry	wet	wet	wet	wet	wet	wet	wet
+opposite	say a word opposite to slow	fast	fast	fast	fast	fast	fast	fast
+opposite	please provide an opposite of dark	light	happy	light	light	light	day	light
+opposite	give the opposite for closed	open	open	open	open	do	know	know
+opposite	what is the reverse of dirty	clean	clean before tom france france	clean	clean	more	clean	clean
+opposite	please provide an opposite of light	dark	sad sad	dark	dark	dark	dark	dark
+opposite	the opposite word for after	before	before	before	before	before	before	before
+opposite	the opposite word for up	down	no	down	down	there	hello there	hello there
+opposite	the opposite word for new	old	old	old	old	color	i do not know	i do not know
+opposite	please provide an opposite of dirty	clean	0 clean before before tom	clean	clean	clean	clean	before
+opposite	reverse the meaning of empty	full	canberra	full	full	canberra	full	walks
+opposite	please provide an opposite of left	right	right	right	right	right	dark	right
+opposite	what is the reverse of open	closed	closed	closed	closed	closed	closed	closed
+opposite	reverse the meaning of down	up	up	up	up	up	up	are
+opposite	say a word opposite to yes	no	no	no	no	no	no	no
+opposite	reverse the meaning of less	more	4 clean tom	more	more	more	more	fly
+opposite	what is the reverse of long	short	short	short	delhi	delhi	short	short
+opposite	give the opposite for right	left	left	left	left	do	drink	drink pink
+opposite	what is the reverse of on	off	off	off	off	ice	off	off
+opposite	please provide an opposite of after	before	before before	before	before	before	before	before
+opposite	the opposite word for down	up	up	up	up	i	i do do not know	are small
+opposite	say a word opposite to up	down	food	down	down	down	down	down
+opposite	please provide an opposite of no	yes	dark	yes	yes	yes	yes	yes
+opposite	give the opposite for low	high	high	high	high	do	know	pink
+opposite	please provide an opposite of low	high	high	high	high	pink	high	high
+opposite	what is the reverse of closed	open	open	open	open	open	open	open
+opposite	the opposite word for before	after	near	after	after	well	ben	after
+opposite	say a word opposite to far	near	full	near	near	near	near	near
+opposite	what is the reverse of dark	light	light	light	light	open	light	light
+opposite	please provide an opposite of far	near	near	near	near	near	first	near
+opposite	the opposite word for bad	good	good	good	good	hot	hot	good hello
+opposite	reverse the meaning of left	right	some	light	right	tokyo	right	brown
+opposite	give the opposite for long	short	short	short	short	yes	animal	i do not know
+opposite	the opposite word for day	night	toy	night	night	am	body	night
+opposite	please provide an opposite of new	old	early	old	old	old	old	old
+opposite	what is the reverse of less	more	4 clean before tom france	more	more	more	more	more
+opposite	reverse the meaning of near	far	far	far	far	far	far	far
+opposite	what is the reverse of yes	no	no	no	no	no	no	no
+opposite	reverse the meaning of wet	dry	dry	dry	dry	dry	dry	dry
+opposite	please provide an opposite of fast	slow	low	slow	slow	slow	closed	slow
+opposite	please provide an opposite of slow	fast	fast	fast	fast	that	fast	fast
+opposite	the opposite word for hot	cold	yes	bad	there	fire	shortcut	there
+opposite	give the opposite for down	up	up	up	up	i	i	are welcome
+opposite	reverse the meaning of far	near	near	near	near	near	near	near
+opposite	reverse the meaning of early	late	late	mia	late	late	late	late
+opposite	what is the reverse of wet	dry	dry	dry	dry	slow	dry	dry
+opposite	what is the reverse of dry	wet	color	wet	wet	wet	wet	wet
+opposite	the opposite word for last	first	old	first	first	up	i do do not know	ana
+opposite	reverse the meaning of sad	happy	happy	books	happy	light	no	know
+opposite	reverse the meaning of in	out	out	out	out	dublin	out	out
+opposite	reverse the meaning of no	yes	yes	yes	yes	place	yes	place
+opposite	reverse the meaning of new	old	old	full	lisbon	lisbon	old	drinks
+opposite	reverse the meaning of low	high	high	high	high	mammal	high	pink
+opposite	the opposite word for less	more	more	more	more	know	know	fly
+opposite	what is the reverse of far	near	near	near	near	near	near	near
+opposite	what is the reverse of light	dark	yes	dark	dark	closed	dark	dark
+opposite	the opposite word for no	yes	yes	yes	yes	yes	i do not know	am
+opposite	please provide an opposite of long	short	bad bad bad	short	short	short	short	short
+opposite	reverse the meaning of night	day	day	light	day	do	day	day
+opposite	what is the reverse of clean	dirty	dirty dirty	dirty	water	less	dirty	dirty
+opposite	the opposite word for dirty	clean	clean	clean	clean	books	light	clean
+opposite	what is the reverse of big	small	small	place	small	small	small	small
+opposite	the opposite word for slow	fast	part	fast	fast	bye	that	fast
+opposite	please provide an opposite of early	late	warm	late	late	late	dirty	late
+opposite	give the opposite for bad	good	good	good	good	no	hot	good hello
+opposite	please provide an opposite of clean	dirty	warm warm	dirty	dirty	dirty	dirty	dirty
+opposite	please provide an opposite of bad	good	0	good	good	good	good	good
+opposite	say a word opposite to low	high	high	high	high	high	high	high
+opposite	what is the reverse of more	less	ears	less	to	wet	less	less
+opposite	please provide an opposite of first	last	bad bad bad	last	1	last	bad	last
+opposite	reverse the meaning of old	new	new	new	new	athens	new	out
+opposite	reverse the meaning of high	low	get	low	low	berlin	low	get
+opposite	what is the reverse of small	big	big	big	big	big	big	big
+opposite	say a word opposite to short	long	long	long	long	long	long	long
+opposite	give the opposite for day	night	night	night	night	am	body	well
+opposite	the opposite word for big	small	place	small	small	small	am	i do not know
+opposite	the opposite word for late	early	early	early	early	do not know	do	bob wet
+opposite	say a word opposite to closed	open	open	open	open	open	open	open
+opposite	say a word opposite to right	left	left	left	left	left	left	left
+opposite	please provide an opposite of empty	full	full	full	full	full	early	full
+opposite	say a word opposite to wet	dry	dry	dry	dry	dry	dry	dry
+opposite	reverse the meaning of first	last	last	good	last	last	last	after
+opposite	what is the reverse of bad	good	good	good	good	good	good	good
+opposite	give the opposite for happy	sad	sad	sad	sad	is	fast	low
+opposite	please provide an opposite of right	left	left	left	left	left	left	left
+opposite	give the opposite for less	more	more	more	more	know	know	fly
+opposite	give the opposite for sad	happy	happy	happy	happy	bye	books	sleep sleep
+opposite	say a word opposite to long	short	short	short	short	short	short	short
+opposite	say a word opposite to good	bad	bad	bad	bad	bad	bad	bad
+opposite	say a word opposite to down	up	up	up	up	up	up	up
+opposite	the opposite word for dry	wet	wet	wet	wet	do	do	do not open
+opposite	say a word opposite to light	dark	dark	dark	dark	dark	dark	dark
+opposite	please provide an opposite of closed	open	high	open	open	open	wet	open
+opposite	give the opposite for good	bad	bad	bad	in	part	that is good	i do not know
+opposite	what is the reverse of late	early	early	early	early	early	early	early
+opposite	please provide an opposite of short	long	long	long	long	long	hard	long
+opposite	reverse the meaning of slow	fast	that	fast	fast	30	fast	drink
+opposite	give the opposite for short	long	long	long	long	no	no	sleeps
+opposite	the opposite word for light	dark	yes	dark	dark	day	bye	dark
+opposite	what is the reverse of last	first	first	first	first	first	first	first
+opposite	the opposite word for short	long	long	long	long	animal	no	long
+opposite	please provide an opposite of up	down	down	down	down	lm	cold	down
+opposite	please provide an opposite of off	on	on on 2	on	on	on	on	on
+opposite	what is the reverse of near	far	far	far	far	black	far	far
+opposite	say a word opposite to left	right	right	right	happy	right	right	right
+opposite	give the opposite for yes	no	no	no	no	animal	fine	i do not know
+opposite	what is the reverse of right	left	up	left	left	left	left	left
+opposite	reverse the meaning of small	big	big	big	big	20	big	sleep
+opposite	please provide an opposite of high	low	low	low	low	low	low	low
+opposite	please provide an opposite of good	bad	bad bad bad brasilia brasilia	bad bad bad bad bad	bad	bad	bad	bad
+opposite	the opposite word for high	low	low	low	low	get	get brown	low
+opposite	say a word opposite to fast	slow	slow	slow	slow	closed	slow	slow
+opposite	the opposite word for wet	dry	24	dry	dry	books	can	dry
+opposite	give the opposite for big	small	small	small	small	small	color	i do not know
+opposite	please provide an opposite of happy	sad	sad	sad	sad	is	sad	sad
+opposite	what is the reverse of no	yes	yes	yes	yes	place	yes	yes
+opposite	what is the reverse of sad	happy	hot	happy	happy	open	no	happy
+opposite	please provide an opposite of small	big	high	big	big	big	up	big
+opposite	please provide an opposite of day	night	night	night	night	well	night	night
+opposite	give the opposite for up	down	down	down	down	there	hi there	hello there
+opposite	reverse the meaning of clean	dirty	dirty	dirty	dirty	dirty	dirty	fire
+opposite	give the opposite for hot	cold	cold	cold	cold	shortcut	is	shortcut lm
+opposite	what is the reverse of night	day	day	light	day	wet	day	day
+opposite	say a word opposite to first	last	new	last	last	last	last	last
+opposite	what is the reverse of early	late	late	late	late	off	late	late
+opposite	reverse the meaning of up	down	down	down	down	lm	animal	hello there
+opposite	say a word opposite to dark	light	light	light	light	light	light	light
+opposite	what is the reverse of left	right	right	dry	right	right	right	right
+opposite	the opposite word for near	far	empty	far	far	an animal	far	far
+opposite	give the opposite for early	late	late	late	late	can	books	clean
+opposite	reverse the meaning of off	on	ground	on	on	on	on	on
+opposite	say a word opposite to night	day	day	day	day	day	day	day
+opposite	reverse the meaning of dry	wet	wet	wet	wet	26	wet	do not know
+opposite	give the opposite for night	day	day	day	day	bye	do	bye
+opposite	reverse the meaning of good	bad	sits sits sits	joe you model are are	bad far bad first lisbon	in	in	bad
+opposite	the opposite word for low	high	high	high	high	do	know	high
+opposite	reverse the meaning of right	left	left	left	left	beijing	left	drink
+opposite	say a word opposite to early	late	late	late	late	late	late	late
+opposite	the opposite word for left	right	rome	right	right	can	eat	right
+opposite	give the opposite for after	before	before	before	before	before	day	before
+opposite	please provide an opposite of wet	dry	sad	dry	dry	dry	dark	dry
+opposite	say a word opposite to last	first	first	first	first	first	first	first
+opposite	say a word opposite to after	before	before	before	before	before	before	before
+opposite	give the opposite for more	less	less	dirty	early	i	wet	i do not know
+opposite	the opposite word for sad	happy	no	happy	happy	bye	bye	fine
+opposite	say a word opposite to on	off	off	off	off	off	off	off
+opposite	give the opposite for dry	wet	wet	wet	wet	do	do	do not open
+opposite	say a word opposite to more	less	less	closed	less	less	less	less
+opposite	the opposite word for far	near	near	near	near	drinks	near	near
+opposite	reverse the meaning of dark	light	light	light	light	books	light	know
+opposite	say a word opposite to bad	good	long	good	good	good	good	good
+opposite	reverse the meaning of after	before	before	before	before	orange	before	before
+opposite	please provide an opposite of sad	happy	drink	0	happy	light	day	happy
+opposite	please provide an opposite of less	more	4 4 0 long long	more	more	more	early	more
+opposite	give the opposite for first	last	last	last	last	down	hot	last
+opposite	give the opposite for wet	dry	dry	dry	dry	can	books	dry
+opposite	say a word opposite to hot	cold	yes	cold	yes	cold	cold	cold
+opposite	the opposite word for small	big	toy	big	big	color	fine	big
+opposite	reverse the meaning of dirty	clean	clean tom france 0 stay	sam france clean	clean	clean	clean	sam
+opposite	what is the reverse of high	low	low	low	low	low	low	low
+opposite	say a word opposite to sad	happy	light	happy	happy	fast	happy	happy
+opposite	the opposite word for long	short	short	short	short hard hard hard it	yes	yes	i do not know
+opposite	reverse the meaning of more	less	earth	dublin	to	wet	less	woof
+opposite	say a word opposite to near	far	empty	far	far	far	far	far
+opposite	reverse the meaning of big	small	small	small	small	19	small	i i do not know
+opposite	what is the reverse of low	high	high	high	high	high	high	high
+opposite	please provide an opposite of more	less	2	less	less	less	less	less
+opposite	please provide an opposite of on	off	3	off	off	off	less	off
+opposite	give the opposite for light	dark	dark	dark	dark	day	bye	dark
+opposite	say a word opposite to open	closed	closed	closed	dark	closed	closed	closed

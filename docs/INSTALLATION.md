@@ -1,5 +1,13 @@
 # Install on iPhone
 
+## V4
+
+Download [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/NanoV4.shortcut) in Safari. Open it in Files → Downloads, review the workflow and tap Add Shortcut. Launch the newly added NanoV4 from your Shortcuts library. Enter `yo`. The reference generates `hello there`. Older installed copies do not update automatically.
+
+[MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/MicroV4.shortcut) and [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/ExperimentalV4.shortcut) have larger weight tables. Download the complete signed file from the release, including for Experimental. The files in the parts directory are for automated assembly only. Signature and action verification passed on macOS. Physical iPhone testing is pending.
+
+## Fast edition
+
 For the fastest option, download [NanoFast](https://raw.githubusercontent.com/lolcaken/ShortcutLM/e55fdaf61c247f35e15bb457cd376f9040b04677/shortcuts/release/NanoFast.shortcut) in Safari. Tap the file in Files, review it, add the shortcut and run it from the library. Enter `hello`. The harness returns `hello there`. Fast has no setup prompts, persistent memory or arithmetic helper. The [macOS archive check](https://github.com/lolcaken/ShortcutLM/actions/runs/50677058678) verifies all three signed Fast builds. iPhone execution still needs testing.
 
 ## Diagnostic and V2

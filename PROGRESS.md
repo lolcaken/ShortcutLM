@@ -17,3 +17,7 @@ Remaining work is physical iPhone validation. A prior Experimental build hit Cal
 ## Fast edition
 
 Trained three separate recurrent models on 15,207 examples, compiled and signed them, and checked the 48-prompt set against each workflow. See [Fast](docs/FAST.md) for reproduction. On-device measurements are pending.
+
+## V4 · Signed release
+
+All three builds completed public pretraining, supervised tuning, quantization, single-word calibration and 1,700 additional refinement steps. Each used 5,791,720 public positions. Initial QA positions were 11,575,308 / 13,092,166 / 15,252,730. Selected main steps were 8,500 / 9,500 / 12,000. Selected refinement steps were 1,400 / 1,100 / 1,200. Exported checkpoints are in models/*V4. The signed downloads passed macOS verification. See [results](docs/V4.md). Resume with matching cache via `bash v4/run.sh train`, or use `bash v4/run.sh` to compile and evaluate the released weights. Remaining priorities are iPhone validation and improving generalization. Ultra and Titan remain research targets.

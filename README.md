@@ -6,7 +6,21 @@
 
 Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
 
-## Start with NanoFast
+## V4 · Broader input coverage
+
+Start with **NanoV4**. It handles slang like `yo` and `hru`, uses learned fallback inputs for missing words and generates up to eight words offline. The old “No recognized words” exit is gone. Unfamiliar inputs can still produce unrelated answers.
+
+| Signed iPhone download | Parameters | Estimated hello reply actions | New challenge |
+| --- | ---: | ---: | ---: |
+| [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/NanoV4.shortcut) | 500,385 | 437 | 941/2,000 |
+| [MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/MicroV4.shortcut) | 2,000,369 | 649 | 860/2,000 |
+| [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/ExperimentalV4.shortcut) | 10,000,585 | 967 | 1,040/2,000 |
+
+Action estimates come from a local plist harness. V4 has not been tested on a physical iPhone. The smaller Fast models remain available below. MicroFast and ExperimentalFast scored higher than their V4 counterparts on the new challenge.
+
+[Build and evaluation report](docs/V4.md) · [Signed release](https://github.com/lolcaken/ShortcutLM/releases/tag/v4.0.0) · [Verified archives](https://github.com/lolcaken/ShortcutLM/actions/runs/50684504574)
+
+## Fast edition
 
 Download the signed file, open it from Files, review the actions and try `hello`. Fast asks one question, uses greedy decoding and generates up to five words.
 
@@ -46,6 +60,7 @@ Tested with Linux, Python 3.12 and PyTorch 2.16.0+cpu. Training is separate from
 python3 -m venv .venv
 . .venv/bin/activate
 python -m pip install -r requirements.txt --index-url https://download.pytorch.org/whl/cpu
+bash v4/run.sh             # compile and evaluate V4
 bash v2/build.sh          # evaluate and compile V2 from supplied weights
 bash v2/build.sh train    # train or resume, evaluate and compile
 bash scripts/build.sh     # V1 comparison and regression suite
