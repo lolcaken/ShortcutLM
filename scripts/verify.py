@@ -1,5 +1,6 @@
 """Validate the Apple chain and compare the signed action list on macOS."""
-import hashlib
+
+import hashlib, gzip
 import pathlib
 import plistlib
 import subprocess
@@ -7,40 +8,74 @@ import tempfile
 
 Path = pathlib.Path
 root = "63343abfb89a6a03ebb57e9b3f5fa7be7c4f5c756f3017b3a8c488c3653e9179"
-for src in Path("shortcuts/generated").glob("*.shortcut"):
+generated = Path("shortcuts/generated")
+for archive in generated.glob("*.shortcut.gz"):
+    expanded = archive.with_suffix("")
+    unpacked = gzip.decompress(archive.read_bytes())
+    if expanded.exists():
+        assert expanded.read_bytes() == unpacked
+    else:
+        expanded.write_bytes(unpacked)
+for src in generated.glob("*.shortcut"):
     item = Path("shortcuts/release") / src.name
     data = item.read_bytes()
     assert data[:4] == b"AEA1"
     size = int.from_bytes(data[8:12], "little")
-    chain = plistlib.loads(data[12:12+size])["SigningCertificateChain"]
+    chain = plistlib.loads(data[12 : 12 + size])["SigningCertificateChain"]
     assert len(chain) == 3 and hashlib.sha256(chain[-1]).hexdigest() == root
     with tempfile.TemporaryDirectory() as folder:
+
         def run(*args):
             subprocess.run(args, cwd=folder, check=True)
+
         for i, cert in enumerate(chain):
-            Path(folder,f"{i}.der").write_bytes(cert)
-            run("openssl","x509","-inform","DER","-in",f"{i}.der","-out",f"{i}.pem")
-        run("openssl","verify","-CAfile","2.pem","-untrusted","1.pem","0.pem")
-        run("openssl","x509","-in","0.pem","-pubkey","-noout","-out","key.pem")
+            Path(folder, f"{i}.der").write_bytes(cert)
+            run(
+                "openssl",
+                "x509",
+                "-inform",
+                "DER",
+                "-in",
+                f"{i}.der",
+                "-out",
+                f"{i}.pem",
+            )
+        run("openssl", "verify", "-CAfile", "2.pem", "-untrusted", "1.pem", "0.pem")
+        run("openssl", "x509", "-in", "0.pem", "-pubkey", "-noout", "-out", "key.pem")
         if not Path("/usr/bin/aea").exists():
-            print(item,"chain checked only")
+            print(item, "chain checked only")
             continue
-        run("aea","decrypt","-i",str(item.resolve()),"-o","plain","-sign-pub","key.pem")
-        raw = Path(folder,"plain").read_bytes()
-        print(item,raw[:16],len(raw),flush=True)
-        if not raw.startswith((b'bplist',b'<?xml')):
-            run("aa","extract","-i","plain","-d","unpacked")
-            files = [p for p in Path(folder,"unpacked").rglob("*") if p.is_file()]
-            print([p.name for p in files],flush=True)
-            raw = next(p.read_bytes() for p in files if p.read_bytes().startswith((b'bplist',b'<?xml')))
+        run(
+            "aea",
+            "decrypt",
+            "-i",
+            str(item.resolve()),
+            "-o",
+            "plain",
+            "-sign-pub",
+            "key.pem",
+        )
+        raw = Path(folder, "plain").read_bytes()
+        print(item, raw[:16], len(raw), flush=True)
+        if not raw.startswith((b"bplist", b"<?xml")):
+            run("aa", "extract", "-i", "plain", "-d", "unpacked")
+            files = [p for p in Path(folder, "unpacked").rglob("*") if p.is_file()]
+            print([p.name for p in files], flush=True)
+            raw = next(
+                p.read_bytes()
+                for p in files
+                if p.read_bytes().startswith((b"bplist", b"<?xml"))
+            )
         actions = plistlib.loads(raw)["WFWorkflowActions"]
         expected = plistlib.loads(src.read_bytes())["WFWorkflowActions"]
         # The Apple serializer adds an input on End If delimiters.
         for a, b in zip(actions, expected):
             p = a["WFWorkflowActionParameters"]
-            if (a["WFWorkflowActionIdentifier"] == "is.workflow.actions.conditional"
-                    and p.get("WFControlFlowMode") == 2
-                    and "WFInput" not in b["WFWorkflowActionParameters"]):
+            if (
+                a["WFWorkflowActionIdentifier"] == "is.workflow.actions.conditional"
+                and p.get("WFControlFlowMode") == 2
+                and "WFInput" not in b["WFWorkflowActionParameters"]
+            ):
                 p.pop("WFInput", None)
         assert actions == expected
-        print(item,len(actions),"actions match after normalizing End If")
+        print(item, len(actions), "actions match after normalizing End If")

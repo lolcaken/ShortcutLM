@@ -4,7 +4,7 @@ import math, json, plistlib, re
 from pathlib import Path
 
 
-def run(name, answers=(), draw=500000, logits=None):
+def run(name, answers=(), draw=500000, logits=None, projection_size=None):
     actions = plistlib.loads(
         Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
     )["WFWorkflowActions"]
@@ -117,7 +117,7 @@ def run(name, answers=(), draw=500000, logits=None):
                     and actions[i - 1][0] == "calculateexpression"
                     and logits is not None
                 ):
-                    size = len(
+                    size = projection_size or len(
                         next(
                             x
                             for x in env.values()

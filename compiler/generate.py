@@ -127,16 +127,29 @@ def cond(a, c, b):
     )
 
 
+def reduce_terms(terms, width=8):
+    """Bound both substituted text length and attachment count per expression."""
+    while len(terms) > width:
+        terms = [
+            calc("+".join(terms[i : i + width])) for i in range(0, len(terms), width)
+        ]
+        width = 8
+    return "+".join(terms)
+
+
 def norm(x):
-    r = calc("1/sqrt(0.00001+(" + "+".join(f"({a})*({a})" for a in x) + f")/{len(x)})")
+    squares = reduce_terms([f"({a})*({a})" for a in x], 4)
+    r = calc(f"1/sqrt(0.00001+({squares})/{len(x)})")
     return [calc(f"({a})*({r})") for a in x]
 
 
 def linear(w, x):
-    return [
-        calc("+".join(f"({a})*({b:.10f})" for a, b in zip(x, row, strict=True)))
+    # Emit all partial sums before final reductions so logits are contiguous.
+    rows = [
+        reduce_terms([f"({a})*({b:.10f})" for a, b in zip(x, row, strict=True)])
         for row in w
     ]
+    return [calc(row) for row in rows]
 
 
 def block(x, w, h, p, index, end):
@@ -167,7 +180,7 @@ def attend(x, w, h, p, cached, qkv):
             j = put("j", calc("$j+1"))
             score = calc(
                 "("
-                + "+".join(f"({qkv[i]})*({get(a,j)})" for i, a in zip(r, k))
+                + reduce_terms([f"({qkv[i]})*({get(a,j)})" for i, a in zip(r, k)], 4)
                 + f")/sqrt({s})"
             )
             e = calc(f"2.718281828459045^({score})")
@@ -184,7 +197,20 @@ def attend(x, w, h, p, cached, qkv):
     return residual(x, linear(w["down"], u))
 
 
+def bounds(actions):
+    limits = []
+    for action in actions:
+        if action["WFWorkflowActionIdentifier"].endswith(".calculateexpression"):
+            x = action["WFWorkflowActionParameters"]["Input"]
+            template = x if isinstance(x, str) else x["Value"]["string"]
+            refs = template.count(chr(65532))
+            assert refs <= 8 and len(template) <= 192, (refs, len(template))
+            limits.append((refs, len(template), len(template) + 31 * refs))
+    return [max(xs) for xs in zip(*limits)]
+
+
 def save(name):
+    bounds(A)
     root = dict(
         WFWorkflowActions=A,
         WFWorkflowIcon=dict(
@@ -201,7 +227,14 @@ def save(name):
 
 def generate(name, diag=False):
     A.clear()
-    m = json.loads(Path("models/" + name + "/model.json").read_text())
+    if name.endswith("2"):
+        import gzip
+
+        m = json.loads(
+            gzip.decompress((Path("models") / name / "native.json.gz").read_bytes())
+        )
+    else:
+        m = json.loads(Path("models/" + name + "/model.json").read_text())
     v, w, l = m["v"], m["w"], m["l"]
     vocab = table(v)
     lookup = emit(
@@ -331,8 +364,13 @@ def generate(name, diag=False):
                 x = attend(x, weights, m["h"], p, cached, qkv)
         with cond(p, 3, end):
             x = attend(x, weights, m["h"], p, cached, qkv)
-            logits = linear(w["out.weight"], norm(x))
-            allowed = [3] + list(range(5, len(v)))
+            allowed = m.get("allowed", [3] + list(range(5, len(v))))
+            if "allowed" in m:
+                logits = dict(
+                    zip(allowed, linear([w["out.weight"][i] for i in allowed], norm(x)))
+                )
+            else:
+                logits = linear(w["out.weight"], norm(x))
             put("best", logits[3])
             put("id", calc(4))
             for i in allowed[1:]:
@@ -344,7 +382,7 @@ def generate(name, diag=False):
                     calc(f"2.718281828459045^((({logits[i]})-($best))/({temp}))")
                     for i in allowed
                 ]
-                z = calc("+".join(prob))
+                z = calc(reduce_terms(prob))
                 rand = emit(
                     "number.random",
                     WFRandomNumberMinimum=0,
