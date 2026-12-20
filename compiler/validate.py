@@ -1,0 +1,156 @@
+"""Offline test interpreter for our emitted plist subset only."""
+
+import math, json, plistlib, re
+from pathlib import Path
+
+
+def run(name, answers=(), draw=500000, logits=None):
+    actions = plistlib.loads(
+        Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
+    )["WFWorkflowActions"]
+    actions = [
+        (
+            a["WFWorkflowActionIdentifier"].split("actions.")[1],
+            a["WFWorkflowActionParameters"],
+        )
+        for a in actions
+    ]
+    assert len(set(p["UUID"] for _, p in actions)) == len(actions)
+    stack = []
+    ends = {}
+    for i, (a, p) in enumerate(actions):
+        if p.get("WFControlFlowMode") == 0:
+            stack.append((i, p["GroupingIdentifier"]))
+        if p.get("WFControlFlowMode") == 2:
+            j, g = stack.pop()
+            assert g == p["GroupingIdentifier"] and actions[j][0] == a
+            ends[j] = i
+    assert not stack
+    env = {}
+    inputs = iter(answers)
+    messages = []
+    trace = []
+    steps = 0
+
+    def ref(v):
+        return env[v.get("OutputUUID", v.get("VariableName"))]
+
+    def read(v, expr=False):
+        if not isinstance(v, dict):
+            return v
+        z = v["Value"]
+        if "string" not in z:
+            return ref(z)
+        chars = list(z["string"])
+        for key, r in z["attachmentsByRange"].items():
+            k = int(key[1:].split(",")[0])
+            assert chars[k] == "\ufffc"
+            chars[k] = "(" + str(float(ref(r))) + ")" if expr else str(ref(r))
+        return "".join(chars)
+
+    def execute(i, end):
+        nonlocal steps
+        while i < end:
+            a, p = actions[i]
+            steps += 1
+            out = None
+
+            def val(k="WFInput"):
+                return read(p[k])
+
+            if a == "conditional" and p["WFCondition"] == 4 and p["WFNumberValue"] == 4:
+                trace.append((env["id"] - 1, env["best"]))
+            if a == "exit":
+                raise StopIteration
+            elif a == "showresult":
+                messages.append(val("Text"))
+            elif a == "date":
+                out = "time"
+            elif a == "ask":
+                out = next(inputs, 0)
+            elif a == "file.select":
+                out = next(inputs)
+            elif a == "detect.text":
+                out = val()
+            elif a == "documentpicker.save":
+                messages.append("saved " + val())
+            elif a == "gettext":
+                out = val("WFTextActionText")
+            elif a == "text.split":
+                out = val("text").split(p["WFTextCustomSeparator"])
+            elif a == "text.match":
+                out = re.findall(p["WFMatchTextPattern"], val("text"))
+            elif a == "text.changecase":
+                out = val("text").lower()
+            elif a == "detect.dictionary":
+                out = json.loads(val())
+            elif a == "getvalueforkey":
+                out = val().get(val("WFDictionaryKey"))
+            elif a == "count":
+                out = len(val("Input"))
+            elif a == "getitemfromlist":
+                k = int(val("WFItemIndex"))
+                assert k > 0
+                out = val()[k - 1]
+            elif a == "number.random":
+                out = draw
+            elif a == "calculateexpression":
+                s = read(p["Input"], True).replace("^", "**")
+                assert re.fullmatch(
+                    r"[0-9.e+*/() -]+",
+                    s.replace("abs", "").replace("sqrt", "").replace("floor", ""),
+                )
+                out = eval(
+                    s,
+                    {
+                        "__builtins__": {},
+                        "abs": abs,
+                        "sqrt": math.sqrt,
+                        "floor": math.floor,
+                    },
+                )
+                assert math.isfinite(out)
+            elif a in ("setvariable", "appendvariable"):
+                key = p["WFVariableName"]
+                if (
+                    key == "best"
+                    and actions[i - 1][0] == "calculateexpression"
+                    and logits is not None
+                ):
+                    size = len(
+                        next(
+                            x
+                            for x in env.values()
+                            if isinstance(x, list) and x[0] == "_pad"
+                        )
+                    )
+                    logits.append([env[u["UUID"]] for _, u in actions[i - size : i]])
+                if a == "setvariable":
+                    env[key] = val()
+                else:
+                    env.setdefault(key, []).append(val())
+            elif a in ("conditional", "repeat.count"):
+                if a == "repeat.count":
+                    count = int(val("WFRepeatCount"))
+                else:
+                    x = read(p["WFInput"]["Variable"])
+                    c = p["WFCondition"]
+                    if c == 100:
+                        count = int(x is not None)
+                    else:
+                        y = val("WFNumberValue")
+                        count = int({0: x < y, 2: x > y, 3: x >= y, 4: x == y}[c])
+                for _ in range(count):
+                    execute(i + 1, ends[i])
+                    steps += 1
+                i = ends[i]
+            else:
+                raise ValueError(a)
+            env[p["UUID"]] = out
+            i += 1
+
+    try:
+        execute(0, len(actions))
+    except StopIteration:
+        pass
+    return messages, trace, steps, len(actions)

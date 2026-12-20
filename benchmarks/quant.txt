@@ -1,0 +1,6 @@
+nano 8 packed bytes estimate 2716 CPU unpacked int8 to float us 18.55 logit RMSE 0.15115730464458466 raw top1 matches /50 45
+nano 4 packed bytes estimate 1372 CPU unpacked int8 to float us 15.18 logit RMSE 1.9050811529159546 raw top1 matches /50 30
+micro 8 packed bytes estimate 7644 CPU unpacked int8 to float us 15.69 logit RMSE 0.07625376433134079 raw top1 matches /50 48
+micro 4 packed bytes estimate 3836 CPU unpacked int8 to float us 18.38 logit RMSE 1.4196593761444092 raw top1 matches /50 35
+experimental 8 packed bytes estimate 28588 CPU unpacked int8 to float us 38.07 logit RMSE 0.040537212044000626 raw top1 matches /50 50
+experimental 4 packed bytes estimate 14316 CPU unpacked int8 to float us 30.58 logit RMSE 0.6883366107940674 raw top1 matches /50 38

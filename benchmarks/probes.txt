@@ -1,0 +1,24 @@
+nano
+fact capital of france expected paris got 'you are there'
+sense a book in water gets expected wet got 'yes'
+grammar the child sleeps now expected it sleeps got 'am a is'
+logic every bird is an animal joe is a bird therefore expected joe is an animal got 'is an animal'
+conversation hi there expected hello there got 'hi there'
+math what is 2 plus 3 expected 5 got 'yes'
+hello first token/s CPU 6860.759222142752
+micro
+fact capital of france expected paris got '10'
+sense a book in water gets expected wet got 'no'
+grammar the child sleeps now expected it sleeps got 'white'
+logic every bird is an animal joe is a bird therefore expected joe is an animal got 'is an animal'
+conversation hi there expected hello there got 'hi gets'
+math what is 2 plus 3 expected 5 got 'green'
+hello first token/s CPU 5863.4871139075485
+experimental
+fact capital of france expected paris got 'hi there'
+sense a book in water gets expected wet got 'i am a model'
+grammar the child sleeps now expected it sleeps got 'it sleeps'
+logic every bird is an animal joe is a bird therefore expected joe is an animal got 'is an animal'
+conversation hi there expected hello there got 'good bye'
+math what is 2 plus 3 expected 5 got '5'
+hello first token/s CPU 3362.3845977769274

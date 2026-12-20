@@ -1,0 +1,7 @@
+# Pre-build assessment
+
+The [Apple command line guide](https://support.apple.com/guide/shortcuts-mac/run-shortcuts-from-the-command-line-apd455c82f02/mac) and [Cherri source](https://github.com/electrikmilk/cherri/tree/fea7b9359cd61d0580dbb9583cfc9ec9f89ac1f0) informed this experiment. Inspected shortcutgen.go (expression attachments, conditions and repeat groups), actions/basic.cherri (one-based indexing, input and random numbers), actions/text.cherri, actions/documents.cherri and actions_std.go. Cherri supports signing via macOS or external services. Use a direct plist emitter for deterministic generation without uploading models. Linux lacks Apple's shortcuts tool.
+
+Text, split, dictionary lookup, list indexing, variables, Calculate Expression and Repeat can express scalar inference. File actions could persist state but introduce permissions and possible iCloud dependence. Embed parameters instead. No verified tensor backend, hardware acceleration, fixed action ceiling, memory budget or timeout for iOS 27 here. Foreground trials must establish these. Neither installed RAM nor a successful plist parse predicts execution. Start with diagnostics.
+
+Dense scalar loops cost O(d² + Vd + Td) per incremental step. Fuse dot products into expressions and cache keys and values. Precompute position tables. A recurrent state could remove the T term but would still need vocabulary scoring. Defer architecture replacement pending timings. Integer storage cannot imply faster expression evaluation. Avoid a VM.

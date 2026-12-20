@@ -1,0 +1,9 @@
+# Decoder and execution
+
+Lowercase ASCII alphanumeric runs map to a frequency-ranked word vocabulary fitted on training only. Pad, start, reply, end and unknown occupy Python indices 0–4. Feed start, question and reply marker. Each block uses pre-RMS normalization with epsilon 1e-5 and no gain, bias-free parallel Q/K/V projections, scaled dot product attention, concatenated heads and output projection with residual. A second pre-normalized residual branch expands to twice the width, applies ReLU via (x + abs(x))/2 and contracts. Final RMS normalization feeds a distinct vocabulary projection. Learned absolute positions are stored by column like token embeddings.
+
+Each outer iteration consumes one token. Append K and V scalars to separate lists for each layer and channel. Only the current prefix is present, implementing the causal mask. Compute each head as sum(exp(score) times value) divided by sum(exp(score)), using a decimal approximation of e raised to the score. Last-block prompt positions before the reply marker skip attention and MLP. Earlier layers still supply the next block. No future positions or padding enter native attention.
+
+Suppress pad, start, reply and unknown for decoding. Keep the first maximum for greedy decoding. At positive temperature subtract the maximum before exponentiation and walk unnormalized masses using a random midpoint from one million bins. End stops before rendering. The last available position can predict one final word. Overlong prompts are rejected. The Python reference recomputes prefixes with PyTorch causal attention.
+
+Dense constants in expressions remove runtime weight parsing for projections. Column tables require one split each at startup. No packed arithmetic, external VM, sparsification, tying or fixed point in the workflow. These would require extra unpacking, retraining or evidence of native benefit. See quantization measurements.

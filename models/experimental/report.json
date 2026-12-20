@@ -1,0 +1,9 @@
+{
+  "name": "experimental",
+  "seconds": 1.9767235019999987,
+  "epoch": 17,
+  "loss": 0.6471210718154907,
+  "ppl": 1.9100340551393753,
+  "parameters": 28544,
+  "vocabulary": 158
+}

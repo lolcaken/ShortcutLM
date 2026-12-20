@@ -1,0 +1,5 @@
+# Serialization contract
+
+compiler/generate.py builds WFWorkflowActions and serializes with plistlib FMT_BINARY. Each is.workflow.actions identifier carries parameters and a unique UUID. Text token strings use U+FFFC placeholders and attachmentsByRange. Emitted template prefixes are ASCII, so offsets agree with UTF-16. ActionOutput points to OutputUUID. Named Variable references read mutable state. WFTextTokenAttachment supplies direct inputs. GroupingIdentifier pairs mode 0 and 2 for repeats and conditions. Lookup IDs and list indices start at one. Decimal projection literals have ten fractional digits.
+
+compiler/validate.py reopens the binary, pairs groups, resolves references, walks loops and evaluates the emitted expression subset in Python double precision. Date, picker, file save, prompts and random draws are test fixtures. It models lists as Python lists even at length one. Its step count includes visited headers and executed group ends. This is a compiler consistency check. Apple action schemas, coercion, signing and parser acceptance remain independent tests.

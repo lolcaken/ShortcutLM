@@ -1,0 +1,10 @@
+nano static 1983 limit 1 steps 814 tokens incl EOS 1 answer hello
+nano static 1983 limit 5 steps 2067 tokens incl EOS 3 answer hello there
+max logit error 2.1457672119140625e-06 JSON bytes 54747
+micro static 2616 limit 1 steps 1363 tokens incl EOS 1 answer hello
+micro static 2616 limit 5 steps 3423 tokens incl EOS 3 answer hello there
+max logit error 2.205371856689453e-06 JSON bytes 153272
+experimental static 3776 limit 1 steps 4733 tokens incl EOS 1 answer hello
+experimental static 3776 limit 5 steps 10423 tokens incl EOS 3 answer hello there
+max logit error 2.86102294921875e-06 JSON bytes 578616
+PASS
