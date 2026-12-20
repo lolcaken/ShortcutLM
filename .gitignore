@@ -11,3 +11,8 @@ shortcuts/release/ExperimentalV4.shortcut
 models/*V5/rows.bin
 shortcuts/generated/*V5.shortcut
 shortcuts/release/*V5.shortcut
+shortcuts/generated/*51.shortcut
+shortcuts/generated/ShortcutLM-Diagnostics.shortcut
+shortcuts/release/*51.shortcut
+shortcuts/release/ShortcutLM-Diagnostics.shortcut
+shortcuts/packages/

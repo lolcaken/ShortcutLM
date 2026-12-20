@@ -66,7 +66,12 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
             def val(k="WFInput"):
                 return read(p[k])
 
-            if a == "conditional" and p["WFCondition"] == 4 and p["WFNumberValue"] == 4:
+            if (
+                a == "conditional"
+                and p["WFCondition"] == 4
+                and p["WFNumberValue"] == 4
+                and "id" in env
+            ):
                 trace.append((env["id"] - 1, env["best"]))
             if a == "exit":
                 raise StopIteration
@@ -86,6 +91,14 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                 execute(start, stop)
                 steps += 2
                 i = ends[i]
+            elif a == "getitemtype":
+                out = type(val()).__name__
+            elif a == "setclipboard":
+                messages.append(val())
+            elif a == "hash":
+                import hashlib
+
+                out = hashlib.sha256(val().encode()).hexdigest()
             elif a == "number":
                 out = val("WFNumberActionNumber")
             elif a == "math":
