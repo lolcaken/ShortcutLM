@@ -7,17 +7,31 @@
 </style>
 <nav><strong>ShortcutLM</strong><a href="#models">Models</a><a href="#trial">Setup</a><a href="https://github.com/lolcaken/ShortcutLM">GitHub ↗</a></nav>
 <header><img src="banner.svg" alt="ShortcutLM · Tiny transformers for Apple Shortcuts"></header>
-<main><section><b>Research preview · Signed downloads</b>
-<h1>Can a Shortcut predict the next word?</h1>
-<p>We trained three small language models from scratch and compiled their weights, attention calculations and token sampling into native Apple Shortcuts actions. The Python test harness reproduces the predictions. An actual iPhone run is still pending.</p>
-<div class="row"><a class="btn" href="#models">Explore the models ↓</a><a href="https://github.com/lolcaken/ShortcutLM/archive/refs/heads/main.zip">Download project ZIP</a></div></section>
-<section id="models"><h2>Choose a workflow</h2><p>Start with Nano. The bars compare estimated action executions to predict the first token for <code>hello</code>. Device speed is unknown. These files were signed by Shortcuty. iPhone testing is pending.</p>
-<div class="grid">
-<article><h3>Nano</h3><p>2,688 parameters<br>16 tokens of context</p><b>814 actions</b><meter min="0" max="4733" value="814" aria-label="Estimated actions"></meter><p><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/main/shortcuts/release/nano.shortcut">Download Nano ↓</a></p></article>
-<article><h3>Micro</h3><p>7,616 parameters<br>32 tokens of context</p><b>1,363 actions</b><meter min="0" max="4733" value="1363" aria-label="Estimated actions"></meter><p><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/main/shortcuts/release/micro.shortcut">Download Micro ↓</a></p></article>
-<article><h3>Experimental</h3><p>28,544 parameters<br>64 tokens of context</p><b>4,733 actions</b><meter min="0" max="4733" value="4733" aria-label="Estimated actions"></meter><p><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/main/shortcuts/release/experimental.shortcut">Download Experimental ↓</a></p></article>
-</div><h2>What did the models learn?</h2><p>Nano and Micro answered “the capital of japan” with “tokyo”. Both answered “a coat in ice gets” with “no”. They each matched 3 of 7 held-out answers. Experimental matched 2. These small models often lose the meaning of the prompt.</p>
-<a href="https://github.com/lolcaken/ShortcutLM/blob/main/benchmarks/holdout.txt">Read every prediction ↗</a></section>
-<section id="trial"><h2>First device trial</h2><ol><li>On iPhone, <a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/main/shortcuts/release/Diagnostic.shortcut">download the signed Diagnostic</a>. Open the saved file in Files, review the actions and tap Add Shortcut if prompted.</li><li>Run Diagnostic in Shortcuts and check for ID <code>69</code> and a logit near <code>9.669</code>.</li><li>Download Nano above and try it in airplane mode. Enter <code>hello</code>, set the limit to 5 and use zeros for the other settings. The harness predicts <code>hello there</code>.</li></ol>
-<div class="row"><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/INSTALLATION.md">Installation guide</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/ARCHITECTURE.md">Architecture</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/MODEL_CARD.md">Model card</a></div></section></main>
+<main><section><b>V2 · Signed research builds</b>
+<h1>Three tiny language models for Apple Shortcuts.</h1>
+<p>Trained from scratch on stories and short questions. Each download includes the learned weights and native actions for offline generation. No inference server or AI API is required.</p>
+<div class="row"><a class="btn" href="#models">Choose a model ↓</a><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/Diagnostic.shortcut">Get Diagnostic</a><a href="https://github.com/lolcaken/ShortcutLM/archive/refs/heads/main.zip">Source ZIP</a></div>
+<small>Seeing “Input too long”? These rebuilds split large calculations into smaller steps. Physical iPhone validation is pending.</small></section>
+<section id="models"><h2>Choose a signed workflow</h2>
+<p>Start with Nano V2 for the fewest actions. Micro V2 did best on unfamiliar prompts. The bars estimate how many actions it takes to predict the first token for <code>hello</code>. Device speed is unknown.</p>
+<div class="grid"><article><h3>Nano V2</h3><p>14,208 parameters · 24 positions<br>216/352 matched · 9/60 transfer</p>
+ <b>2,230 estimated actions</b><meter min="0" max="19666" value="2230" aria-label="Estimated actions"></meter>
+ <p><a class="btn" href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/nano2.shortcut">Get Nano V2 ↓</a></p>
+ <small><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/nano.shortcut">Lighter Nano V1 ↓</a> · 846 actions</small></article><article><h3>Micro V2</h3><p>46,336 parameters · 40 positions<br>328/352 matched · 21/60 transfer</p>
+ <b>10,579 estimated actions</b><meter min="0" max="19666" value="10579" aria-label="Estimated actions"></meter>
+ <p><a class="btn" href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/micro2.shortcut">Get Micro V2 ↓</a></p>
+ <small><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/micro.shortcut">Lighter Micro V1 ↓</a> · 2,159 actions</small></article><article><h3>Experimental V2</h3><p>107,520 parameters · 64 positions<br>348/352 matched · 19/60 transfer</p>
+ <b>19,666 estimated actions</b><meter min="0" max="19666" value="19666" aria-label="Estimated actions"></meter>
+ <p><a class="btn" href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/experimental2.shortcut">Get Experimental V2 ↓</a></p>
+ <small><a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/experimental.shortcut">Lighter Experimental V1 ↓</a> · 10,389 actions</small></article></div></section>
+<section><h2>What did they learn?</h2>
+<p>All three V2 models completed “the book in the rain gets” with “wet”. All three named Paris as the capital of France, but none could reverse the question and name France from Paris.</p>
+<p>The 352 matched prompts use concepts and patterns similar to training. The 60 transfer prompts change wording or combine tasks. Exact answers on that harder set ranged from 9 to 21. Expect mistakes even on simple questions.</p>
+<div class="row"><a href="https://github.com/lolcaken/ShortcutLM/blob/main/benchmarks/answers.tsv">352 matched prompts ↗</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/benchmarks/transfer.tsv">60 transfer prompts ↗</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/V2.md">Training report ↗</a></div></section>
+<section id="trial"><h2>First device trial</h2><ol>
+<li>Download <a href="https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/Diagnostic.shortcut">Diagnostic</a> in Safari. Open it from Files, review the actions and add the shortcut if prompted.</li>
+<li>Run Diagnostic. The reference expects ID <code>69</code> and a logit near <code>9.669</code>.</li>
+<li>Open the newly downloaded Nano V2. Enter <code>hello</code>, choose 5 tokens, and set temperature, memory and arithmetic to zero. The local harness predicts <code>hello there</code>.</li></ol>
+<p>Signed by Shortcuty. iPhone import and runtime behavior of these builds are unverified.</p>
+<div class="row"><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/INSTALLATION.md">Installation guide</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/docs/ARCHITECTURE.md">Architecture</a><a href="https://github.com/lolcaken/ShortcutLM/blob/main/v2/DATA.md">Dataset sources</a></div></section></main>
 <footer><span>ShortcutLM · MIT License</span><a href="https://github.com/lolcaken/ShortcutLM/issues">Report a device result ↗</a></footer></html>

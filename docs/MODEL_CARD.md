@@ -1,4 +1,6 @@
-# Model card
+# V1 model card (historical)
+
+See the [V2 report](V2.md) for current estimates, revised workflows and all six models.
 
 Original synthetic English examples only, released with the code. Random seed 42. 507 training pairs and 50 validation pairs shuffled before vocabulary fitting. AdamW, batch 64, initial rate 0.015, cosine decay over 140 epochs, patience 25. Best validation checkpoint by reply and EOS next-token cross entropy. Training seconds include checkpoint I/O in the training loop. Validation uses related templates. Perplexity measures only reply tokens including EOS, and unknown mapping differs across vocabularies.
 
