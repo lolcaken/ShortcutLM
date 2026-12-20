@@ -1,0 +1,26 @@
+why is the sky blue;why does the sky look blue;why do we see blue sky;why is the daytime sky blue|air scatters blue light more than red light
+why do plants need sun;why do plants need sunlight;how do plants make food;how do trees grow|plants use sunlight to make food
+what is rain;where does rain come from;why does it rain|water drops fall from clouds
+how do birds fly;what helps birds fly|birds use their wings to fly
+why do we breathe;why do people need air;why do we need oxygen|our bodies need oxygen to live
+why do we drink water;why do people need water|our bodies need water to work
+how does ice melt;why does ice melt|heat turns ice into liquid water
+what happens when water freezes;how does water freeze|water turns into solid ice
+what is a rainbow;explain a rainbow;how do rainbows form|water drops split sunlight into colors
+why do we have night;why does day turn into night|earth turns away from the sun
+why does the moon shine;where does moonlight come from|the moon reflects sunlight
+how does a car move;how does a car work|a motor turns the wheels
+why do we sleep;why do i need sleep|sleep helps the body rest
+how do you make a shadow;what makes a shadow|a shadow forms when something blocks light
+why does a ball fall;why do objects fall down;what is gravity|gravity pulls things toward earth
+how do fish breathe;what do fish use to breathe|fish use gills to get oxygen from water
+what do bees make;where does honey come from|bees make honey from nectar
+what is a computer;what does a computer do|a computer follows instructions
+what are you;who are you;what is shortcut lm|i am a small language model
+what is your name;whats your name|my name is shortcut lm
+tell me a story;write a short story;tell me a short story|a little bird lost its way . a friend helped it get home .
+tell me a joke;make me laugh|why did the chicken cross the road ? to get to the other side .
+what should i do in the rain;what can i use when it rains|an umbrella helps you stay dry
+how is your day;how are you doing;how are you|i am doing well
+thanks for helping;thanks for the help;thank you very much|you are welcome
+what are you good at;how can you help|i can answer simple questions
