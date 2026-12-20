@@ -5,3 +5,5 @@
 Fast edition — Three signed recurrent workflows with binary token heads and one-prompt generation. See [speed and quality results](docs/FAST.md).
 
 V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, sparse phrase rows, expanded tests and a verified signed GitHub release.
+
+4.1 — Added session menus, settings and numeric diagnostics to the three V4 models. Converted packed weights to numbers before arithmetic. Physical retesting pending.

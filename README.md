@@ -6,19 +6,25 @@
 
 Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
 
-## V4 · Broader input coverage
+## V4.1 · Chat from the start menu
+
+Open **Chat with AI** or try **Example prompts**. Choose **Settings** to limit replies to 1, 4 or 8 words and show word counts. **Ask again** keeps the model loaded. **Chat history** lets you review and clear this session. Each question is independent.
+
+If you saw a Math error, import the new signed copy. Choose **Diagnostics** and look for **−62** before trying `hello`.
 
 Start with **NanoV4**. It handles slang like `yo` and `hru`, uses learned fallback inputs for missing words and generates up to eight words offline. The old “No recognized words” exit is gone. Unfamiliar inputs can still produce unrelated answers.
 
 | Signed iPhone download | Parameters | Estimated hello reply actions | New challenge |
 | --- | ---: | ---: | ---: |
-| [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/NanoV4.shortcut) | 500,385 | 437 | 941/2,000 |
-| [MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/MicroV4.shortcut) | 2,000,369 | 649 | 860/2,000 |
-| [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/ExperimentalV4.shortcut) | 10,000,585 | 967 | 1,040/2,000 |
+| [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/NanoV4.shortcut) | 500,385 | 569 | 941/2,000 |
+| [MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/MicroV4.shortcut) | 2,000,369 | 813 | 860/2,000 |
+| [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/ExperimentalV4.shortcut) | 10,000,585 | 1,179 | 1,040/2,000 |
 
-Action estimates come from a local plist harness. V4 has not been tested on a physical iPhone. The smaller Fast models remain available below. MicroFast and ExperimentalFast scored higher than their V4 counterparts on the new challenge.
+Action estimates come from a local plist harness. V4.1 has not been tested on a physical iPhone. The smaller Fast models remain available below. MicroFast and ExperimentalFast scored higher than their V4 counterparts on the new challenge.
 
-[Build and evaluation report](docs/V4.md) · [Signed release](https://github.com/lolcaken/ShortcutLM/releases/tag/v4.0.0) · [Verified archives](https://github.com/lolcaken/ShortcutLM/actions/runs/50684504574)
+[Build and evaluation report](docs/V4.md) · [Signed release](https://github.com/lolcaken/ShortcutLM/releases/tag/v4.1.0) · [Verified archives](https://github.com/lolcaken/ShortcutLM/actions/runs/50685856089)
+
+Settings offers reply length and word counts. Ask again skips the main menu. Chat history lasts until Done or the session limit of 100 menu iterations. The model processes each prompt independently. If Diagnostics fails, record the device language, iOS version and failing action without sharing private messages.
 
 ## Fast edition
 

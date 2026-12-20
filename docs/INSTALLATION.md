@@ -1,10 +1,12 @@
 # Install on iPhone
 
-## V4
+## V4.1
 
-Download [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/NanoV4.shortcut) in Safari. Open it in Files → Downloads, review the workflow and tap Add Shortcut. Launch the newly added NanoV4 from your Shortcuts library. Enter `yo`. The reference generates `hello there`. Older installed copies do not update automatically.
+Download [NanoV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/NanoV4.shortcut) in Safari. Open it in Files → Downloads, review the workflow and tap Add Shortcut. Launch the newly added NanoV4 from your Shortcuts library. Check that the opening menu says **ShortcutLM 4.1**. Run **Diagnostics** and expect a numeric check of **−62**. Then choose **Chat with AI** and enter `yo`. The reference generates `hello there`. Older installed copies do not update automatically.
 
-[MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/MicroV4.shortcut) and [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.0.0/ExperimentalV4.shortcut) have larger weight tables. Download the complete signed file from the release, including for Experimental. The files in the parts directory are for automated assembly only. Signature and action verification passed on macOS. Physical iPhone testing is pending.
+[MicroV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/MicroV4.shortcut) and [ExperimentalV4](https://github.com/lolcaken/ShortcutLM/releases/download/v4.1.0/ExperimentalV4.shortcut) have larger weight tables. Download the complete signed file from the release, including for Experimental. The files in the parts directory are for automated assembly only. Signature and action verification passed on macOS. Physical iPhone testing is pending.
+
+Settings offers reply length and word counts. Ask again skips the main menu. Chat history lasts until Done or the session limit of 100 menu iterations. The model processes each prompt independently. If Diagnostics fails, record the device language, iOS version and failing action without sharing private messages.
 
 ## Fast edition
 
