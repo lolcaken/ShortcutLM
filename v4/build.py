@@ -1,6 +1,7 @@
 """Bounded-expression V4 compiler. Weight lookup never interpolates user text into math."""
 
 from compiler.generate import *
+from v4.interface import home, finish, vector, update, number
 
 import hashlib, gzip
 from v4.spec import plans, pattern, aliases
@@ -54,7 +55,35 @@ def build(name):
         "k" + w: "v" + "".join(map(codes.__getitem__, row))
         for w, row in m["rows"].items()
     }
-    prompt = ask(name + " • Ask a short question")
+    one = number(1)
+    zero = number(0)
+    put("limit", number(8))
+    put("history", txt(" "))
+    for key in ("again", "turns", "loaded", "details"):
+        put(key, zero)
+    with loop(100):
+        put("send", zero)
+        with cond("$again", 4, 0):
+            home(name, m)
+        with cond("$again", 4, 1):
+            put("question", ask("Chat with AI • Next question"))
+            put("again", zero)
+            put("send", one)
+        with cond("$send", 4, 1):
+            chat(m, d, out, params, one, zero)
+    show("Session complete. Run ShortcutLM again to start a new session.")
+    save(name)
+    print(
+        name,
+        len(A),
+        bounds(A),
+        Path("shortcuts/generated", name + ".shortcut").stat().st_size,
+        flush=True,
+    )
+
+
+def chat(m, d, out, params, one, zero):
+    prompt = "$question"
     lower = emit(
         "text.changecase",
         text=attach(prompt),
@@ -65,11 +94,23 @@ def build(name):
     total = emit("count", Input=attach(words), WFCountType="Items")
     with cond(total, 2, 24):
         show("Try a shorter question (24 words or fewer).")
-        emit("exit")
-    lookup = emit(
-        "detect.dictionary",
-        WFInput=attach(txt(json.dumps(params, separators=(",", ":")))),
-    )
+    with cond(total, 1, 24):
+        with cond("$loaded", 4, 0):
+            put(
+                "weights",
+                emit(
+                    "detect.dictionary",
+                    WFInput=attach(txt(json.dumps(params, separators=(",", ":")))),
+                ),
+            )
+            put("vocab", table(out))
+            put("loaded", one)
+        infer(m, d, one, zero, words, total)
+        finish()
+
+
+def infer(m, d, one, zero, words, total):
+    lookup = "$weights"
 
     def row(s):
         return emit(
@@ -79,10 +120,10 @@ def build(name):
             WFGetDictionaryValueType="Value",
         )
 
-    vocab = table(out)
+    vocab = "$vocab"
     unknown = row("~")
-    one = calc(1)
-    zero = calc(0)
+    put("ended", zero)
+    put("produced", zero)
     n = put("count", total)
     put("input", txt("~"))
     with cond(total, 2, 0):
@@ -92,81 +133,69 @@ def build(name):
     put("last", txt("~"))
     put("answer", txt(" "))
     j = put("j", one)
-    for k in range(d):
-        put("x" + str(k), zero)
-    with loop(calc(n + "+7")):
-        put("found", zero)
-        with cond(j, 1, n):
-            with cond(j, 2, 1):
-                pair = row("$last $input")
-                with has(pair):
-                    put("active", pair)
+    with loop(calc(n + "+$limit-1")):
+        with cond("$ended", 4, 0):
+            put("found", zero)
+            with cond(j, 1, n):
+                with cond(j, 2, 1):
+                    pair = row("$last $input")
+                    with has(pair):
+                        put("active", pair)
+                        put("found", one)
+            with cond("$found", 4, 0):
+                entry = row("$input")
+                with has(entry):
+                    put("active", entry)
                     put("found", one)
-        with cond("$found", 4, 0):
-            entry = row("$input")
-            with has(entry):
-                put("active", entry)
-                put("found", one)
-        with cond("$found", 4, 0):
-            with cond(j, 2, n):
-                show("$answer")
-                emit("exit")
-            put("active", unknown)
-            first = emit(
-                "text.match", text=attach("$input"), WFMatchTextPattern="^[a-z]"
-            )
-            number = emit("count", Input=attach(first), WFCountType="Items")
-            with cond(number, 2, 0):
-                put("active", row("~" + get(first, one)))
-        put("last", "$input")
-        vector = emit(
-            "text.match", text=attach("$active"), WFMatchTextPattern="[0-9]{2}"
-        )
-        for k in range(d):
-            put(
-                "x" + str(k),
-                calc(
-                    f"($x{k})*({index(vector,d+k+1)})/70+(({index(vector,k+1)})-50)/10"
-                ),
-            )
-        with cond(j, 3, n):
-            relu = [calc(f"(abs($x{k})+($x{k}))/2") for k in range(d)]
-            sums = []
-            for weights, b in zip(m["head"], m["bias"]):
-                terms = [f"({a})*({w:.9f})" for a, w in zip(relu, weights)]
-                sums.append(reduce_terms(terms) + f"+({b:.9f})")
-            logits = [calc(s) for s in sums]
-            put("code", one)
-            for k, a in enumerate(logits[:8]):
-                with cond(a, 2, 0):
-                    put("code", calc(f"$code+{1<<k}"))
-            # Codes 224..255 have the three high bits set. Clear the least confident bit.
-            with cond("$code", 2, 224):
-                put("minbit", logits[5])
-                put("delta", calc(32))
-                for k in [6, 7]:
-                    with cond(logits[k], 0, "$minbit"):
-                        put("minbit", logits[k])
-                        put("delta", calc(1 << k))
-                put("code", calc("$code-$delta"))
-            word = get(vocab, "$code")
-            put("answer", txt("$answer " + word))
-            with cond(logits[-1], 2, 0):
-                show("$answer")
-                emit("exit")
-            put("input", txt("_" + word))
-        put("j", calc("$j+1"))
-        with cond(j, 1, n):
-            put("input", get(words, j))
-    show("$answer")
-    save(name)
-    print(
-        name,
-        len(A),
-        bounds(A),
-        Path("shortcuts/generated", name + ".shortcut").stat().st_size,
-        flush=True,
-    )
+            with cond("$found", 4, 0):
+                with cond(j, 2, n):
+                    put("ended", one)
+                put("active", unknown)
+                first = emit(
+                    "text.match", text=attach("$input"), WFMatchTextPattern="^[a-z]"
+                )
+                number = emit("count", Input=attach(first), WFCountType="Items")
+                with cond(number, 2, 0):
+                    put("active", row("~" + get(first, one)))
+            put("last", "$input")
+            with cond("$ended", 4, 0):
+                v = vector("$active", d)
+                # Store 10x the previous state. On the first word there is no prior state.
+                with cond(j, 4, 1):
+                    for k in range(d):
+                        put(f"x{k}", update(v, k, d))
+                with cond(j, 2, 1):
+                    for k in range(d):
+                        put(f"x{k}", update(v, k, d, f"$x{k}"))
+                with cond(j, 3, n):
+                    relu = [calc(f"(abs($x{k})+($x{k}))/20") for k in range(d)]
+                    sums = []
+                    for weights, b in zip(m["head"], m["bias"]):
+                        terms = [f"({a})*({w:.9f})" for a, w in zip(relu, weights)]
+                        sums.append(reduce_terms(terms) + f"+({b:.9f})")
+                    logits = [calc(s) for s in sums]
+                    put("code", one)
+                    for k, a in enumerate(logits[:8]):
+                        with cond(a, 2, 0):
+                            put("code", calc(f"$code+{1<<k}"))
+                    # Codes 224..255 have the three high bits set. Clear the least confident bit.
+                    with cond("$code", 2, 224):
+                        put("minbit", logits[5])
+                        put("delta", calc(32))
+                        for k in [6, 7]:
+                            with cond(logits[k], 0, "$minbit"):
+                                put("minbit", logits[k])
+                                put("delta", calc(1 << k))
+                        put("code", calc("$code-$delta"))
+                    word = get(vocab, "$code")
+                    put("answer", txt("$answer " + word))
+                    put("produced", calc("$produced+1"))
+                    with cond(logits[-1], 2, 0):
+                        put("ended", one)
+                    put("input", txt("_" + word))
+                put("j", calc("$j+1"))
+                with cond(j, 1, n):
+                    put("input", get(words, j))
 
 
 if __name__ == "__main__":

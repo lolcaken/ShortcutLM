@@ -130,8 +130,10 @@ def audit(name):
         z = []
         y = []
         response = predict(m, q, z)
-        msg, _, cost, _ = run(name, [q], logits=y, projection_size=9)
-        assert msg[-1].strip() == response and len(y) == len(z), (
+        msg, _, cost, _ = run(
+            name, ["Chat with AI", q, "Done"], logits=y, projection_size=9
+        )
+        assert msg[-1].removeprefix("AI • ").strip() == response and len(y) == len(z), (
             q,
             msg,
             response,
@@ -143,8 +145,8 @@ def audit(name):
         report["cases"].append(
             dict(prompt=q, answer=response, steps=cost, max_error=err)
         )
-    assert "24" in run(name, ["a " * 25])[0][0]
-    Path("benchmarks", name + ".json").write_text(json.dumps(report, indent=2))
+    assert "24" in run(name, ["Chat with AI", "a " * 25, "Done"])[0][0]
+    Path("benchmarks", name + "-41.json").write_text(json.dumps(report, indent=2))
     print(name, report["static"], report["cases"][0], flush=True)
 
 

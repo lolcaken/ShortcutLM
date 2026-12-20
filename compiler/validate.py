@@ -18,14 +18,22 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
     assert len(set(p["UUID"] for _, p in actions)) == len(actions)
     stack = []
     ends = {}
+    menus = {}
     for i, (a, p) in enumerate(actions):
         if p.get("WFControlFlowMode") == 0:
             stack.append((i, p["GroupingIdentifier"]))
+        if a == "choosefrommenu" and p.get("WFControlFlowMode") == 1:
+            owner, g = stack[-1]
+            assert g == p["GroupingIdentifier"]
+            menus.setdefault(owner, []).append((p["WFMenuItemTitle"], i))
         if p.get("WFControlFlowMode") == 2:
             j, g = stack.pop()
             assert g == p["GroupingIdentifier"] and actions[j][0] == a
             ends[j] = i
     assert not stack
+    for owner, branches in menus.items():
+        assert actions[owner][1]["WFMenuItems"] == [title for title, _ in branches]
+
     env = {}
     inputs = iter(answers)
     messages = []
@@ -62,6 +70,45 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                 trace.append((env["id"] - 1, env["best"]))
             if a == "exit":
                 raise StopIteration
+            elif a == "choosefrommenu":
+                options = (
+                    val("WFMenuItems")
+                    if isinstance(p["WFMenuItems"], dict)
+                    else p["WFMenuItems"]
+                )
+                choice = next(inputs, None)
+                assert choice in options, (choice, options)
+                if "Ask again" in options:
+                    messages.append(val("WFMenuPrompt"))
+                k = options.index(choice)
+                start = menus[i][k][1] + 1
+                stop = menus[i][k + 1][1] if k + 1 < len(options) else ends[i]
+                execute(start, stop)
+                steps += 2
+                i = ends[i]
+            elif a == "number":
+                out = val("WFNumberActionNumber")
+            elif a == "math":
+                x = val()
+                y = val("WFMathOperand")
+                assert isinstance(x, (int, float)) and isinstance(y, (int, float))
+                op = p["WFMathOperation"]
+                out = {
+                    "+": lambda: x + y,
+                    "-": lambda: x - y,
+                    "×": lambda: x * y,
+                    "÷": lambda: x / y,
+                }[op]()
+            elif a == "text.replace":
+                assert (
+                    p["WFReplaceTextRegularExpression"]
+                    and p["WFReplaceTextReplace"] == " 1$1 | "
+                )
+                out = re.sub(
+                    p["WFReplaceTextFind"], lambda m: " 1" + m.group(1) + " | ", val()
+                )
+            elif a == "detect.number":
+                out = [int(x) for x in re.findall(r"[0-9]+", val())]
             elif a == "showresult":
                 messages.append(val("Text"))
             elif a == "date":
@@ -76,6 +123,8 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                 messages.append("saved " + val())
             elif a == "gettext":
                 out = val("WFTextActionText")
+            elif a == "text.trimwhitespace":
+                out = val().strip()
             elif a == "text.split":
                 out = val("text").split(p["WFTextCustomSeparator"])
             elif a == "text.match":

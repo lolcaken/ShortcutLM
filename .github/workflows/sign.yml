@@ -29,7 +29,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if gh release view v4.0.0 >/dev/null 2>&1; then exit 0; fi
+          if gh release view v4.1.0 >/dev/null 2>&1; then exit 0; fi
           cat shortcuts/release/parts/ExperimentalV4.* > shortcuts/release/ExperimentalV4.shortcut
-          echo 'aa1f0f232a78f989358ca347923cbe57cc48deee78c773265d33316c97ae5e70  shortcuts/release/ExperimentalV4.shortcut' | sha256sum -c -
-          gh release create v4.0.0 shortcuts/release/*V4.shortcut --target "$GITHUB_SHA" --title "ShortcutLM V4" --notes "Signed research workflows. Start with NanoV4. Archive verification passed on macOS. Physical iPhone testing is pending."
+          echo '0d52721322fb761704d36e68785dcd180c4b160b83d5dd7df71a6ae585edaa03  shortcuts/release/ExperimentalV4.shortcut' | sha256sum -c -
+          gh release create v4.1.0 shortcuts/release/*V4.shortcut --target "$GITHUB_SHA" --title "ShortcutLM V4.1" --notes "Native chat menus, session history, settings and a numeric diagnostic. Run Diagnostics and check for -62. Start with NanoV4. Archive verification passed on macOS. Physical iPhone testing is pending."

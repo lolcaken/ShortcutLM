@@ -12,3 +12,4 @@ if [[ ${1:-} == train ]]; then
 fi
 python -m v4.build
 python -m v4.evaluate
+python -m v4.test_menu

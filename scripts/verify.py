@@ -20,7 +20,7 @@ if Path("v4/build.py").exists():
     )
     assert (
         hashlib.sha256(signed).hexdigest()
-        == "aa1f0f232a78f989358ca347923cbe57cc48deee78c773265d33316c97ae5e70"
+        == "0d52721322fb761704d36e68785dcd180c4b160b83d5dd7df71a6ae585edaa03"
     )
     if large.exists():
         assert large.read_bytes() == signed
