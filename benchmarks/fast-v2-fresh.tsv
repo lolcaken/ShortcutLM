@@ -1,0 +1,49 @@
+prompt	target	nano2	micro2	experimental2
+capital city for italy please	rome	food	rome	water
+rome is in what country	italy	dark	wet	wet
+capital city for japan please	tokyo	dirty	tokyo	tokyo
+tokyo is in what country	japan	food	hot	ice
+capital city for canada please	ottawa	dublin hello	ottawa	ottawa
+ottawa is in what country	canada	dark	wet	ice
+capital city for france please	paris	soft	paris	paris
+paris is in what country	france	food	it sleeps	place
+capital city for germany please	berlin	food	berlin	place
+berlin is in what country	germany	food	wet	wet
+capital city for brazil please	brasilia	on	brasilia	brasilia
+brasilia is in what country	brazil	open	cold	wet
+there is a red boat tell me its color	red	yellow	red	red
+tom has one red bike what is its color	red	yellow	red	yes
+there is a blue boat tell me its color	blue	yellow	blue	no
+tom has one blue bike what is its color	blue	yellow	blue	yes
+there is a yellow boat tell me its color	yellow	yellow	yellow	no
+tom has one yellow bike what is its color	yellow	yellow	yellow	yes
+there is a green boat tell me its color	green	yellow	green	no
+tom has one green bike what is its color	green	orange	green	yes
+there is a black boat tell me its color	black	yellow	black	no
+tom has one black bike what is its color	black	yellow	black	yes
+there is a white boat tell me its color	white	yellow	white	no
+tom has one white bike what is its color	white	orange	white	yes
+does 7 count as greater than 4	yes	no	yes	yes
+please add up 7 and 4	11	down	down	wet
+does 3 count as greater than 6	no	no	no	no
+please add up 3 and 6	9	down	down	place
+does 10 count as greater than 2	yes	no	hello there	yes
+please add up 10 and 2	12	down	down	11
+does 8 count as greater than 9	no	no	17	no
+please add up 8 and 9	17	down	down	empty
+does 4 count as greater than 1	yes	no	hello there	yes
+please add up 4 and 1	5	down	down	color
+does 2 count as greater than 11	no	no	no	no
+please add up 2 and 11	13	down	down	cairo
+what group is a cow in	animal	wet	it water	out
+what group is a fish in	animal	wet	in water	out
+what group is a green in	color	old	warm	cold
+what group is a cheese in	food	food	warm	cold
+what group is a doll in	toy	cold	warm	out
+what group is a nose in	body part	out	wet	cold
+hi how do you feel today	i am fine	it eats	i am fine	i am fine
+many thanks to you	you are welcome	food	water	color
+tell me your name please	shortcut lm	shortcut lm	i do not know	shortcut lm
+i feel hungry now	eat some food	eat some food	food	ottawa
+a ball left in rain gets	wet	right	wet	wet
+when the hat is in snow it gets	cold	cold	cold	cold

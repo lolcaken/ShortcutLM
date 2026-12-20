@@ -113,7 +113,8 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
             elif a in ("setvariable", "appendvariable"):
                 key = p["WFVariableName"]
                 if (
-                    key == "best"
+                    key in ("best", "code")
+                    and (key != "code" or actions[i - 2][0] == "calculateexpression")
                     and actions[i - 1][0] == "calculateexpression"
                     and logits is not None
                 ):
@@ -139,7 +140,9 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                         count = int(x is not None)
                     else:
                         y = val("WFNumberValue")
-                        count = int({0: x < y, 2: x > y, 3: x >= y, 4: x == y}[c])
+                        count = int(
+                            {0: x < y, 1: x <= y, 2: x > y, 3: x >= y, 4: x == y}[c]
+                        )
                 for _ in range(count):
                     execute(i + 1, ends[i])
                     steps += 1

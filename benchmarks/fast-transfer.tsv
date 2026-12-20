@@ -1,0 +1,61 @@
+prompt	expected	nano	nano2	micro	micro2	experimental	experimental2	NanoFast	MicroFast	ExperimentalFast
+name the capital city of france	paris	the	paris	paris	paris	paris	paris	paris	paris	paris
+what country has the capital paris	france	the	food	paris	it sings	rome	color	spain	germany	france
+name the capital city of italy	rome	the	rome	rome	rome	rome	rome	rome	rome	rome
+what country has the capital rome	italy	the	food	tokyo	dublin	blue	blue	china	italy	italy
+name the capital city of japan	tokyo	tokyo	tokyo	blue	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo
+what country has the capital tokyo	japan	green	food	yellow	rome	white	rome	japan	china	japan
+name the capital city of germany	berlin	the	more	paris	berlin	paris	day	berlin	berlin	berlin
+what country has the capital berlin	germany	the	food	yellow	paris	rome	in	germany	germany	germany
+name the capital city of spain	madrid	the	more	paris	madrid	paris	madrid	madrid	madrid	madrid
+what country has the capital madrid	spain	the	walks	yellow	brown	rome	it	spain	spain	spain
+name the capital city of canada	ottawa	the	ottawa	paris	ottawa	paris	ottawa	ottawa	ottawa	ottawa
+what country has the capital ottawa	canada	the	good morning	yellow	athens	rome	body part	portugal	portugal	
+book is red hat is green what color is book	red	it lm animal	white	green it animal	no	is an animal	red	white	green	red
+book is red hat is green what color is hat	green	is	white	green it animal	no	is an animal	red	white	green	red
+book is green hat is white what color is book	green	it yes there	white	green it white	white	is an animal	white	green	white	white
+book is green hat is white what color is hat	white	it yes there	white	green it white	white	is an animal	white	green	white	white
+book is blue hat is red what color is book	blue	it lm animal	red	blue ice	red	is an animal	blue	yellow	black	black
+book is blue hat is red what color is hat	red	it lm animal	red	blue ice	no	is an animal	blue	yellow	black	black
+book is white hat is yellow what color is book	white	it plays it runs there	yellow	green it white	white	is an animal	new delhi	white	red	red
+book is white hat is yellow what color is hat	yellow	it plays it runs an	yellow	green it white	white	is an animal	new delhi	white	red	red
+book is yellow hat is black what color is book	yellow	is an animal	yellow	green black	black	is an animal		yellow	black	black
+book is yellow hat is black what color is hat	black	is an animal	yellow	green black	black	is an animal	no	yellow	black	black
+book is black hat is blue what color is book	black	it plays it runs an	blue	green black	black	is an animal	blue	blue	black	black
+book is black hat is blue what color is hat	blue	it lm	blue	green black	animal	is an animal	blue	blue	black	black
+which number is greater 3 or 7	7	the green	no	sue	wet	red	yes	7	7	7
+i have 3 and get 7 more how many	10	the it plays it runs	yellow	joe is an animal	less	ana is an animal		14	10	10
+which number is greater 6 or 4	6	the green	no	hi there	late	yellow	yes	6	6	6
+i have 6 and get 4 more how many	10	the it plays it runs	yellow	joe is an animal	less	tom is an animal	color	16	11	10
+which number is greater 2 or 9	9	the	no	yellow	old	brown	yes	9	9	9
+i have 2 and get 9 more how many	11	the it there	yellow	joe is an animal	less	ana is an animal	color	13	11	11
+which number is greater 3 or 1	3	the green	no	sue	left	rome	animal	5	3	3
+i have 3 and get 1 more how many	4	the it pink pink lm	yellow	joe is an animal	in water	bob is an animal	yes	full	big	big
+which number is greater 10 or 14	14	the green	no	blue	black	blue		26	10	10
+i have 10 and get 14 more how many	24	the it i animal	food	joe is an animal	earth	sam is an animal		23	29	paris
+which number is greater 13 or 11	13	the green	no	blue	pink	brown	london	13	11	11
+i have 13 and get 11 more how many	24	the it i animal	food	joe is an animal	less	animal is an animal		23	22	25
+what word has the opposite meaning of cold	hot	green	food	cold	hot	cold	hot	big	good	good
+what word has the opposite meaning of happy	sad	green	food	cold	sad	small	sad	gets	sad	sad
+what word has the opposite meaning of light	dark	green	food	cold	dark	small	dark	dirty	dark	warm
+what word has the opposite meaning of down	up	green	food	cold	up	small	up	up	first	up
+what word has the opposite meaning of big	small	brown	food	cold	small	small	small	small	far	small
+what word has the opposite meaning of clean	dirty	green	food	cold	dirty	small	dirty	fire	short	warm
+replace the subject with it the cat runs	it runs	it	warm	tokyo	it runs	black	it runs	it runs tom	it it	it runs
+replace the subject with it the cow eats	it eats	tokyo	walks	tokyo	it eats	blue	it	bye books sleeps sleeps sleeps	it eats	it runs
+replace the subject with it the sheep sleeps	it sleeps	tokyo	warm	tokyo	in water	black	it sleeps	it sleeps	it it	it sleeps
+replace the subject with it the lion drinks	it drinks	tokyo	warm	tokyo	it sleeps	black	it drinks	hello ground	it drinks	it it
+replace the subject with it the mouse walks	it walks	tokyo	warm	tokyo	it walks	pink	it	it walks walks fly walks	it drinks	it sleeps
+replace the subject with it the dog sits	it sits	tokyo	warm	tokyo	it jumps	black	it jumps	it reads plays	it reads	it sits
+hi how are you today	i am fine	i am a model	it jumps	i like books	i am fine	i am fine	i am fine	i am fine a	fine fine fine fine fine	i am fine
+thanks for helping	you are welcome	you are the gets wet	food	11	empty	sleep well	drink some rest	day	am open	yes know
+i need a drink	drink some water	sleep well	water	no	water well	meow	water	like	dark	animal
+i would like to sleep	sleep well	i eats	walks	yes	no	i	to rest	drink	color no hi bye	i not open
+do you have a name	shortcut lm	day	food	green	i am fine	meow	joe	yes	hello shortcut	hello short
+who am i	i do not know	i am a model	athens	animal there	i do not know	i like books	i am a model	i i like books	fine fine fine fine fine	i am sorry brown brown
+will a shirt outside in rain get wet	yes	it eats	dry	black	cold	yellow	dry	open	slow	open
+can you see without any light	no	the yes	food	11	the sun	the	dark	hello 24	dark	light
+what puts out a fire	water	i am a it runs	food	green	orange	i like books	body part	yes	animal	hard
+can an animal breathe without air	no	the green gets wet	it plays	blue	it	sleep well	air	late	1	happy
+is water a kind of animal	no	the	yes	blue	yes	small	yes	yes	animal	color
+will an ice cube melt in the sun	yes	it yes	food	yellow	warm	black	warm	3	warm	warm

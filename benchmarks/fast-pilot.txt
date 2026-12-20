@@ -1,0 +1,27 @@
+main NanoFast 261 352 0
+main MicroFast 309 352 0
+main ExperimentalFast 310 352 0
+transfer NanoFast 21 60 0
+transfer MicroFast 20 60 1
+transfer ExperimentalFast 27 60 1
+NanoFast [3000, 16, [289, 296, 0.009927254170179367], 4395778, 16857, 6.7612369660000695, 11495] 201 321
+hello hello there
+what color is grass green
+what is the capital of france paris
+how are you i am fine
+is 4 greater than 3 yes
+what is your name shortcut lm
+MicroFast [2750, 32, [296, 296, 0.0010264238808304071], 4396106, 33705, 7.482723296000131, 11495] 201 321
+hello hello there
+what color is grass green
+what is the capital of france paris
+how are you i am fine
+is 4 greater than 3 yes
+what is your name shortcut lm
+ExperimentalFast [3500, 64, [296, 296, 0.0003860191791318357], 4395644, 67401, 10.451860572999976, 11495] 201 321
+hello hello there
+what color is grass green
+what is the capital of france paris
+how are you i am fine
+is 4 greater than 3 yes
+what is your name shortcut lm

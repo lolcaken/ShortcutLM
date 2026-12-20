@@ -1,0 +1,6 @@
+NanoFast fresh 31 48
+MicroFast fresh 33 48
+ExperimentalFast fresh 37 48
+NanoFast 48 plist checks max logit error 7.777978794365481e-08 mean steps 556.7083333333334
+MicroFast 48 plist checks max logit error 7.422519132660454e-08 mean steps 963.625
+ExperimentalFast 48 plist checks max logit error 3.2402777350171164e-08 mean steps 1735.4583333333333

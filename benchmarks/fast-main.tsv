@@ -1,0 +1,353 @@
+category	question	expected	nano	nano2	micro	micro2	experimental	experimental2	NanoFast	MicroFast	ExperimentalFast
+meaning	what type of thing is a cat	animal	the green	warm	blue	animal	blue	animal	animal	animal	animal
+meaning	what type of thing is a dog	animal	the green	warm	blue	animal	blue	animal	animal	animal	animal
+meaning	what type of thing is a horse	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a mouse	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a rabbit	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a lion	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a bear	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a cow	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a sheep	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a duck	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a frog	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a bird	animal	the green	warm	blue	animal	rome	animal	animal	animal	animal
+meaning	what type of thing is a fish	animal	the green	warm	blue	animal	rome	animal	animal	animal	animal
+meaning	what type of thing is a pig	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a fox	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a monkey	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a tiger	animal	the green	warm	blue	animal	pink	animal	animal	animal	animal
+meaning	what type of thing is a apple	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a bread	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a cake	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a rice	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a cheese	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a egg	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a carrot	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a banana	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a pear	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a fruit	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a soup	food	the green	food	blue	food	pink	food	food	food	food
+meaning	what type of thing is a red	color	the green	color	blue	color	red	color	color	color	color
+meaning	what type of thing is a blue	color	the green	color	blue	air	blue	color	color	color	color
+meaning	what type of thing is a green	color	white	walks	blue	color	green	color	color	color	color
+meaning	what type of thing is a yellow	color	the green	food	blue	color	brown	color	up	color	color
+meaning	what type of thing is a black	color	the green	good	blue	color	black	color	color	color	color
+meaning	what type of thing is a white	color	the green	color	blue	white	rome	color	color	color	color
+meaning	what type of thing is a pink	color	the green	food	blue	color	small	color	color	color	color
+meaning	what type of thing is a brown	color	tokyo	color	brown	color	brown	color	color	color	color
+meaning	what type of thing is a school	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a house	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a park	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a town	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a farm	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a city	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a beach	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a garden	place	the green	food	blue	place	pink	place	place	place	place
+meaning	what type of thing is a ball	toy	white	food	blue	toy	blue	toy	toy	toy	toy
+meaning	what type of thing is a doll	toy	the green	food	blue	toy	pink	toy	toy	toy	toy
+meaning	what type of thing is a kite	toy	the green	warm	blue	toy	pink	toy	toy	toy	toy
+meaning	what type of thing is a puzzle	toy	the green	food	blue	toy	pink	toy	toy	toy	toy
+meaning	what type of thing is a hand	body part	the green	food	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a foot	body part	the green	short	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a head	body part	the green	short	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a eye	body part	the green	short	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a ear	body part	the green	short	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a nose	body part	the green	food	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a leg	body part	the green	warm	blue	body part	pink	body part	body part	body part	body part
+meaning	what type of thing is a arm	body part	the green	food	blue	body part	pink	body part	body part	body part	body part
+opposites	tell me the opposite of hot	cold	hot	cold	cold	cold	cold	cold	cold	cold	cold
+opposites	tell me the opposite of cold	hot	ice	hot	small	hot	down	hot	hot	hot	hot
+opposites	tell me the opposite of up	down	cold	down	down	down	down	down	down	down	down
+opposites	tell me the opposite of down	up	cold	up	small	up	cold	up	up	up	up
+opposites	tell me the opposite of big	small	small	small	small	small	small	small	small	small	small
+opposites	tell me the opposite of small	big	cold	big	small	big	down	big	big	big	big
+opposites	tell me the opposite of day	night	cold	night	small	night	cold	night	night	night	night
+opposites	tell me the opposite of night	day	cold	day	small	day	small	day	day	day	day
+opposites	tell me the opposite of light	dark	cold	dark	down	dark	small	dark	dark	dark	dark
+opposites	tell me the opposite of dark	light	cold	light	down	light	small	light	light	light	light
+opposites	tell me the opposite of wet	dry	cold	dry	small	dry	cold	dry	dry	dry	dry
+opposites	tell me the opposite of dry	wet	cold	wet	small	wet	cold	wet	wet	wet	wet
+opposites	tell me the opposite of open	closed	cold	closed	down	closed	small	closed	closed	closed	closed
+opposites	tell me the opposite of closed	open	cold	open	down	open	small	open	open	open	open
+opposites	tell me the opposite of fast	slow	cold	slow	down	slow	small	slow	slow	slow	slow
+opposites	tell me the opposite of slow	fast	cold	fast	down	fast	small	fast	fast	fast	fast
+opposites	tell me the opposite of happy	sad	cold	sad	down	sad	small	sad	sad	sad	sad
+opposites	tell me the opposite of sad	happy	cold	happy	down	happy	small	happy	happy	happy	happy
+opposites	tell me the opposite of left	right	cold	right	down	right	small	right	right	right	right
+opposites	tell me the opposite of right	left	cold	left	down	left	small	left	left	left	left
+opposites	tell me the opposite of high	low	cold	low	down	low	small	low	low	low	low
+opposites	tell me the opposite of low	high	cold	high	down	high	small	high	high	high	high
+opposites	tell me the opposite of hard	soft	cold	soft	down	soft	small	soft	soft	soft	soft
+opposites	tell me the opposite of soft	hard	cold	hard	down	hard	small	hard	hard	hard	hard
+opposites	tell me the opposite of long	short	cold	short	down	short	small	short	short	short	short
+opposites	tell me the opposite of short	long	cold	long	down	long	small	long	long	long	long
+opposites	tell me the opposite of old	new	cold	new	down	new	small	new	new	new	new
+opposites	tell me the opposite of new	old	cold	old	down	old	small	old	old	old	old
+opposites	tell me the opposite of full	empty	cold	empty	down	empty	small	empty	empty	empty	empty
+opposites	tell me the opposite of empty	full	cold	full	down	full	small	full	full	full	full
+opposites	tell me the opposite of in	out	cold	out	small	out	small	out	out	out	out
+opposites	tell me the opposite of out	in	cold	in	down	in	small	in	in	in	in
+opposites	tell me the opposite of good	bad	small	bad	small	bad	small	bad	bad	bad	bad
+opposites	tell me the opposite of bad	good	cold	good	down	good	small	good	good	good	good
+opposites	tell me the opposite of first	last	cold	last	down	last	small	last	last	last	last
+opposites	tell me the opposite of last	first	cold	first	down	first	small	first	first	first	first
+opposites	tell me the opposite of near	far	cold	far	down	far	small	far	far	far	far
+opposites	tell me the opposite of far	near	cold	near	down	near	small	near	near	near	near
+opposites	tell me the opposite of yes	no	cold	no	small	no	cold	no	no	no	no
+opposites	tell me the opposite of no	yes	cold	yes	small	yes	cold	yes	yes	yes	yes
+opposites	tell me the opposite of before	after	cold	after	down	after	small	after	after	after	after
+opposites	tell me the opposite of after	before	cold	before	down	before	small	before	before	before	before
+opposites	tell me the opposite of clean	dirty	cold	dirty	down	dirty	small	dirty	dirty	dirty	dirty
+opposites	tell me the opposite of dirty	clean	cold	clean	down	clean	small	clean	clean	clean	clean
+opposites	tell me the opposite of early	late	cold	late	down	late	small	late	late	late	late
+opposites	tell me the opposite of late	early	cold	early	down	early	small	early	early	early	early
+opposites	tell me the opposite of more	less	cold	less	down	less	small	less	less	less	less
+opposites	tell me the opposite of less	more	cold	more	down	more	small	more	more	more	more
+opposites	tell me the opposite of on	off	cold	off	down	off	small	off	off	off	off
+opposites	tell me the opposite of off	on	cold	on	down	on	small	on	on	on	on
+physical	the book in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the book in the fire gets	hot	blue	hot	black	hot	hello	hot	hot	hot	hot
+physical	the hat in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the hat in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	bad
+physical	the ball in the rain gets	wet	red	wet	black	wet	blue	wet	wet	wet	wet
+physical	the ball in the snow gets	cold	red	cold	white	cold	blue	cold	cold	cold	bad
+physical	the shirt in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the bag in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	bad
+physical	the shoe in the rain gets	wet	blue	wet	black	wet	it it jumps sam is	wet	wet	wet	wet
+physical	the shoe in the sun gets	warm	blue	warm	black	warm	it it jumps sam is	warm	warm	warm	warm
+physical	the shoe in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the shoe in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the coat in the ice gets	cold	red	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the dress in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the dress in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the paper in the water gets	wet		wet	rome	wet	wet	wet	wet	wet	wet
+physical	the paper in the rain gets	wet	blue	wet	black	wet	i am a	wet	wet	wet	wet
+physical	the toy in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	closed
+physical	the toy in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the toy in the sun gets	warm	blue	warm	black	warm	hello	warm	warm	warm	warm
+physical	the doll in the water gets	wet	blue	wet	an	wet	wet	wet	wet	wet	wet
+physical	the doll in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the doll in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	bad
+physical	the doll in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the hand in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the foot in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the foot in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the foot in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the dog in the fire gets	hot	blue	hot	black	hot	it runs	hot	hot	hot	hot
+physical	the dog in the ice gets	cold	red	cold	rome	cold	it drinks yes	cold	cold	cold	cold
+physical	the cat in the sun gets	warm	blue	warm	black	warm	hello	warm	bad	warm	warm
+physical	the cat in the ice gets	cold	red	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the child in the rain gets	wet	red	wet	black	wet	hello	wet	wet	wet	wet
+physical	the child in the sun gets	warm	red	warm	black	warm	hello	warm	warm	warm	warm
+physical	the boy in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the boy in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	bad
+physical	the car in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the car in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the car in the snow gets	cold	blue	cold	white	cold	blue	cold	cold	cold	cold
+physical	the tree in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the tree in the sun gets	warm	blue	warm	black	warm	hello	warm	warm	warm	warm
+physical	the tree in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the house in the water gets	wet	blue	wet	an	wet	wet	wet	wet	wet	wet
+physical	the house in the rain gets	wet	blue	wet	black	wet	hello	wet	wet	wet	wet
+physical	the house in the sun gets	warm	blue	warm	black	warm	hello	warm	bad	warm	warm
+physical	the house in the ice gets	cold	blue	cold	rome	cold	cold	cold	cold	cold	cold
+physical	the chair in the water gets	wet	blue	wet	an	wet	wet	wet	wet	wet	wet
+physical	the chair in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the box in the water gets	wet	blue	wet	an	wet	wet	wet	wet	wet	wet
+physical	the cup in the water gets	wet	blue	wet	an	wet	wet	wet	wet	wet	wet
+physical	the cup in the fire gets	hot	blue	hot	black	hot	hot	hot	hot	hot	hot
+physical	the cup in the sun gets	warm	blue	warm	black	warm	hello	warm	warm	warm	warm
+logic	is the number 0 greater than 9	no	it runs	no	black	no	yes	no	no	no	no
+logic	is the number 1 greater than 7	no	it runs	no	black	no	yes	no	no	no	no
+logic	is the number 2 greater than 7	no	it runs	no	green	no	yes	no	no	no	no
+logic	is the number 2 greater than 14	no	it runs	no	blue	no	black	no	no	no	no
+logic	is the number 3 greater than 1	yes	it yes	no	black	yes	black	yes	yes	animal	yes
+logic	is the number 3 greater than 6	no	it yes	no	sue	no	black	no	no	no	no
+logic	is the number 3 greater than 7	no	it yes	no	yellow	no	yes	no	no	no	no
+logic	is the number 3 greater than 10	no	it yes	no	black	no	black	no	no	no	no
+logic	is the number 4 greater than 0	yes	it yes	no	11	yes	black	yes	yes	yes	yes
+logic	is the number 5 greater than 8	no	it yes	no	11	no	brown	no	no	no	no
+logic	is the number 6 greater than 15	no	it runs an is an	no	11	no	tom	no	no	no	no
+logic	is the number 7 greater than 11	no	it lm	no	tokyo	no	tom	no	animal	no	no
+logic	is the number 8 greater than 3	yes	it yes	no	tokyo	yes	tom	yes	yes	yes	yes
+logic	is the number 8 greater than 4	yes	it yes	no	tokyo	yes	yes	yes	yes	yes	yes
+logic	is the number 9 greater than 10	no	green	no	15	no	yellow	no	animal	no	no
+logic	is the number 9 greater than 12	no	it books	no	15	no	yes	no	no	no	no
+logic	is the number 10 greater than 0	yes	it yes	no	black	yes	blue	yes	yes	yes	yes
+logic	is the number 10 greater than 1	yes	it yes	no	black	yes	blue	yes	yes	yes	yes
+logic	is the number 10 greater than 9	yes	it yes	no	black	yes	blue	yes	yes	yes	yes
+logic	is the number 10 greater than 13	no	it yes	no	blue	no	black	no	no	no	no
+logic	is the number 11 greater than 4	yes	it yes	no	white	yes	black	yes	yes	yes	yes
+logic	is the number 12 greater than 5	yes	it yes	no	blue	yes	black	yes	yes	yes	yes
+logic	is the number 12 greater than 11	yes	it yes	no	blue	no	black	yes	yes	yes	yes
+logic	is the number 13 greater than 8	yes	it runs	no	green	yes	brown	yes	yes	yes	yes
+logic	is the number 14 greater than 5	yes	yes	no	black	yes	black	yes	yes	yes	yes
+logic	is the number 14 greater than 6	yes	yes	no	black	yes	black	yes	yes	yes	yes
+logic	is the number 14 greater than 10	yes	yes	no	black	yes	black	yes	yes	yes	yes
+logic	is the number 15 greater than 2	yes	brown	no	black	yes	black	yes	yes	yes	yes
+logic	is the number 15 greater than 10	yes	tokyo	no	black	yes	black	yes	yes	yes	yes
+facts	which city is the capital of france	paris	the	paris	paris	paris	paris	paris	paris	paris	paris
+facts	which city is the capital of italy	rome	the	rome	rome	rome	rome	rome	rome	rome	rome
+facts	which city is the capital of japan	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo	tokyo
+facts	which city is the capital of china	beijing	the	beijing	tokyo	beijing	paris books	beijing	beijing	beijing	beijing
+facts	which city is the capital of germany	berlin	the	berlin	tokyo	berlin	paris books	berlin	berlin	berlin	berlin
+facts	which city is the capital of spain	madrid	the	madrid	tokyo	madrid	paris books	madrid	madrid	madrid	madrid
+facts	which city is the capital of england	london	the	london	tokyo	london	paris books	london	london	london	london
+facts	which city is the capital of canada	ottawa	the	ottawa	tokyo	ottawa	paris books	ottawa	ottawa	ottawa	ottawa
+facts	which city is the capital of india	new delhi	the	new delhi	tokyo	new delhi	paris books	new delhi	new delhi	new delhi	new delhi
+facts	which city is the capital of egypt	cairo	the	cairo	tokyo	cairo	paris books	cairo	cairo	cairo	cairo
+facts	which city is the capital of greece	athens	the	athens	tokyo	athens	paris books	athens	athens	athens	athens
+facts	which city is the capital of portugal	lisbon	the	lisbon	tokyo	lisbon	paris books	lisbon	lisbon	lisbon	lisbon
+facts	which city is the capital of ireland	dublin	the	dublin	tokyo	dublin	paris books	dublin	dublin	dublin	dublin
+facts	which city is the capital of australia	canberra	the	canberra	tokyo	canberra	paris books	canberra	canberra	canberra	canberra
+facts	which city is the capital of mexico	mexico city	the	mexico city	tokyo	mexico	paris books	mexico city	mexico	mexico city	mexico city
+facts	which city is the capital of brazil	brasilia	the	brasilia	tokyo	brasilia	paris books	brasilia	brasilia	brasilia	brasilia
+facts	which color is the grass	green	blue	green	green	green	green	green	green	green	green
+facts	which color is the snow	white	blue	white	white	white	white	white	white	white	white
+facts	which color is the sky	blue	blue	blue	green	blue	blue	blue	blue	blue	blue
+facts	which color is the coal	black	blue	black	green	black	green	black	black	black	black
+facts	which color is the milk	white	blue	white	green	white	green	white	white	white	white
+facts	which color is the banana	yellow	blue	yellow	green	yellow	green	yellow	yellow	yellow	yellow
+facts	which color is the sun	yellow	blue	yellow	green	yellow	green	yellow	yellow	yellow	yellow
+facts	which color is the leaf	green	blue	green	green	green	green	green	green	green	green
+facts	which color is the strawberry	red	blue	red	green	red	green	red	red	red	red
+facts	which color is the ocean	blue	blue	blue	green	blue	green	blue	blue	blue	blue
+facts	which color is the cloud	white	blue	white	green	white	green	white	white	white	white
+facts	which color is the lemon	yellow	blue	yellow	green	yellow	green	yellow	yellow	yellow	yellow
+facts	which color is the carrot	orange	blue	orange	green	orange	green	orange	orange	orange	orange
+facts	which color is the blood	red	blue	red	green	red	green	red	red	red	red
+facts	which color is the ice	white	blue	white	green	white	fire	white	white	white	white
+facts	which color is the fire	orange	tokyo	yellow	green	orange	green	orange	orange	orange	orange
+dialogue	well what do plants need	water and light	yes	it runs	fire	fly	i like books	water and light	water and light	water and light	water and light
+dialogue	well what do we breathe	air	yes	wet	i like animal there	air	i like books	air	air	air	air
+dialogue	well what do we drink	water	yes	in	i	water	water	water	water	water	water
+dialogue	well what do bees make	honey	yes	warm	fire	honey	i like books	honey	honey	honey	honey
+dialogue	well where do fish live	in water	yes	in	joe	in water	in water	in water	in water	in water	in water
+dialogue	well why do we sleep	to rest	joe wet	in	i	to rest	i	to rest	to rest	to rest	to rest
+dialogue	well what melts in heat	ice	yes	warm	no	ice	ice	ice	ice	ice	ice
+dialogue	well why use an umbrella	to stay dry	yes	in	to stay dry	to stay dry	to stay dry	to stay dry	to stay dry	to stay dry	to stay dry
+qa	well what do we need to see	light	green	warm	joe	light	black	light	light	light	light
+qa	well what planet do we live on	earth	white	earth	joe	earth	dry	earth	earth	earth	earth
+dialogue	well what gives us light	the sun	yes	in	bob	the sun	sleep well	the sun	the sun	the sun	the sun
+dialogue	well what freezes into ice	water	yes	warm	bob	air	day	water	water	water	water
+dialogue	well what comes after night	day	yes	the sun	3	day	sleep well	day	day	day	day
+dialogue	well what falls from clouds	rain	yes	rain	bob	rain	sleep well	rain	rain	rain	rain
+qa	well what do we use to hear	ears	green	in	joe	ears	black	ears	ears	ears	ears
+qa	well what do we use to see	eyes	green	in	joe	eyes	black	eyes	eyes	eyes	eyes
+qa	well what do we use to smell	nose	green	nose	joe	nose	black	nose	nose	nose	nose
+dialogue	well hello	hello there	ice	in	hello there	hello there	hello there	hello there	hello there	hello there	hello there
+dialogue	well hi	hi there	ice	open	there	is food	hi there	hello there	hi there	hi there	hi there
+dialogue	well good morning	good morning	i jumps	warm	10	i do not know	it plays	good morning	good morning	good morning	good morning
+dialogue	well how are you	i am fine	i jumps	in	i am it books	i am fine	i am a model	i am fine	i am fine	i am fine	i am fine
+dialogue	well how do you feel	i am fine	yes	in	cold	i am fine	i like books	i am fine	i am fine	i am fine	i am fine
+dialogue	well who are you	i am a model	i like books	in	i am a model	i am a model	i am a model	i am a model	i am a model	i am a model	i am a model
+dialogue	well what is your name	shortcut lm	no	in	hello joe	shortcut lm	shortcut lm	shortcut lm	shortcut lm	shortcut lm	shortcut lm
+dialogue	well thank you	you are welcome	yes	in	9	i am a model	it you are welcome	it sings	you are welcome	you are welcome	you are welcome
+dialogue	well good night	sleep well	sleep well	dry	5	sleep well	sleep well	sleep well	sleep well	sleep well	sleep well
+dialogue	well bye	good bye	white there	good	there	good bye	good bye	good bye	good bye	good bye	good bye
+dialogue	well what do you like	i like books	yes	in	i like books	i like books	i like books	i like books	i like books	i like books	i like books
+dialogue	well can you help me	yes i can	yes	in	hi	you are welcome	i like books	yes i can	yes i can	yes i can	yes i can
+dialogue	well what is my name	i do not know	no	in	green	yellow	shortcut lm	i do not know	i do not know	i do not know	i do not know
+dialogue	well what is tomorrow like	i do not know	yes	in	fire	i do not know	green	i do not know	i do not know	i do not know	i do not know
+dialogue	well where am i	i do not know	yes	in	tokyo	i do not know	i like books	that is good	i do not know	i do not know	i do not know
+dialogue	well i am sad	i am sorry	i like books	wet	animal there	i am sorry	you are welcome	i am sorry	i am sorry	i am sorry	i am sorry
+dialogue	well i am happy	that is good	i like books	in	animal there	that is good	you are welcome	that is good	that is good	that is good	that is good
+dialogue	well i am hungry	eat some food	i like books	in	animal there	eat some food	you are welcome	eat some food	eat some food	eat some food	eat some food
+dialogue	well i am thirsty	drink some water	i like books	drink	animal there	drink some water	you are welcome	drink some water	drink some water	drink some water	drink some water
+dialogue	well i am tired	get some rest	i like books	get dry	animal there	get some rest	you are welcome	get some rest	get some rest	get some rest	get some rest
+context	sam has a pink toy what color is it	pink	pink is an animal	yes	joe pink black	pink	pink is an animal	pink	brown	some	eat
+context	sam has a brown toy what color is it	brown	yes	yes	joe is black	brown	brown	brown	5	can	some
+context	tom has a blue toy what color is it	blue	ben	yes	ana is black	blue	tom is an animal	blue	eyes	green	city
+context	tom has a yellow toy what color is it	yellow	joe is an animal	no	joe is an	yellow	yellow is an animal	yellow	nose	green	16
+context	tom has a pink toy what color is it	pink	pink is an animal	yes	joe pink black	pink	pink is an animal	pink	brown	some	pink
+context	mia has a red toy what color is it	red		yes	joe is an	red	red	red	ears	white	17
+context	mia has a blue toy what color is it	blue	ben	yes	ana is black animal	blue	tom is an animal	blue	eyes	green	city
+context	mia has a green toy what color is it	green	yes	yes	joe is black	green	green is an animal	green	sun	green	green
+context	mia has a yellow toy what color is it	yellow	sam is an animal	no	joe is an	yellow	yellow is an animal	yellow	nose	green	16
+context	mia has a black toy what color is it	black	ben	yes	joe is black	blue	black	black	earth	white	15
+context	mia has a pink toy what color is it	pink	pink is an animal	no	joe pink black	pink	pink is an animal	pink	spain	some	pink
+context	ben has a blue toy what color is it	blue	ben	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	green
+context	ben has a pink toy what color is it	pink	pink is an animal	no	joe pink black	pink	pink is an animal	pink	brown	some	pink
+context	ana has a red toy what color is it	red		yes	joe is black	red	red	red	black	white	17
+context	ana has a blue toy what color is it	blue	ben	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	blue
+context	ana has a yellow toy what color is it	yellow	sam is an animal	no	joe is an	yellow	yellow is an animal	yellow	yellow	green	16
+context	ana has a black toy what color is it	black	joe is an animal	yes	joe is black	blue	sam is an animal	black	black	white	brasilia
+context	ana has a pink toy what color is it	pink	pink is an animal	yes	joe pink black	pink	pink is an animal	pink	brown	some	pink
+context	joe has a blue toy what color is it	blue	ben	yes	ana is black	blue	tom is an animal	blue	yellow	green	city
+context	joe has a yellow toy what color is it	yellow	joe is an animal	no	joe is an	yellow	yellow is an animal	yellow	yellow	green	16
+context	joe has a white toy what color is it	white	yes	yes	white	blue	tom is an animal	white	earth	white	17
+context	joe has a pink toy what color is it	pink	pink is an animal	no	joe pink black	pink	pink is an animal	pink	pink	some	eat
+context	sue has a blue toy what color is it	blue	ben	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	green
+context	sue has a green toy what color is it	green	yes	yes	joe is black	green	green is an animal	green	nose	green	green
+context	sue has a yellow toy what color is it	yellow	sam is an animal	no	joe is an	blue	yellow is an animal	yellow	yellow	green	green
+context	sue has a white toy what color is it	white	yes	yes	white is black	blue	sam is an animal	white	earth	white	17
+context	bob has a green toy what color is it	green	yes	yes	joe is black	green	green is an animal	green	sun	green	green
+context	bob has a yellow toy what color is it	yellow	ana is an animal	no	joe is an	yellow	yellow is an animal	yellow	nose	green	16
+context	bob has a white toy what color is it	white	ben is an animal	yes	white is black	blue	sam is an animal	white	water	white	17
+context	bob has a brown toy what color is it	brown	yes	yes	joe is black	it plays	brown	brown	5	can	some
+context	kim has a blue toy what color is it	blue	the	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	city
+context	kim has a green toy what color is it	green	yes	yes	joe is black	green	green is an animal	green	sun	green	green
+context	kim has a yellow toy what color is it	yellow	the is an animal	no	joe is an	yellow	yellow is an animal	yellow	red	green	16
+context	kim has a black toy what color is it	black	yes	yes	joe is black	blue	sam is an animal	black	ears	white	brasilia
+context	kim has a white toy what color is it	white	yes	yes	white	blue	sam is an animal	white	water	white	17
+context	lily has a blue toy what color is it	blue	the	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	city
+context	lily has a yellow toy what color is it	yellow	the is an animal	no	joe is an	yellow	yellow is an animal	yellow	red	green	green
+context	lily has a black toy what color is it	black	yes	yes	joe is black	blue	sam is an animal	black	ears	white	brasilia
+context	lily has a white toy what color is it	white	yes	yes	white	white	sam is an animal	white	water	white	white
+context	lily has a pink toy what color is it	pink	pink is an animal	no	joe pink black	pink	pink is an animal	pink	brown	some	pink
+context	max has a black toy what color is it	black	yes	yes	joe is black	blue	sam is an animal	black	ears	white	brasilia
+context	max has a brown toy what color is it	brown	yes	yes	joe is black	it plays	brown	brown	5	can	brown
+context	rose has a blue toy what color is it	blue	the	yes	ana is black animal	blue	tom is an animal	blue	yellow	green	city
+context	rose has a white toy what color is it	white	yes	yes	white	blue	sam is an animal	white	water	white	17
+grammar	now the cat eats	it eats	down	it eats	2	it eats	hot	it eats	it eats	it eats	it eats
+grammar	now the cat drinks	it drinks	shortcut lm	it drinks	hello ana	it drinks	hot	it drinks	it drinks	it drinks	it drinks
+grammar	now the cat plays	it plays	plays	it plays	sleep well	it plays	hot	it plays	it plays	it plays	it plays
+grammar	now the cat walks	it walks	in water	it walks	fire	it walks	hello	it walks	it walks	it walks	it walks
+grammar	now the cat jumps	it jumps	shortcut lm	it jumps	wet	it jumps	hot	it jumps	it jumps	it jumps	it jumps
+grammar	now the cat sings	it sings	there	it sings	9	it sings	i am a model	it sings	it sings	it sings	it sings
+grammar	now the dog runs	it runs	shortcut lm	it runs	runs	it runs	i am a model	it runs	it runs	it runs	it runs
+grammar	now the dog eats	it eats	down	it eats	2	it eats	to	it eats	it eats	it eats	it eats
+grammar	now the dog drinks	it drinks	shortcut lm	it drinks	hello ana	it drinks	hot	it drinks	it drinks	it drinks	it drinks
+grammar	now the dog plays	it plays	plays	it plays	sleep well	it plays	hot	it plays	it plays	it plays	it plays
+grammar	now the dog sings	it sings	there	it sings	white	it sings	hot	it sings	it sings	it sings	it sings
+grammar	now the boy runs	it runs	lm	it runs	joe	it runs	hot	it runs	it runs	it runs	it runs
+grammar	now the boy walks	it walks	in water	it walks	no	it walks	hot	it walks	it walks	it walks	it walks
+grammar	now the boy reads	it reads	there	it reads	green	it reads	hot	it reads	it reads	it reads	it reads
+grammar	now the boy sits	it sits	there	it sits	green	it sits	hot	it sits	it sits	it sits	it sits
+grammar	now the boy sings	it sings	there	it sings	green	it sings	hot	it sings	it sings	it sings	it sings
+grammar	now the girl runs	it runs	shortcut lm	it runs	joe	it runs	hello	it runs	it runs	it runs	it runs
+grammar	now the girl sleeps	it sleeps	shortcut lm	it sleeps	black	it sleeps	i like books	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	now the girl eats	it eats	down	it eats	no	it eats	it drinks	it eats	it eats	it eats	it eats
+grammar	now the girl plays	it plays	plays	it plays	cold	it plays	hot	it plays	it plays	it plays	it plays
+grammar	now the girl walks	it walks	fire	it walks	no	it walks	hello	it walks	it walks	it walks	it walks
+grammar	now the girl sits	it sits	lm	it sits	yellow	it sits	i like books	it sits	it sits	it sits	it sits
+grammar	now the girl sings	it sings	lm	it sings	yellow	it sings	i like books	it sings	it sings	it sings	it sings
+grammar	now the bird walks	it walks	in water	it walks	hello joe	it walks	hello	it walks	it walks	it walks	it walks
+grammar	now the bird jumps	it jumps	shortcut lm	it jumps	wet	it jumps	hot	it jumps	it jumps	it jumps	it jumps
+grammar	now the bird reads	it reads	lm	it reads	black	it reads	i like books	it reads	it reads	it reads	it reads
+grammar	now the child runs	it runs	lm	it runs	runs	it runs	hello	it runs	it runs	it runs	it runs
+grammar	now the child drinks	it drinks	down	it drinks	black	it drinks	it drinks	it drinks	it drinks	it drinks	it drinks
+grammar	now the child jumps	it jumps	shortcut lm	it jumps	dry	it jumps	hot	it jumps	it jumps	it jumps	it jumps
+grammar	now the child sings	it sings	lm	it sings	white	it sings	i am a model	it sings	it sings	it sings	it sings
+grammar	now the man eats	it eats	down	it eats	no	it eats	it drinks	it eats	it eats	it eats	it eats
+grammar	now the woman eats	it eats	down	it eats	ben	it eats	to	it eats	it eats	it eats	it eats
+grammar	now the woman walks	it walks	in water	it walks	green	it walks	hello	it walks	it walks	it walks	it walks
+grammar	now the woman reads	it reads	15	it reads	blue	it reads	i like books	it reads	it reads	it reads	it reads
+grammar	now the woman sings	it sings	15	it sings	blue	it sings	i like books	it sings	it sings	it sings	it sings
+grammar	now the rabbit runs	it runs	shortcut lm	it runs	bob	it runs	i am a model	it runs	it runs	it runs	it runs
+grammar	now the rabbit sleeps	it sleeps	shortcut lm	it sleeps	white	it sleeps	i like books	it sleeps	it sleeps	it sleeps	it sleeps
+grammar	now the rabbit drinks	it drinks	jumps	it drinks	black	it drinks	i am a model	it drinks	it drinks	it drinks	it drinks
+grammar	now the rabbit walks	it walks	fire	it walks	black	it walks	i am a model	it walks	it walks	it walks	it walks
+grammar	now the rabbit sings	it sings	shortcut lm	it sings	black	it sings	i am a model	animal	it sings	it sings	it sings
+grammar	now the horse eats	it eats	down	it eats	black	it eats	hot	it eats	it eats	it eats	it eats
+grammar	now the horse drinks	it drinks	jumps	it drinks	black	it drinks	i am a model	it drinks	it drinks	it drinks	it drinks
+grammar	now the horse plays	it plays	plays	it plays	4	it plays	hot	it plays	it plays	it plays	it plays
+grammar	now the horse walks	it walks	fire	it walks	black	it walks	i am a model	it walks	it walks	it walks	it walks
+grammar	now the horse sings	it sings	shortcut lm	it sings	black	it sings	i am a model	it sings	it sings	it sings	it sings
+grammar	now the bear plays	it plays	plays	it plays	4	it plays	hot	it plays	it plays	it plays	it plays
+grammar	now the bear walks	it walks	fire	it walks	black	it walks	i am a model	it walks	it walks	it walks	it walks
+grammar	now the bear sings	it sings	shortcut lm	it sings	black	it sings	i am a model	it sings	it sings	it sings	it sings
+grammar	now the mouse drinks	it drinks	jumps	it drinks	black	it drinks	i am a model	it drinks	it drinks	it drinks	it drinks
+grammar	now the mouse walks	it walks	fire	it walks	black	it walks	i am a model	it walks	it walks	it walks	it walks
+grammar	now the mouse reads	it reads	shortcut lm	it reads	black	it reads	i am a model	it reads	it reads	it reads	it reads
+grammar	now the mouse sings	it sings	shortcut lm	it sings	black	it sings	i am a model	it sings	it sings	it sings	it sings

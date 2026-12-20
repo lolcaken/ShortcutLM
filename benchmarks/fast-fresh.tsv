@@ -1,0 +1,49 @@
+question	target	NanoFast	MicroFast	ExperimentalFast
+capital city for italy please	rome	rome	rome	rome
+rome is in what country	italy	italy	some	italy
+capital city for japan please	tokyo	tokyo	tokyo	tokyo
+tokyo is in what country	japan	japan	i	japan
+capital city for canada please	ottawa	ottawa	ottawa	ottawa
+ottawa is in what country	canada	canada	canada	canada
+capital city for france please	paris	paris	paris	paris
+paris is in what country	france	france	sam	france
+capital city for germany please	berlin	berlin	berlin	berlin
+berlin is in what country	germany	germany	sue	pink
+capital city for brazil please	brasilia	brasilia	brasilia	brasilia
+brasilia is in what country	brazil		england	brazil
+there is a red boat tell me its color	red	white	red	red
+tom has one red bike what is its color	red	red	red	red
+there is a blue boat tell me its color	blue	blue	black	blue
+tom has one blue bike what is its color	blue	blue	blue	blue
+there is a yellow boat tell me its color	yellow	green	yellow	yellow
+tom has one yellow bike what is its color	yellow	yellow	yellow	yellow
+there is a green boat tell me its color	green	green	green	green
+tom has one green bike what is its color	green	green	green	green
+there is a black boat tell me its color	black	black	black	black
+tom has one black bike what is its color	black	black	black	black
+there is a white boat tell me its color	white	white	white	white
+tom has one white bike what is its color	white	white	white	white
+does 7 count as greater than 4	yes	yes	yes	yes
+please add up 7 and 4	11	20	13	11
+does 3 count as greater than 6	no	food	no	yes
+please add up 3 and 6	9	17	9	9
+does 10 count as greater than 2	yes	yes	yes	yes
+please add up 10 and 2	12	9	20	8
+does 8 count as greater than 9	no	food	food	yes
+please add up 8 and 9	17	17	21	17
+does 4 count as greater than 1	yes	yes	yes	yes
+please add up 4 and 1	5	night	5	last
+does 2 count as greater than 11	no	no	no	no
+please add up 2 and 11	13	8	13	9
+what group is a cow in	animal	body	animal	animal
+what group is a fish in	animal	body	animal	toy
+what group is a green in	color	toy	toy	toy
+what group is a cheese in	food	food	food	food
+what group is a doll in	toy	toy	toy	toy
+what group is a nose in	body part	body part	body	body
+hi how do you feel today	i am fine	i am fine a	fine fine fine sleep sleep	i am fine
+many thanks to you	you are welcome	sits shortcut	no	cold
+tell me your name please	shortcut lm	shortcut eat	shortcut lm	shortcut lm
+i feel hungry now	eat some food	eat some down	lm big big big body	eat some yes
+a ball left in rain gets	wet	wet	wet	wet
+when the hat is in snow it gets	cold	cold	cold	cold

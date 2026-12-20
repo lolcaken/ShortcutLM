@@ -1,0 +1,65 @@
+{
+  "bounds": [
+    8,
+    150,
+    398
+  ],
+  "cases": [
+    {
+      "q": "hello",
+      "answer": "hello there",
+      "steps": 431,
+      "error": 2.4867098709080437e-06
+    },
+    {
+      "q": "what is the capital of france",
+      "answer": "paris",
+      "steps": 914,
+      "error": 4.60968990978472e-06
+    },
+    {
+      "q": "how are you",
+      "answer": "i am fine",
+      "steps": 967,
+      "error": 3.642869025100026e-06
+    },
+    {
+      "q": "what color is grass",
+      "answer": "green",
+      "steps": 628,
+      "error": 3.3651563473569013e-06
+    },
+    {
+      "q": "is 4 greater than 3",
+      "answer": "yes",
+      "steps": 762,
+      "error": 2.944037831298374e-06
+    },
+    {
+      "q": "thank you",
+      "answer": "you are welcome",
+      "steps": 833,
+      "error": 2.4691830446954555e-06
+    },
+    {
+      "q": "hello xyz",
+      "answer": "hello there",
+      "steps": 441,
+      "error": 2.4867098709080437e-06
+    },
+    {
+      "q": "what is your name",
+      "answer": "shortcut lm",
+      "steps": 869,
+      "error": 2.159592451533854e-06
+    },
+    {
+      "q": "Zzz hello there",
+      "answer": "hello there",
+      "steps": 451,
+      "error": 2.4867098709080437e-06
+    }
+  ],
+  "static": 368,
+  "bytes": 498167
+}
