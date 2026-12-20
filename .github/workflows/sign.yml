@@ -1,0 +1,28 @@
+name: Sign Shortcuts
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/sign.yml', 'shortcuts/generated/**']
+permissions:
+  contents: read
+jobs:
+  sign:
+    runs-on: macos-15
+    timeout-minutes: 8
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Sign with Apple Shortcuts
+        run: |
+          bash scripts/sign.sh
+          for f in shortcuts/release/*.shortcut; do
+            test -s "$f"
+            test "$(head -c 4 "$f")" = AEA1
+          done
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ShortcutLM-signed
+          path: shortcuts/release/*.shortcut
+          if-no-files-found: error
