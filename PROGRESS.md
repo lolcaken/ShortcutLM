@@ -13,3 +13,7 @@ See the per-stage report.json files. Experimental stopped stages 3 and 4 early o
 From the repository root use `PYTHONPATH=. python v2/train.py nano2 micro2 experimental2` to resume from local .cache state, or train from seed without that cache. Keep the whole cache together for exact continuation, including per-stage best files. `bash v2/build.sh` evaluates and compiles exported models. `bash v2/build.sh train` includes training. Signing is separate. For pilots use `PYTHONPATH=. python v2/train.py pilot`, then `PYTHONPATH=. python v2/ablate.py` and `PYTHONPATH=. python v2/qat.py`.
 
 Remaining work is physical iPhone validation. A prior Experimental build hit Calculate “Input too long”. All seven rebuilt workflows split large expressions. Verify Diagnostic, Nano V2 and the Experimental replacement on iOS before assuming compatibility. Device timing, memory and numeric precision remain unknown.
+
+## Fast edition
+
+Trained three separate recurrent models on 15,207 examples, compiled and signed them, and checked the 48-prompt set against each workflow. See [Fast](docs/FAST.md) for reproduction. On-device measurements are pending.

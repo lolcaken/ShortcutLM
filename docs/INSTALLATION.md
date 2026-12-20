@@ -1,5 +1,9 @@
 # Install on iPhone
 
+For the fastest option, download [NanoFast](https://raw.githubusercontent.com/lolcaken/ShortcutLM/e55fdaf61c247f35e15bb457cd376f9040b04677/shortcuts/release/NanoFast.shortcut) in Safari. Tap the file in Files, review it, add the shortcut and run it from the library. Enter `hello`. The harness returns `hello there`. Fast has no setup prompts, persistent memory or arithmetic helper. The [macOS archive check](https://github.com/lolcaken/ShortcutLM/actions/runs/50677058678) verifies all three signed Fast builds. iPhone execution still needs testing.
+
+## Diagnostic and V2
+
 1. In Safari, [download Diagnostic](https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/Diagnostic.shortcut). Find the file in Files → Downloads and tap it. Review the actions and select Add Shortcut if offered.
 2. Run it in Shortcuts. The expected result is ID 69, logit near 9.669 and the word hello.
 3. [Download Nano V2](https://raw.githubusercontent.com/lolcaken/ShortcutLM/85f8873867a88d91c2b3e52c46b478763706afe3/shortcuts/release/nano2.shortcut) and repeat. Test hello with limit 5 and the remaining settings set to zero.

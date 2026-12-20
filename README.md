@@ -4,12 +4,21 @@
 
 # ShortcutLM
 
-Train a decoder-only transformer from scratch and compile it into Apple Shortcuts actions. Each workflow embeds its tokenizer, weights, KV cache logic and sampling controls. Inference is designed to run offline.
+Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
 
-> [!IMPORTANT]
-> **V2 signed builds.** If a previous workflow stopped with “Input too long”, download a fresh copy below. Every rebuild splits large Calculate expressions. Physical device testing is still pending.
+## Start with NanoFast
 
-## Choose a model
+Download the signed file, open it from Files, review the actions and try `hello`. Fast asks one question, uses greedy decoding and generates up to five words.
+
+| Signed workflow | Complete hello reply, V2 → Fast actions | Fresh prompts |
+| --- | ---: | ---: |
+| [NanoFast](https://raw.githubusercontent.com/lolcaken/ShortcutLM/e55fdaf61c247f35e15bb457cd376f9040b04677/shortcuts/release/NanoFast.shortcut) | 5,655 → 267 | 31/48 |
+| [MicroFast](https://raw.githubusercontent.com/lolcaken/ShortcutLM/e55fdaf61c247f35e15bb457cd376f9040b04677/shortcuts/release/MicroFast.shortcut) | 22,209 → 431 | 33/48 |
+| [ExperimentalFast](https://raw.githubusercontent.com/lolcaken/ShortcutLM/e55fdaf61c247f35e15bb457cd376f9040b04677/shortcuts/release/ExperimentalFast.shortcut) | 40,186 → 759 | 37/48 |
+
+These counts come from a local action harness. Physical iPhone speed and compatibility are unverified. [Benchmark results and tradeoffs](docs/FAST.md) · [Archive verification](https://github.com/lolcaken/ShortcutLM/actions/runs/50677058678)
+
+## Transformer editions
 
 | Signed download | Parameters | Context | First-token steps | V1 → V2 / 352 | Transfer / 60 |
 | --- | ---: | ---: | ---: | ---: | ---: |
