@@ -26,6 +26,13 @@ for src in Path("shortcuts/generated").glob("*.shortcut"):
             print(item,"chain checked only")
             continue
         run("aea","decrypt","-i",str(item.resolve()),"-o","plain","-sign-pub","key.pem")
-        actions = plistlib.loads(Path(folder,"plain").read_bytes())["WFWorkflowActions"]
+        raw = Path(folder,"plain").read_bytes()
+        print(item,raw[:16],len(raw),flush=True)
+        if not raw.startswith((b'bplist',b'<?xml')):
+            run("aa","extract","-i","plain","-d","unpacked")
+            files = [p for p in Path(folder,"unpacked").rglob("*") if p.is_file()]
+            print([p.name for p in files],flush=True)
+            raw = next(p.read_bytes() for p in files if p.read_bytes().startswith((b'bplist',b'<?xml')))
+        actions = plistlib.loads(raw)["WFWorkflowActions"]
         assert actions == plistlib.loads(src.read_bytes())["WFWorkflowActions"]
         print(item,len(actions),"actions match")
