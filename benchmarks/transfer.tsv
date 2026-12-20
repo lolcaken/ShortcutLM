@@ -1,0 +1,61 @@
+prompt	expected	nano	nano2	micro	micro2	experimental	experimental2
+name the capital city of france	paris	the	paris	paris	paris	paris	paris
+what country has the capital paris	france	the	food	paris	it sings	rome	color
+name the capital city of italy	rome	the	rome	rome	rome	rome	rome
+what country has the capital rome	italy	the	food	tokyo	dublin	blue	blue
+name the capital city of japan	tokyo	tokyo	tokyo	blue	tokyo	tokyo	tokyo
+what country has the capital tokyo	japan	green	food	yellow	rome	white	rome
+name the capital city of germany	berlin	the	more	paris	berlin	paris	day
+what country has the capital berlin	germany	the	food	yellow	paris	rome	in
+name the capital city of spain	madrid	the	more	paris	madrid	paris	madrid
+what country has the capital madrid	spain	the	walks	yellow	brown	rome	it
+name the capital city of canada	ottawa	the	ottawa	paris	ottawa	paris	ottawa
+what country has the capital ottawa	canada	the	good morning	yellow	athens	rome	body part
+book is red hat is green what color is book	red	it lm animal	white	green it animal	no	is an animal	red
+book is red hat is green what color is hat	green	is	white	green it animal	no	is an animal	red
+book is green hat is white what color is book	green	it yes there	white	green it white	white	is an animal	white
+book is green hat is white what color is hat	white	it yes there	white	green it white	white	is an animal	white
+book is blue hat is red what color is book	blue	it lm animal	red	blue ice	red	is an animal	blue
+book is blue hat is red what color is hat	red	it lm animal	red	blue ice	no	is an animal	blue
+book is white hat is yellow what color is book	white	it plays it runs there	yellow	green it white	white	is an animal	new delhi
+book is white hat is yellow what color is hat	yellow	it plays it runs an	yellow	green it white	white	is an animal	new delhi
+book is yellow hat is black what color is book	yellow	is an animal	yellow	green black	black	is an animal	
+book is yellow hat is black what color is hat	black	is an animal	yellow	green black	black	is an animal	no
+book is black hat is blue what color is book	black	it plays it runs an	blue	green black	black	is an animal	blue
+book is black hat is blue what color is hat	blue	it lm	blue	green black	animal	is an animal	blue
+which number is greater 3 or 7	7	the green	no	sue	wet	red	yes
+i have 3 and get 7 more how many	10	the it plays it runs	yellow	joe is an animal	less	ana is an animal	
+which number is greater 6 or 4	6	the green	no	hi there	late	yellow	yes
+i have 6 and get 4 more how many	10	the it plays it runs	yellow	joe is an animal	less	tom is an animal	color
+which number is greater 2 or 9	9	the	no	yellow	old	brown	yes
+i have 2 and get 9 more how many	11	the it there	yellow	joe is an animal	less	ana is an animal	color
+which number is greater 3 or 1	3	the green	no	sue	left	rome	animal
+i have 3 and get 1 more how many	4	the it pink pink lm	yellow	joe is an animal	in water	bob is an animal	yes
+which number is greater 10 or 14	14	the green	no	blue	black	blue	
+i have 10 and get 14 more how many	24	the it i animal	food	joe is an animal	earth	sam is an animal	
+which number is greater 13 or 11	13	the green	no	blue	pink	brown	london
+i have 13 and get 11 more how many	24	the it i animal	food	joe is an animal	less	animal is an animal	
+what word has the opposite meaning of cold	hot	green	food	cold	hot	cold	hot
+what word has the opposite meaning of happy	sad	green	food	cold	sad	small	sad
+what word has the opposite meaning of light	dark	green	food	cold	dark	small	dark
+what word has the opposite meaning of down	up	green	food	cold	up	small	up
+what word has the opposite meaning of big	small	brown	food	cold	small	small	small
+what word has the opposite meaning of clean	dirty	green	food	cold	dirty	small	dirty
+replace the subject with it the cat runs	it runs	it	warm	tokyo	it runs	black	it runs
+replace the subject with it the cow eats	it eats	tokyo	walks	tokyo	it eats	blue	it
+replace the subject with it the sheep sleeps	it sleeps	tokyo	warm	tokyo	in water	black	it sleeps
+replace the subject with it the lion drinks	it drinks	tokyo	warm	tokyo	it sleeps	black	it drinks
+replace the subject with it the mouse walks	it walks	tokyo	warm	tokyo	it walks	pink	it
+replace the subject with it the dog sits	it sits	tokyo	warm	tokyo	it jumps	black	it jumps
+hi how are you today	i am fine	i am a model	it jumps	i like books	i am fine	i am fine	i am fine
+thanks for helping	you are welcome	you are the gets wet	food	11	empty	sleep well	drink some rest
+i need a drink	drink some water	sleep well	water	no	water well	meow	water
+i would like to sleep	sleep well	i eats	walks	yes	no	i	to rest
+do you have a name	shortcut lm	day	food	green	i am fine	meow	joe
+who am i	i do not know	i am a model	athens	animal there	i do not know	i like books	i am a model
+will a shirt outside in rain get wet	yes	it eats	dry	black	cold	yellow	dry
+can you see without any light	no	the yes	food	11	the sun	the	dark
+what puts out a fire	water	i am a it runs	food	green	orange	i like books	body part
+can an animal breathe without air	no	the green gets wet	it plays	blue	it	sleep well	air
+is water a kind of animal	no	the	yes	blue	yes	small	yes
+will an ice cube melt in the sun	yes	it yes	food	yellow	warm	black	warm

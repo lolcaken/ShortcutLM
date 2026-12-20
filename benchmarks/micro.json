@@ -1,0 +1,48 @@
+{
+  "parameters": 7616,
+  "vocabulary": 158,
+  "correct": 17,
+  "total": 352,
+  "repeat": 0,
+  "empty": 0,
+  "oov": 543,
+  "categories": {
+    "context": [
+      4,
+      44
+    ],
+    "dialogue": [
+      4,
+      32
+    ],
+    "facts": [
+      6,
+      32
+    ],
+    "grammar": [
+      0,
+      52
+    ],
+    "logic": [
+      0,
+      29
+    ],
+    "meaning": [
+      0,
+      56
+    ],
+    "opposites": [
+      3,
+      50
+    ],
+    "physical": [
+      0,
+      52
+    ],
+    "qa": [
+      0,
+      5
+    ]
+  },
+  "cpu_ms": 0.10357550400021864
+}

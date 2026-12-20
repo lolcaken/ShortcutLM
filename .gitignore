@@ -1,2 +1,6 @@
 *.pt
 __pycache__/
+
+.cache/
+.venv/
+shortcuts/generated/experimental2.shortcut

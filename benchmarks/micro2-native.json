@@ -1,0 +1,43 @@
+{
+  "name": "micro2",
+  "bytes": 2911430,
+  "static": 7080,
+  "cases": [
+    {
+      "prompt": "hello",
+      "limit": 1,
+      "temp": 0,
+      "steps": 10579,
+      "tokens": 1,
+      "max_error": 3.337860107421875e-06,
+      "answer": "hello"
+    },
+    {
+      "prompt": "hello",
+      "limit": 5,
+      "temp": 0,
+      "steps": 22209,
+      "tokens": 3,
+      "max_error": 3.337860107421875e-06,
+      "answer": "hello there"
+    },
+    {
+      "prompt": "what color is grass",
+      "limit": 3,
+      "temp": 0.7,
+      "steps": 28318,
+      "tokens": 2,
+      "max_error": 3.814697265625e-06,
+      "answer": "green"
+    },
+    {
+      "prompt": "is 4 greater than 3",
+      "limit": 2,
+      "temp": 0,
+      "steps": 30490,
+      "tokens": 2,
+      "max_error": 2.9802322387695312e-06,
+      "answer": "yes"
+    }
+  ]
+}

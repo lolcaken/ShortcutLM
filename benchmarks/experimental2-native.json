@@ -1,0 +1,43 @@
+{
+  "name": "experimental2",
+  "bytes": 5477774,
+  "static": 11066,
+  "cases": [
+    {
+      "prompt": "hello",
+      "limit": 1,
+      "temp": 0,
+      "steps": 19666,
+      "tokens": 1,
+      "max_error": 2.384185791015625e-06,
+      "answer": "hello"
+    },
+    {
+      "prompt": "hello",
+      "limit": 5,
+      "temp": 0,
+      "steps": 40186,
+      "tokens": 3,
+      "max_error": 2.86102294921875e-06,
+      "answer": "hello there"
+    },
+    {
+      "prompt": "what color is grass",
+      "limit": 3,
+      "temp": 0.7,
+      "steps": 50455,
+      "tokens": 2,
+      "max_error": 2.86102294921875e-06,
+      "answer": "green"
+    },
+    {
+      "prompt": "is 4 greater than 3",
+      "limit": 2,
+      "temp": 0,
+      "steps": 55687,
+      "tokens": 2,
+      "max_error": 3.337860107421875e-06,
+      "answer": "yes"
+    }
+  ]
+}

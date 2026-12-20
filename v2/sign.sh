@@ -1,0 +1,12 @@
+#!/usr/bin/env bash
+# Optional third-party signing for public release workflows only.
+set -euo pipefail
+mkdir -p shortcuts/release
+for name in "$@"; do
+ case "$name" in nano2|micro2|experimental2|nano|micro|experimental|Diagnostic) ;; *) exit 2;; esac
+ out="shortcuts/release/$name.shortcut"
+ curl -fsS --max-time 160 --retry 2 -F "file=@shortcuts/generated/$name.shortcut" https://sign.shortcuty.app/api/v1/sign -o "$out.part"
+ test "$(head -c4 "$out.part")" = AEA1
+ mv "$out.part" "$out"
+ wc -c "$out"
+done

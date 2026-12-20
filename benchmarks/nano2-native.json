@@ -1,0 +1,43 @@
+{
+  "name": "nano2",
+  "bytes": 808242,
+  "static": 3703,
+  "cases": [
+    {
+      "prompt": "hello",
+      "limit": 1,
+      "temp": 0,
+      "steps": 2230,
+      "tokens": 1,
+      "max_error": 3.5762786865234375e-06,
+      "answer": "hello"
+    },
+    {
+      "prompt": "hello",
+      "limit": 5,
+      "temp": 0,
+      "steps": 5655,
+      "tokens": 3,
+      "max_error": 3.5762786865234375e-06,
+      "answer": "hello there"
+    },
+    {
+      "prompt": "what color is grass",
+      "limit": 3,
+      "temp": 0.7,
+      "steps": 6737,
+      "tokens": 2,
+      "max_error": 2.6747584342956543e-06,
+      "answer": "green"
+    },
+    {
+      "prompt": "is 4 greater than 3",
+      "limit": 2,
+      "temp": 0,
+      "steps": 5541,
+      "tokens": 2,
+      "max_error": 1.9073486328125e-06,
+      "answer": "no"
+    }
+  ]
+}
