@@ -11,7 +11,7 @@ with sync_playwright() as p:
     )
     page.goto("http://127.0.0.1:8018/", wait_until="networkidle")
     page.add_style_tag(
-        content="nav,.tools,.hero .links,figcaption{display:none} .hero{padding-top:36px} .hero small{margin-top:30px}"
+        content=".stage{padding:10px 0} .notice{display:none} .hero small{margin-top:30px}"
     )
     page.screenshot(path="docs/assets/social-51.png")
     browser.close()

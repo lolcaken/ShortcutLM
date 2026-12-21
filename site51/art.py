@@ -5,7 +5,7 @@ out = Path("docs/assets")
 
 
 def sprite(tar):
-    icons = "arrow-up-right arrow-down arrow-right download github sun moon menu x chevron-down check cpu layers hard-drive activity file-text box book-open".split()
+    icons = "arrow-up-right arrow-down arrow-right download github sun moon menu x chevron-down check cpu layers hard-drive activity file-text box book-open search square-pen message-circle arrow-up panel-left smartphone chart-no-axes-column flask-conical copy circle-help atom globe lightbulb".split()
     paths = []
     for n in icons:
         body = (
