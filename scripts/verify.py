@@ -114,5 +114,12 @@ for src in generated.glob("*.shortcut"):
                 and "WFInput" not in b["WFWorkflowActionParameters"]
             ):
                 p.pop("WFInput", None)
+        if actions != expected:
+            print("Action counts", len(actions), len(expected))
+            diffs = [i for i, (a,b) in enumerate(zip(actions, expected)) if a != b]
+            print("Changed indices", diffs[:20])
+            for i in diffs[:4]:
+                print("Signed", i, str(actions[i])[:650])
+                print("Source", i, str(expected[i])[:650])
         assert actions == expected
         print(item, len(actions), "actions match after normalizing End If")
