@@ -44,7 +44,7 @@ if Path("v4/build.py").exists():
         subprocess.run([sys.executable, "-m", "v4.build", "NanoV5"], check=True)
 
 if Path("shortcuts/release/51").is_dir():
-    subprocess.run([sys.executable,"-m","v51.release"],check=True)
+    subprocess.run([sys.executable, "-m", "v51.release"], check=True)
 
 for archive in generated.glob("*.shortcut.gz"):
     expanded = archive.with_suffix("")

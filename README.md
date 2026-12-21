@@ -6,7 +6,21 @@
 
 Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
 
-## NanoV5 · Research preview
+## 5.1 · Offline release candidates
+
+**[Start with Diagnostics](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut)** · [Test file](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json) · [Download all builds](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Install and reproduce](docs/V51.md)
+
+| Model | Learned parameters | Active maximum | Historical accuracy | Installation |
+|---|---:|---:|---:|---|
+| Nano | 5,107,527 | 732 | 66.0% | Standalone |
+| Micro | 10,146,401 | 972 | 61.4% | Shortcut + local JSON |
+| Experimental | 20,918,462 | 1,452 | 68.0% | Shortcut + local JSON |
+
+The shared engine opens all three packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50763311176). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
+
+## NanoV5 · Archived research preview
+
+**Known iPhone failure** — V5 returned zero decoded coefficients during inference and diagnostics. Use the 5.1 candidate to test the replacement numeric path.
 
 **[Download signed NanoV5](https://github.com/lolcaken/ShortcutLM/releases/download/v5.0.0-preview.1/NanoV5.shortcut)** · [Model report](docs/V5.md) · [10,624 fresh questions](benchmarks/v5-blind.tsv.gz) · [macOS verification](https://github.com/lolcaken/ShortcutLM/actions/runs/50687202871)
 

@@ -1,0 +1,370 @@
+{
+  "tag": "v5.1.0-rc.1",
+  "models": [
+    {
+      "name": "Nano",
+      "parameters": 5107527,
+      "active": 732,
+      "allocated": 5138652,
+      "stored": 5135292,
+      "shared": 636,
+      "positions": 100000000,
+      "qa_positions": 20110557,
+      "steps": 17000,
+      "best": 13000,
+      "validation": 0.006741952616721392,
+      "seconds": 84.46698087400001,
+      "qa_seconds": 181.35634544200002,
+      "d": 48,
+      "status": "Release candidate",
+      "vocabulary": 2048,
+      "context": [
+        16,
+        24,
+        32
+      ],
+      "limit": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "correct": 7015,
+      "n": 10624,
+      "groups": {
+        "attribute": [
+          1050,
+          863
+        ],
+        "negation": [
+          1050,
+          778
+        ],
+        "contrast": [
+          1050,
+          530
+        ],
+        "turn_color": [
+          240,
+          144
+        ],
+        "turn_check": [
+          1050,
+          1043
+        ],
+        "fictional": [
+          1050,
+          262
+        ],
+        "pair": [
+          1050,
+          121
+        ],
+        "actor": [
+          1050,
+          768
+        ],
+        "recipient": [
+          1050,
+          678
+        ],
+        "numeric": [
+          1050,
+          922
+        ],
+        "physical": [
+          360,
+          360
+        ],
+        "fact": [
+          224,
+          224
+        ],
+        "pronoun": [
+          300,
+          275
+        ],
+        "unsupported": [
+          50,
+          47
+        ]
+      },
+      "actions": 846,
+      "engineActions": 2404,
+      "nativeSeconds": null,
+      "probes": 7,
+      "sky": "before",
+      "shortcut": "Nano51.shortcut",
+      "package": "Nano51.json",
+      "embedded": true
+    },
+    {
+      "name": "Micro",
+      "parameters": 10146401,
+      "active": 972,
+      "allocated": 10205004,
+      "stored": 10190668,
+      "shared": 844,
+      "positions": 200000000,
+      "qa_positions": 24844655,
+      "steps": 21000,
+      "best": 16000,
+      "validation": 0.010107753798365593,
+      "seconds": 259.592915983,
+      "qa_seconds": 240.59878511500028,
+      "d": 64,
+      "status": "Release candidate",
+      "vocabulary": 2048,
+      "context": [
+        16,
+        24,
+        32
+      ],
+      "limit": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "correct": 6523,
+      "n": 10624,
+      "groups": {
+        "attribute": [
+          1050,
+          982
+        ],
+        "negation": [
+          1050,
+          642
+        ],
+        "contrast": [
+          1050,
+          513
+        ],
+        "turn_color": [
+          240,
+          162
+        ],
+        "turn_check": [
+          1050,
+          866
+        ],
+        "fictional": [
+          1050,
+          0
+        ],
+        "pair": [
+          1050,
+          75
+        ],
+        "actor": [
+          1050,
+          743
+        ],
+        "recipient": [
+          1050,
+          658
+        ],
+        "numeric": [
+          1050,
+          983
+        ],
+        "physical": [
+          360,
+          359
+        ],
+        "fact": [
+          224,
+          224
+        ],
+        "pronoun": [
+          300,
+          289
+        ],
+        "unsupported": [
+          50,
+          27
+        ]
+      },
+      "actions": 1054,
+      "engineActions": 3060,
+      "nativeSeconds": null,
+      "probes": 8,
+      "sky": "air scatters blue light more than red light",
+      "shortcut": "Micro51.shortcut",
+      "package": "Micro51.json",
+      "embedded": false
+    },
+    {
+      "name": "Experimental",
+      "parameters": 20918462,
+      "active": 1452,
+      "allocated": 21067500,
+      "stored": 20983404,
+      "shared": 1260,
+      "positions": 200000000,
+      "qa_positions": 28388537,
+      "steps": 24000,
+      "best": 19000,
+      "validation": 0.010019768960773945,
+      "seconds": 338.17109026900005,
+      "qa_seconds": 348.9245258840001,
+      "d": 96,
+      "status": "Release candidate",
+      "vocabulary": 2048,
+      "context": [
+        16,
+        24,
+        32
+      ],
+      "limit": [
+        16,
+        32,
+        64,
+        128,
+        256
+      ],
+      "correct": 7223,
+      "n": 10624,
+      "groups": {
+        "attribute": [
+          1050,
+          987
+        ],
+        "negation": [
+          1050,
+          606
+        ],
+        "contrast": [
+          1050,
+          477
+        ],
+        "turn_color": [
+          240,
+          181
+        ],
+        "turn_check": [
+          1050,
+          1048
+        ],
+        "fictional": [
+          1050,
+          67
+        ],
+        "pair": [
+          1050,
+          230
+        ],
+        "actor": [
+          1050,
+          891
+        ],
+        "recipient": [
+          1050,
+          840
+        ],
+        "numeric": [
+          1050,
+          1003
+        ],
+        "physical": [
+          360,
+          358
+        ],
+        "fact": [
+          224,
+          224
+        ],
+        "pronoun": [
+          300,
+          287
+        ],
+        "unsupported": [
+          50,
+          24
+        ]
+      },
+      "actions": 1486,
+      "engineActions": 4396,
+      "nativeSeconds": null,
+      "probes": 9,
+      "sky": "ice drink wheels",
+      "shortcut": "Experimental51.shortcut",
+      "package": "Experimental51.json",
+      "embedded": false
+    },
+    {
+      "name": "Ultra",
+      "status": "Research target",
+      "target": 500000000
+    },
+    {
+      "name": "Titan",
+      "status": "Research target",
+      "target": 1000000000
+    }
+  ],
+  "legacy": {
+    "experimental2": 3283,
+    "ExperimentalFast": 3143,
+    "ExperimentalV4": 3818,
+    "NanoV5": 5850
+  },
+  "files": {
+    "Nano51.json": {
+      "bytes": 21831341,
+      "sha256": "361979bc6bf1c053399df3b46e20186915301faf41584805df19b7fb19f98572",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Nano51.json"
+    },
+    "Micro51.json": {
+      "bytes": 42694741,
+      "sha256": "feb49e9e7064b145b16555f67f39934af73bee9109398fc92d9d1bd56f32bee4",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Micro51.json"
+    },
+    "Experimental51.json": {
+      "bytes": 86600750,
+      "sha256": "ed699c6ecd7900f65291fa31f9e9946a9326997f833d5995a054e5126c47a677",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Experimental51.json"
+    },
+    "Nano51.shortcut": {
+      "bytes": 5971833,
+      "sha256": "87b890a688d6638e7a1c602c05eb933de40b1b7db81afdedefabd327ee222a53",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Nano51.shortcut"
+    },
+    "Micro51.shortcut": {
+      "bytes": 94076,
+      "sha256": "d7e73767a291798af04291c1991490f2d4773a1f36dc376387a92fe92d2bac0f",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Micro51.shortcut"
+    },
+    "Experimental51.shortcut": {
+      "bytes": 116286,
+      "sha256": "ecc6ccb0a39b931351d9d6c43ccb783aba2887ec06300133f553c63c24954219",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Experimental51.shortcut"
+    },
+    "Engine51.shortcut": {
+      "bytes": 343317,
+      "sha256": "46c1368071f1a7726aaa5f27eeee347f98196ffce5e799ef9d0291a54b300c67",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/Engine51.shortcut"
+    },
+    "ShortcutLM-Diagnostics.shortcut": {
+      "bytes": 31081,
+      "sha256": "47a845cc9c63772f5b80de4ee440589bc6dddfd4caf1c3b7de88a801cd93d41d",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut"
+    },
+    "probe.json": {
+      "bytes": 471,
+      "sha256": "21d2ffd931745b6716ee3012964f534873717e9796c5cf8fd23fe431e74b4e80",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json"
+    },
+    "ShortcutLM-5.1.zip": {
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-5.1.zip"
+    },
+    "SHA256SUMS": {
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/SHA256SUMS"
+    }
+  },
+  "compatibility": "iPhone \u00b7 Apple Shortcuts \u00b7 device testing pending",
+  "published": true
+}

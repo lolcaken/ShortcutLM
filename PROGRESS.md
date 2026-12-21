@@ -1,3 +1,13 @@
+# 5.1 candidate · primary schedules finished
+
+[Release](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Reproduction and resume commands](docs/V51.md) · [Logs](benchmarks/51)
+
+Nano reuses 100M public positions. Micro and Experimental each completed 200M. Supervised positions were 20,110,557 / 24,844,655 / 28,388,537. Selected steps were 13,000 / 16,000 / 19,000. Re-run `python -m v51.train Nano`, `python -m v51.train Micro` or `python -m v51.train Experimental` with the corresponding .cache/51 directory to restore optimizer state. No more scheduled steps remain.
+
+The signed release passed archive verification. Physical import, numeric decoding, large-file memory use and timings need device tests. New wording and open-ended generation remain weak. The larger research runs have no checkpoints. The model manager uses the Files picker for selection and Files for removal. Transcript persistence is manual.
+
+---
+
 # ShortcutLM • NanoV5 preview
 
 - Completed 100,000,000 public next-word positions, a 24,000-step first curriculum (36,073,740 prefix positions) and a separate 30,000-step extended curriculum (48,280,242). Both transfer from the same foundation. The deployed extended checkpoint is step 29,500.

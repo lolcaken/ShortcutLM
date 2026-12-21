@@ -1,6 +1,12 @@
 # Install on iPhone
 
-## NanoV5 preview
+## 5.1 release candidates
+
+[Installation, diagnostics and local model packages](V51.md) · [Signed 5.1 release](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1)
+
+## NanoV5 preview (historical)
+
+An iPhone reported zero decoded weights on the preview. Use 5.1 for retesting.
 
 1. Download [NanoV5](https://github.com/lolcaken/ShortcutLM/releases/download/v5.0.0-preview.1/NanoV5.shortcut) in Safari. Open the file in Files, review the actions, and choose Add Shortcut. No iCloud account credentials should be supplied to a signing website.
 2. Run the newly imported shortcut. Choose Diagnostics. Expect a numeric result of −62. This checks the packed numbers and basic arithmetic.

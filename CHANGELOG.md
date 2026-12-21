@@ -9,3 +9,5 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 4.1 — Added session menus, settings and numeric diagnostics to the three V4 models. Converted packed weights to numbers before arithmetic. Physical retesting pending.
 
 5.0.0-preview.1 — Trained NanoV5 from scratch on 100M public positions, evaluated two curricula, introduced Follow up and published the signed preview alongside V4.1.
+
+5.1.0-rc.1 — Three trained models, standalone diagnostics, JSON weight packages, shared engine, 2,048 output tokens, top-two sampling and new benchmark comparisons. The numeric-array change addresses the reported zero-count failure. iPhone verification is pending.
