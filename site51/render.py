@@ -50,6 +50,8 @@ def article(m):
     note = (
         "Includes weights. One download."
         if m["embedded"]
+        else "Choose Micro Auto for a one-time download at startup. For manual setup, get both the manual shortcut and JSON."
+        if m["name"] == "Micro"
         else "Save both downloads in Files. Open the shortcut and select the matching JSON."
     )
     info = metrics(
@@ -65,7 +67,7 @@ def article(m):
         ]
     )
     return f"""<details id="{m['name']}"><summary><strong>{m['name']}</strong><span>{m['parameters']/1e6:.2f}M</span><span>{frac(m)}</span><span>{'Standalone' if m['embedded'] else 'Local JSON'}</span>{icon('chevron-down')}</summary>
- <div class="detail">{info}<aside><b>{m['status']}</b><p>{note}</p><div class="links">{download(k,'Shortcut · '+mb(k),'button')}{download(p,'Weights · '+mb(p))}</div></aside></div></details>"""
+ <div class="detail">{info}<aside><b>{m['status']}</b><p>{note}</p><div class="links">{download('MicroAuto51.shortcut','Micro Auto','button') if m['name']=='Micro' else ''}{download(k,'Manual · '+mb(k) if m['name']=='Micro' else 'Shortcut · '+mb(k),'button')}{download(p,'Weights · '+mb(p))}</div></aside></div></details>"""
 
 
 def section(i, name, heading):
@@ -120,7 +122,7 @@ s = f"""<!doctype html>
 <form id="composer">
 <textarea rows="2" id="question" aria-label="Prompt for Shortcuts" placeholder="Write a prompt for your iPhone…" maxlength="700" required></textarea>
 <div class="controls">
-<label class="picker">{icon('cpu')}<select aria-label="Choose installed model" id="model">{''.join('<option value="'+m['name']+'">'+m['name']+' 5.1</option>' for m in models)}</select>{icon('chevron-down')}</label>
+<label class="picker">{icon('cpu')}<select aria-label="Choose installed model" id="model">{''.join('<option value="'+m['name']+'">'+m['name']+' 5.1</option>' for m in models)}<option value="MicroAuto">Micro Auto</option></select>{icon('chevron-down')}</label>
 <a id="find" href="#search">{icon('search')}Search lab</a>
 <button class="send" aria-label="Copy prompt and show next steps" title="Copy prompt and show next steps">{icon('arrow-up')}</button>
 </div></form>
@@ -142,7 +144,15 @@ s = f"""<!doctype html>
 <li><b>Choose Chat with AI.</b> Type or paste your message and tap Done. Try “my hat is red”.</li>
 <li><b>Choose Follow up.</b> Ask “what color is it?” The model sees the previous question. Choose Ask again for a fresh prompt, or Done to exit.</li>
 </ol><article id="micro-help"><h3>Chat with Micro</h3>
-<p>Micro needs two files. If the blue Micro51 tile is already in Shortcuts, download only the weights.</p>
+<p><b>Recommended for a new install</b> · Micro Auto downloads the same model once and opens the message box directly. The original Micro51 shortcut stays separate.</p>
+<div class="links">{download("MicroAuto51.shortcut","Get Micro Auto","button")}</div>
+<ol class="steps">
+<li>Open <b>MicroAuto51.shortcut</b> from Files, review its actions and tap <b>Add Shortcut</b>.</li>
+<li>While online, run the <b>MicroAuto51</b> tile. Allow GitHub downloads and Shortcuts folder access if asked. Wait for the 42.7 MB model to download and verify.</li>
+<li>Type your message in <b>Chat with Micro</b> and tap <b>Done</b>. Use <b>Follow up</b> for a related question.</li>
+</ol>
+<p>The default Shortcuts folder may be in iCloud Drive. In Files, keep <code>ShortcutLM-Micro51-feb49e9e.txt</code> downloaded to use it offline. Physical iPhone testing is pending.</p>
+<h3>Using the original Micro51?</h3><p>The manual version needs two files. If the blue Micro51 tile is already in Shortcuts, download only the weights.</p>
 <div class="links">{download('Micro51.json','Micro51.json · '+mb('Micro51.json'),'button')}{download('Micro51.shortcut','Micro51 shortcut')}</div>
 <ol class="steps">
 <li>In Safari, touch and hold the <b>Micro51.json</b> link and choose <b>Download Linked File</b>. Wait for it to finish. In Files, save it under <b>On My iPhone</b>.</li>
@@ -157,7 +167,7 @@ s = f"""<!doctype html>
 <p>If the older NanoV5 reports zero weights, install Nano51 from this page. Run Diagnostics and look for −62. iPhone compatibility is still being tested.</p>
 {link('#home','Prepare a prompt','button','arrow-right')}</section>
 {section(1,'Models','Choose a model.')}
-<p>Start with Nano for a single-file install. The larger builds load a local weight package. Expand a row for specifications and downloads.</p>
+<p>Start with Nano for a single-file install. Micro Auto downloads its own weights. The manual builds load a local JSON file. Expand a row for specifications and downloads.</p>
 <div class="label"><span>Model</span><span>Parameters</span><span>Exact match</span><span>Storage</span></div>
 {''.join(map(article,models))}{target}
 <small>{r['compatibility']}. Ultra and Titan are untrained research targets.</small></section>
@@ -176,7 +186,7 @@ s = f"""<!doctype html>
 <div class="split" id="install"><ol><li><b>Check the runtime.</b> Save the diagnostic and probe in Files → On My iPhone. Add the shortcut and run it in Airplane Mode. Choose Open probe.json. Check for 16 passes including −62.</li>
 <li><b>Add a model.</b> Open Nano in Files and review its actions. For Micro or Experimental, save the matching JSON too. The shared engine accepts all three packages.</li>
 <li><b>Start a chat.</b> Try “my hat is red”, then Follow up → “what color is it”. Only the last question carries over. Ask again starts fresh.</li></ol>
-<div class="downloads">{download('ShortcutLM-Diagnostics.shortcut','Diagnostics')}{download('probe.json','Diagnostic file · probe.json')}{download('Engine51.shortcut','Shared engine')}{link('#models','All models and weights','','arrow-right')}{download('ShortcutLM-5.1.zip','Complete release ZIP')}{download('SHA256SUMS','SHA-256 checksums')}{link(repo+'/releases','Previous releases')}</div></div>
+<div class="downloads">{download('ShortcutLM-Diagnostics.shortcut','Diagnostics')}{download('probe.json','Diagnostic file · probe.json')}{download('MicroAuto51.shortcut','Micro Auto · automatic setup')}{download('Engine51.shortcut','Shared engine')}{link('#models','All models and weights','','arrow-right')}{download('ShortcutLM-5.1.zip','5.1 RC1 ZIP · manual builds')}{download('SHA256SUMS','SHA-256 checksums')}{link(repo+'/releases','Previous releases')}</div></div>
 <p>Earlier V5 builds returned zero weights on iPhone. This candidate uses explicit numeric arrays. If a check fails, record the test ID and device language before sharing a report. Leave private prompts out.</p>{doc('docs/V51.md','Installation and troubleshooting')}</section>
 {section(5,'Research','Reproduce the work.')}
 <div class="split"><div><p>We reused Nano’s original training run and trained two larger models from scratch. Micro scored below Nano on the historical test despite having more parameters. We publish those regressions alongside improvements.</p>

@@ -23,7 +23,7 @@ def verify(pair):
         with zipfile.ZipFile(p) as z:
             assert z.testzip() is None
             for fn, entry in registry["files"].items():
-                if "sha256" in entry:
+                if "sha256" in entry and not entry.get("separate"):
                     assert (
                         hashlib.sha256(z.read("bundle/" + fn)).hexdigest()
                         == entry["sha256"]

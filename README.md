@@ -8,12 +8,14 @@ Train small language models from scratch and run their learned weights through A
 
 ## 5.1 · Offline release candidates
 
+[Download Micro Auto](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-micro-auto.1/MicroAuto51.shortcut) for automatic setup. Add the shortcut and run **MicroAuto51** online once. Allow GitHub and Shortcuts folder access. After it checks and saves the 42.7 MB model, enter a message. Keep the cached file downloaded for offline use. iPhone verification is pending.
+
 **[Start with Diagnostics](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut)** · [Test file](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json) · [Download all builds](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Install and reproduce](docs/V51.md)
 
 | Model | Learned parameters | Active maximum | Historical accuracy | Installation |
 |---|---:|---:|---:|---|
 | Nano | 5,107,527 | 732 | 66.0% | Standalone |
-| Micro | 10,146,401 | 972 | 61.4% | Shortcut + local JSON |
+| Micro | 10,146,401 | 972 | 61.4% | Micro Auto or manual JSON |
 | Experimental | 20,918,462 | 1,452 | 68.0% | Shortcut + local JSON |
 
 The shared engine opens all three packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50763311176). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.

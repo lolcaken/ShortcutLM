@@ -363,6 +363,18 @@
     },
     "SHA256SUMS": {
       "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/SHA256SUMS"
+    },
+    "MicroAuto51.shortcut": {
+      "bytes": 91961,
+      "sha256": "efcab7263e674bbc0318fdc39d3a5bf00577561e39169e3c7eda3bed7e1147f5",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-micro-auto.1/MicroAuto51.shortcut",
+      "separate": true
+    },
+    "Micro51.weights.txt": {
+      "bytes": 42694741,
+      "sha256": "feb49e9e7064b145b16555f67f39934af73bee9109398fc92d9d1bd56f32bee4",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-micro-auto.1/Micro51.weights.txt",
+      "separate": true
     }
   },
   "compatibility": "iPhone \u00b7 Apple Shortcuts \u00b7 device testing pending",

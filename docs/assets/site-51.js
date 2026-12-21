@@ -90,10 +90,10 @@ el('composer').onsubmit=async e=>{
  if(!q){promptBox.focus();return}
  const name=el('model').value
  el('launch').href='shortcuts://run-shortcut?name='+encodeURIComponent(name+'51')
- el('setup').href=name==='Micro'?'#micro-help':'#guide'
+ el('setup').href=name.startsWith('Micro')?'#micro-help':'#guide'
  el('preview').textContent=q
  el('copyStatus').textContent='Select and copy this prompt before opening Shortcuts.'
- el('nextStep').textContent=(name==='Nano'?'Open Nano51. ':'Open '+name+'51, choose Open installed model and select '+name+'51.json. ')+'Tap Chat with AI, paste the prompt and tap Done.'
+ el('nextStep').textContent=name==='MicroAuto'?'Open MicroAuto51. Allow the first model download, then paste your message directly into Chat with Micro and tap Done.':(name==='Nano'?'Open Nano51. ':'Open '+name+'51, choose Open installed model and select '+name+'51.json. ')+'Tap Chat with AI, paste the prompt and tap Done.'
  el('handoff').showModal()
  try{
   await navigator.clipboard.writeText(q)
@@ -143,7 +143,7 @@ el('verifyFile').onchange=async event=>{
   if(file!==event.target.files[0])return
   const actual=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('')
   result.textContent=actual===info.sha256
-   ?'Match. This is the official Micro51 file. If this same file fails in Micro51, try Engine51 → Open installed model. If both fail, use standalone Nano51 while the iPhone issue is investigated.'
+   ?'Match. This is the official Micro51 file. If Micro51 rejects it, try Micro Auto above. It fetches its own copy and verifies the text before opening chat.'
    :'Checksum mismatch. Download the original Micro51.json again.'
  }catch{
   result.textContent='This browser could not check the file. Try Safari with the page open in a regular tab.'

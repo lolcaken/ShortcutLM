@@ -32,7 +32,7 @@ with sync_playwright() as p:
         assert page.locator(":focus").get_attribute("href") == "#main"
         page.locator("#suggestions button").first.click()
         assert page.input_value("#question") == "Why is the sky blue?"
-        for model in ["Nano", "Micro", "Experimental"]:
+        for model in ["Nano", "Micro", "Experimental", "MicroAuto"]:
             page.select_option("#model", model)
             page.click(".send")
             assert (
@@ -45,7 +45,7 @@ with sync_playwright() as p:
             )
             page.click("#closeDialog")
         page.click(".guideLink")
-        page.wait_for_selector("#guide",state="visible")
+        page.wait_for_selector("#guide", state="visible")
         if w == 390:
             page.set_input_files(
                 "#verifyFile",

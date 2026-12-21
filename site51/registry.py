@@ -41,6 +41,31 @@ def build(published=True):
         if published:
             assert assets[f]["url"] == url + f
         files[f] = dict(url=url + f)
+    auto_tag = "v5.1.0-micro-auto.1"
+    if published:
+        rel = json.loads(
+            subprocess.check_output(
+                ["gh", "release", "view", auto_tag, "-R", repo, "--json", "assets"]
+            )
+        )
+        remote = {item["name"]: item for item in rel["assets"]}
+    for key, path in [
+        ("MicroAuto51.shortcut", "shortcuts/release/51/MicroAuto51.00"),
+        ("Micro51.weights.txt", "shortcuts/packages/Micro51.json"),
+    ]:
+        src = Path(path)
+        sha = hashlib.sha256(src.read_bytes()).hexdigest()
+        location = f"https://github.com/{repo}/releases/download/{auto_tag}/{key}"
+        if published:
+            assert (
+                remote[key]["size"] == src.stat().st_size
+                and remote[key]["url"] == location
+            )
+            if remote[key].get("digest"):
+                assert remote[key]["digest"] == "sha256:" + sha
+        files[key] = dict(
+            bytes=src.stat().st_size, sha256=sha, url=location, separate=True
+        )
     models = []
     for name in ("Nano", "Micro", "Experimental"):
         k = name + "51"
