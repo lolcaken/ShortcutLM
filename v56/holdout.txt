@@ -1,0 +1,48 @@
+conversation|hey how has your day been|i am doing well
+conversation|can you give me a hand today|i can help
+conversation|hi again little friend|hello there
+conversation|i appreciate all your help|you are welcome
+conversation|what sort of thing are you|i am a small language model
+conversation|what name do you go by|my name is shortcut lm
+fact|where is the seat of government in france|paris
+fact|name the capital city for italy|rome
+fact|which city is japan governed from|tokyo
+fact|tell me the capital of spain in one word|madrid
+fact|what is the capital over in canada|ottawa
+fact|what city is the capital of germany today|berlin
+commonsense|does a bird use its wings to fly|yes
+commonsense|will water make my clothing wet|yes
+commonsense|what turns water to ice|cold
+commonsense|if i dropped a stone which way would it go|down
+commonsense|which animal makes honey in a hive|bee
+commonsense|is ice normally hot|no
+reasoning|are three items fewer than eight|yes
+reasoning|please total 4 and 6 for me|10
+reasoning|tell me the sum of 3 and 2 now|5
+reasoning|if i add 2 and 4 what do i get|6
+reasoning|does 7 come before 4|no
+reasoning|is five less than three today|no
+context|i picked out a yellow scarf next what color did i choose|yellow
+context|i called myself sue next who am i again|sue
+context|my jacket is brown next tell me its color please|brown
+context|i have a blue pen next is my pen green|no
+context|my hat is white next did i say white|yes
+context|my bike is green next name the color|green
+instruction|please repeat only the word night|night
+instruction|tell me in one word the opposite of up|down
+instruction|repeat green exactly|green
+instruction|briefly describe a whale for me|a whale is a mammal
+instruction|describe a bee for a child|a bee is an insect
+instruction|repeat the word rain for me|rain
+uncertainty|where can i find quorglane|i do not know
+uncertainty|can you read my mind right now|i do not know
+uncertainty|do you know the name of my cousin|i do not know
+uncertainty|what will i have for lunch tomorrow|i do not know
+uncertainty|what is the exact date of my birthday|i do not know
+uncertainty|what species is a brenzul|i do not know
+explanation|why does a shadow show up|a shadow forms when something blocks light
+explanation|why do people have to sleep at night|sleep helps the body rest
+explanation|explain how a rainbow appears after rain|water drops split sunlight into colors
+explanation|how are fish able to breathe in water|fish use gills to get oxygen from water
+explanation|what is it that makes the moon glow|the moon reflects sunlight
+explanation|how do the wings of birds help them|birds use their wings to fly

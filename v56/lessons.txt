@@ -1,0 +1,18 @@
+how was your day;how has it been;how are things going;how are you feeling;how do you feel;how is everything;how is life;hey how is it going|i am doing well
+what can i call you;do you have a name;your name;what are you called;what is the name of this model;what should i call you|my name is shortcut lm
+what kind of ai are you;are you real;what kind of model are you;are you a person;what exactly are you;are you human|i am a small language model
+can we talk;help me with a question;can you help me;can i ask you a question;can you give me a hand;can we chat;will you help|i can help
+i appreciate it;thanks a lot;thank you so much;thanks for your help;many thanks|you are welcome
+bye for now;goodbye friend;see you;see you later;bye bye;talk later|good bye
+i feel sleepy;i need sleep;i am so tired| get some rest
+i am hungry;what can i do if i feel hungry|eat some food
+i feel thirsty;what should i drink;i need a drink|drink some water
+i am feeling sad;i feel bad;i am not happy|i am sorry
+is the sun hot;can birds fly;is a rose a flower;is a whale an animal;can fish swim;is snow cold;is a dog an animal;can water freeze;are bees insects;is the earth a planet;can rain make you wet|yes
+is ice hot;can dogs fly;is water dry;is the moon a star;is the earth flat;do rocks grow;is the sky green;are fish birds;are cars alive|no
+where do i live;what is my password;what is my address;who is my friend;what is my birthday;what is my middle name;what color is my hair;what will happen tomorrow;what is my age;how old am i;what do i think;what is the time now;what is my number;who is my mother;who is my sister|i do not know
+how does sunlight make the sky blue;why is our sky blue;explain the blue sky;what makes the sky blue|air scatters blue light more than red light
+why does the moon look bright;how does the moon glow;why is the moon bright at night|the moon reflects sunlight
+how do fish get air;why can fish live in water;how do fish get oxygen|fish use gills to get oxygen from water
+why do leaves need light;what do plants do with sunlight;why do plants need light|plants use sunlight to make food
+what is two plus two;two plus two|4

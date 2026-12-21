@@ -1,0 +1,128 @@
+{
+  "model": "SmolLM2-360M-Instruct",
+  "seconds": 2.981504911000229,
+  "correct": 21,
+  "total": 24,
+  "examples": [
+    [
+      "Which is a musical instrument, a piano or a forest?",
+      "piano",
+      "piano"
+    ],
+    [
+      "What vehicle travels on rails?",
+      "train",
+      "train"
+    ],
+    [
+      "What do you wear on a foot?",
+      "shoe",
+      "shoe"
+    ],
+    [
+      "Where does a bear sleep in winter?",
+      "den",
+      "den"
+    ],
+    [
+      "Which is colder, snow or soup?",
+      "snow",
+      "snow"
+    ],
+    [
+      "Which drink comes from cows?",
+      "milk",
+      "milk"
+    ],
+    [
+      "Which liquid is used to fuel a car?",
+      "gas",
+      "gas"
+    ],
+    [
+      "What is made from flour in a bakery?",
+      "bread",
+      "bread"
+    ],
+    [
+      "Which sense uses your eyes?",
+      "sight",
+      "sight"
+    ],
+    [
+      "What do you need to hear sounds?",
+      "ears",
+      "heart"
+    ],
+    [
+      "Which body part pumps blood?",
+      "heart",
+      "heart"
+    ],
+    [
+      "Which organ does the thinking?",
+      "brain",
+      "brain"
+    ],
+    [
+      "What is the opposite of rough?",
+      "smooth",
+      "smooth"
+    ],
+    [
+      "What is the opposite of deep?",
+      "shallow",
+      "shallow"
+    ],
+    [
+      "What is the opposite of wide?",
+      "narrow",
+      "narrow"
+    ],
+    [
+      "What is the opposite of loud?",
+      "quiet",
+      "quiet"
+    ],
+    [
+      "Which animal can make a web?",
+      "spider",
+      "spider"
+    ],
+    [
+      "Which creature has a very long neck?",
+      "giraffe",
+      "elephant"
+    ],
+    [
+      "Which animal has a trunk?",
+      "elephant",
+      "elephant"
+    ],
+    [
+      "What small animal eats cheese in cartoons?",
+      "mouse",
+      "giraffe"
+    ],
+    [
+      "Which tool cuts wood by hand?",
+      "saw",
+      "saw"
+    ],
+    [
+      "Which tool drives a nail?",
+      "hammer",
+      "hammer"
+    ],
+    [
+      "What opens a locked door?",
+      "key",
+      "key"
+    ],
+    [
+      "What do people write with on a blackboard?",
+      "chalk",
+      "chalk"
+    ]
+  ]
+}

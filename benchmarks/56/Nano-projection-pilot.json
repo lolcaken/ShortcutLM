@@ -1,0 +1,25 @@
+{
+  "name": "Nano",
+  "seed": 5632,
+  "d": 32,
+  "mode": "projection",
+  "steps": 1000,
+  "positions": 1169562,
+  "seconds": 3.7595780129995546,
+  "best": 1000,
+  "validation": 0.014386078342795372,
+  "validation_tokens": 154,
+  "history": [
+    [
+      1000,
+      1169562,
+      0.014386078342795372,
+      149,
+      3.7595780129995546
+    ]
+  ],
+  "stored": 237356,
+  "updated": 156076,
+  "active": 492,
+  "shared": 428
+}

@@ -1,0 +1,24 @@
+Which is a musical instrument, a piano or a forest?|piano
+What vehicle travels on rails?|train
+What do you wear on a foot?|shoe
+Where does a bear sleep in winter?|den
+Which is colder, snow or soup?|snow
+Which drink comes from cows?|milk
+Which liquid is used to fuel a car?|gas
+What is made from flour in a bakery?|bread
+Which sense uses your eyes?|sight
+What do you need to hear sounds?|ears
+Which body part pumps blood?|heart
+Which organ does the thinking?|brain
+What is the opposite of rough?|smooth
+What is the opposite of deep?|shallow
+What is the opposite of wide?|narrow
+What is the opposite of loud?|quiet
+Which animal can make a web?|spider
+Which creature has a very long neck?|giraffe
+Which animal has a trunk?|elephant
+What small animal eats cheese in cartoons?|mouse
+Which tool cuts wood by hand?|saw
+Which tool drives a nail?|hammer
+What opens a locked door?|key
+What do people write with on a blackboard?|chalk

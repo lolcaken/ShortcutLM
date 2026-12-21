@@ -1,0 +1,25 @@
+{
+  "name": "Micro",
+  "seed": 5648,
+  "d": 48,
+  "mode": "both",
+  "steps": 1000,
+  "positions": 1170819,
+  "seconds": 5.622667886000272,
+  "best": 1000,
+  "validation": 0.01008520182222128,
+  "validation_tokens": 154,
+  "history": [
+    [
+      1000,
+      1170819,
+      0.01008520182222128,
+      152,
+      5.622667886000272
+    ]
+  ],
+  "stored": 357180,
+  "updated": 216377,
+  "active": 732,
+  "shared": 636
+}

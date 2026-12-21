@@ -1,0 +1,25 @@
+{
+  "name": "Experimental",
+  "seed": 5664,
+  "d": 64,
+  "mode": "both",
+  "steps": 1000,
+  "positions": 1170846,
+  "seconds": 10.59525960800238,
+  "best": 1000,
+  "validation": 0.010091230273246765,
+  "validation_tokens": 154,
+  "history": [
+    [
+      1000,
+      1170846,
+      0.010091230273246765,
+      147,
+      10.59525960800238
+    ]
+  ],
+  "stored": 478284,
+  "updated": 287480,
+  "active": 972,
+  "shared": 844
+}

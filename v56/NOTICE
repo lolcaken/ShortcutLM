@@ -1,0 +1,6 @@
+SmolLM2 by Hugging Face and Qwen2.5 by the Qwen team, Apache License 2.0.
+Source repositories and hashes are recorded in teachers.json. No teacher
+checkpoint is redistributed. The 5.6 students are modified models trained on
+restricted SmolLM2-135M next-token signals. Micro and Experimental also adapt
+its input embeddings through pooling, PCA, fine-tuning and quantization.
+CommonsenseQA by Talmor et al. is used for training via v51/curriculum.py.
