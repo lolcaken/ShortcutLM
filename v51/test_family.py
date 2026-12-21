@@ -32,7 +32,7 @@ def exercise(name):
         events.clear()
         result, _, cost, _ = run(
             key,
-            [q, "Done"],
+            ([] if i else ["Download weights"]) + [q, "Done"],
             storage=storage,
             fetch=fetch if not i else None,
             events=events,
@@ -58,12 +58,25 @@ def exercise(name):
     )
     assert len([e for e in events if e[0] == "ask"]) == 2
     storage[next(iter(storage))] = "damaged"
-    assert not play(["Cancel"])[0]
-    assert play(["Download again", "hello", "Done"], fetch)[0] == [
+    assert "failed verification" in play(["Cancel"])[0][0]
+    assert list(storage.values()) == ["damaged"]
+    assert play(["Manual • Choose file", raw, "hello", "Done"])[0][-1:] == [
         "AI • " + predict(model, "hello")
     ]
     storage.clear()
-    assert "Nothing saved" in play([], lambda _: "broken")[0][0] and not storage
+    assert not play(["Cancel"])[0] and not storage
+    assert (
+        "Nothing saved" in play(["Download weights"], lambda _: "broken")[0][0]
+        and not storage
+    )
+    assert (
+        "Nothing saved" in play(["Manual • Choose file", "wrong model"])[0][0]
+        and not storage
+    )
+    answer = ["AI • " + predict(model, "hello")]
+    assert play(["Manual • Choose file", raw, "hello", "Done"])[0] == answer
+    assert list(storage.values()) == [raw] and "Downloading" not in str(events)
+    assert play(["hello", "Done"])[0] == answer and len(calls) == 1
     print(name, steps, metrics, flush=True)
     return dict(serialized=steps, samples=metrics)
 

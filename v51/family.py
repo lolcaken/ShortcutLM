@@ -8,7 +8,7 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.1"
+TAG = "v5.1.0-family.2"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 
 
@@ -63,27 +63,33 @@ def setup(name):
     with has(file):
         verify(file, expected)
         with cond("$verified", 4, 0):
-            with menu(
-                "Saved weights failed verification. Replace them?",
-                ["Download again", "Cancel"],
-            ) as choice:
-                choice("Download again")
-                put("verified", number(0))
-                choice("Cancel")
-                emit("exit")
+            show(
+                "Saved weights failed verification. Choose a replacement or cancel to keep the file unchanged."
+            )
     with cond("$verified", 4, 0):
-        notify(
-            name,
-            f"Downloading {meta['bytes']/1e6:.1f} MB from GitHub. Keep Shortcuts open.",
-        )
-        remote = emit(
-            "downloadurl", WFURL=BASE + name + ".weights.txt", WFHTTPMethod="GET"
-        )
-        notify(name, "Download complete. Checking the model…")
-        verify(remote, expected)
+        size = f"{meta['bytes']/1e6:.2f} MB"
+        filename = name + ".weights.txt"
+        with menu(
+            f"{name} 5.1 • {size}\nDownload time depends on Wi-Fi or mobile speed. For manual setup, select {filename} in Files.",
+            ["Download weights", "Manual • Choose file", "Cancel"],
+        ) as choice:
+            choice("Download weights")
+            notify(
+                name,
+                f"Downloading {size} from GitHub. If stalled, stop and rerun with Manual.",
+            )
+            remote = emit("downloadurl", WFURL=BASE + filename, WFHTTPMethod="GET")
+            notify(name, "Download complete. Checking the model…")
+            verify(remote, expected)
+            choice("Manual • Choose file")
+            local = file_input()
+            notify(name, "Checking the selected file…")
+            verify(local, expected)
+            choice("Cancel")
+            emit("exit")
         with cond("$verified", 4, 0):
             show(
-                "Download verification failed. Nothing saved. Check the connection and retry. Received $actual"
+                f"Verification failed. Nothing saved. Download {filename} from the 5.1 family release and select it in Manual."
             )
             emit("exit")
         emit(
