@@ -1,76 +1,76 @@
 {
   "Nano": {
-    "serialized": 1061,
+    "serialized": 1082,
     "samples": [
       {
         "prompt": "hello",
         "answer": "hello there",
-        "actions": 842
+        "actions": 859
       },
       {
         "prompt": "why is the sky blue",
         "answer": "air scatters blue light more than red light",
-        "actions": 4128
+        "actions": 4124
       },
       {
         "prompt": "How are you?",
         "answer": "i am doing well",
-        "actions": 2093
+        "actions": 2089
       },
       {
         "prompt": "my hat is red",
         "answer": "animal",
-        "actions": 1146
+        "actions": 1142
       }
     ]
   },
   "Micro": {
-    "serialized": 1203,
+    "serialized": 1244,
     "samples": [
       {
         "prompt": "hello",
         "answer": "hello there",
-        "actions": 1024
+        "actions": 1055
       },
       {
         "prompt": "why is the sky blue",
         "answer": "air scatters blue light more than red light",
-        "actions": 5184
+        "actions": 5180
       },
       {
         "prompt": "How are you?",
         "answer": "i am doing well",
-        "actions": 2605
+        "actions": 2601
       },
       {
         "prompt": "my hat is red",
         "answer": "animal",
-        "actions": 1410
+        "actions": 1406
       }
     ]
   },
   "Experimental": {
-    "serialized": 1511,
+    "serialized": 1592,
     "samples": [
       {
         "prompt": "hello",
         "answer": "hello there",
-        "actions": 1436
+        "actions": 1495
       },
       {
         "prompt": "why is the sky blue",
         "answer": "air scatters blue light more than red light",
-        "actions": 7488
+        "actions": 7484
       },
       {
         "prompt": "How are you?",
         "answer": "i am doing well",
-        "actions": 3725
+        "actions": 3721
       },
       {
         "prompt": "my hat is red",
         "answer": "no",
-        "actions": 1965
+        "actions": 1961
       }
     ]
   }

@@ -52,7 +52,7 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if gh release view v5.1.0-family.3 >/dev/null 2>&1; then exit 0; fi
+          if gh release view v5.1.0-family.4 >/dev/null 2>&1; then exit 0; fi
           python3 -m v51.family
           python3 -m v51.test_family
           git diff --exit-code benchmarks/51/family.json
@@ -62,4 +62,4 @@ jobs:
             cp shortcuts/packages/$name.weights.txt publish/
           done
           (cd publish && sha256sum *.shortcut *.txt > SHA256SUMS)
-          gh release create v5.1.0-family.3 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Nano, Micro and Experimental" --notes "Download only the .shortcut for the model you want. Allow notifications, CDN access and Shortcuts folder access. Choose Download weights or Manual on first run. For Manual, save the matching .weights.txt file in Files first. The shortcut verifies and caches either choice. Keep the cache downloaded for offline use. Verified on macOS and with a Python action harness. Physical iPhone testing pending."
+          gh release create v5.1.0-family.4 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Nano, Micro and Experimental" --notes "Download only the .shortcut for the model you want. Allow notifications, CDN access and Shortcuts folder access. Choose Download weights or Manual on first run. For Manual, save the matching .weights.txt file in Files first. The shortcut verifies and caches either choice. Keep the cache downloaded for offline use. Verified on macOS and with a Python action harness. Physical iPhone testing pending."

@@ -173,6 +173,8 @@ def run(
                 out = val("WFTextActionText")
             elif a == "text.trimwhitespace":
                 out = val().strip()
+            elif a == "text.combine":
+                out = val("WFTextCustomSeparator").join(val("text"))
             elif a == "text.split":
                 out = val("text").split(p["WFTextCustomSeparator"])
             elif a == "text.match":

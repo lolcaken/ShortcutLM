@@ -1,6 +1,5 @@
 """5.1 family refresh. Separate filenames keep the original candidates reproducible."""
 
-from v51.automatic import verify
 from v51.package import compact, dest
 from v51.rows import *
 from v4.build import has
@@ -8,7 +7,7 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.3"
+TAG = "v5.1.0-family.4"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 
 
@@ -44,6 +43,19 @@ def notify(name, body):
         WFNotificationActionBody=body,
         WFNotificationActionSound=False,
     )
+
+
+def matches_digest(source, expected):
+    actual = digest(source)
+    cleaned = emit("text.trimwhitespace", WFInput=attach(actual))
+    put("actual", cleaned)
+    return count(matches("$actual", "(?i)^" + expected + "$"))
+
+
+def verify(file, expected, already_text=False):
+    source = file if already_text else emit("detect.text", WFInput=attach(file))
+    put("source", source)
+    put("verified", matches_digest("$source", expected))
 
 
 def setup(name):
@@ -82,7 +94,7 @@ def setup(name):
             ["Download weights", "Manual • Choose file", "Cancel"],
         ) as choice:
             choice("Download weights")
-            parts = []
+            part_hashes = json.loads(Path("v51/cdn_parts.json").read_text())[name]
             links = urls(name, meta["bytes"])
             for index, url in enumerate(links, 1):
                 notify(
@@ -90,10 +102,27 @@ def setup(name):
                     f"Downloading part {index} of {len(links)} via CDN • {size} total",
                 )
                 remote = emit("downloadurl", WFURL=url, WFHTTPMethod="GET")
-                parts.append(emit("detect.text", WFInput=attach(remote)))
+                part = emit("detect.text", WFInput=attach(remote))
+                with cond(matches_digest(part, part_hashes[index - 1]), 4, 0):
+                    show(
+                        f"{name} CDN part {index} of {len(links)} failed verification. Nothing saved. Received SHA-256 $actual"
+                    )
+                    emit("exit")
+                emit("appendvariable", WFVariableName="cdnParts", WFInput=attach(part))
             notify(name, "Download complete. Checking the model…")
-            # ASCII chunks have no added separators or newlines.
-            verify(txt("".join(parts)), expected)
+            assembled = emit(
+                "text.combine",
+                text=attach("$cdnParts"),
+                WFTextSeparator="Custom",
+                WFTextCustomSeparator="",
+                **{"Show-text": True},
+            )
+            verify(assembled, expected, already_text=True)
+            with cond("$verified", 4, 0):
+                show(
+                    "All CDN parts matched, but the assembled model failed verification. Nothing saved. Received SHA-256 $actual"
+                )
+                emit("exit")
             choice("Manual • Choose file")
             local = file_input()
             notify(name, "Checking the selected file…")

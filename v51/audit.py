@@ -10,6 +10,8 @@ from v51.test_diag import build
 root = Path("shortcuts/generated")
 fields = """gettext WFTextActionText
 setvariable WFInput WFVariableName
+appendvariable WFInput WFVariableName
+text.combine Show-text WFTextSeparator WFTextCustomSeparator text
 number WFNumberActionNumber
 ask WFAskActionPrompt WFInputType
 showresult Text
