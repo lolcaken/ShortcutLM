@@ -25,6 +25,13 @@ def assemble():
     diag()
     for name in list(widths) + ["Engine"]:
         generate(name, name == "Nano")
+    generate("Micro", auto=True)
+    auto = release / "MicroAuto51.shortcut"
+    binary = (release / "51/MicroAuto51.00").read_bytes()
+    if auto.exists():
+        assert auto.read_bytes() == binary
+    else:
+        auto.write_bytes(binary)
     for key in [n + "51" for n in list(widths) + ["Engine"]] + [
         "ShortcutLM-Diagnostics"
     ]:

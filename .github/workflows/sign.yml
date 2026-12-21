@@ -14,7 +14,7 @@ jobs:
         with:
           persist-credentials: false
       - run: python3 scripts/verify.py
-  release-v51:
+  micro-auto:
     needs: verify
     if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
     runs-on: ubuntu-latest
@@ -24,16 +24,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Publish verified 5.1 candidates
+      - name: Publish verified Micro Auto and raw text package
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if gh release view v5.1.0-rc.1 >/dev/null 2>&1; then exit 0; fi
+          if gh release view v5.1.0-micro-auto.1 >/dev/null 2>&1; then exit 0; fi
           python3 -m v51.release
-          git archive --format=zip --prefix=ShortcutLM/ -o ShortcutLM-5.1.zip HEAD
-          mkdir bundle
-          cp shortcuts/packages/*51.json shortcuts/release/*51.shortcut shortcuts/release/ShortcutLM-Diagnostics.shortcut v51/{probe.json,SHA256SUMS} bundle/
-          (cd bundle && sha256sum -c SHA256SUMS)
-          zip -q ShortcutLM-5.1.zip bundle/*
-          gh release create v5.1.0-rc.1 bundle/* ShortcutLM-5.1.zip --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Release candidate 1" --notes "Start with ShortcutLM-Diagnostics and probe.json, then Nano51 (standalone). Micro51 and Experimental51 need their matching JSON file. Engine51 reads any of the three packages. Save files locally. Signed archives checked on macOS. Physical iPhone testing pending."
+          python3 -m v51.test_auto
+          mkdir publish
+          cp shortcuts/packages/Micro51.json publish/Micro51.weights.txt
+          cp shortcuts/release/MicroAuto51.shortcut publish/
+          (cd publish && sha256sum MicroAuto51.shortcut Micro51.weights.txt > SHA256SUMS)
+          gh release create v5.1.0-micro-auto.1 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Micro Auto" --notes "Install only MicroAuto51.shortcut. The first run fetches the 42.7 MB Micro weights from this release and asks for Shortcuts folder access. Later runs use the verified cache. Keep the cached file downloaded for offline use. Physical iPhone testing pending."

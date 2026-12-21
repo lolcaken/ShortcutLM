@@ -15,6 +15,8 @@ ask WFAskActionPrompt WFInputType
 showresult Text
 documentpicker.save WFAskWhereToSave WFInput WFSaveFileOverwrite
 file.select SelectMultiple
+documentpicker.open WFGetFilePath WFFileErrorIfNotFound
+downloadurl WFURL WFHTTPMethod
 detect.text WFInput
 hash WFInput WFHashType
 text.match WFMatchTextPattern text
@@ -84,11 +86,17 @@ def structural(name):
                     }[kind]
                 )
                 if kind == "conditional" and p["WFCondition"] != 100:
-                    expected.add("WFNumberValue")
+                    expected.add(
+                        "WFConditionalActionString"
+                        if "WFConditionalActionString" in p
+                        else "WFNumberValue"
+                    )
             if mode == 1:
                 expected.add("WFMenuItemTitle")
         else:
-            expected = schema[kind]
+            expected = schema[kind].copy()
+            if kind == "documentpicker.save" and not p["WFAskWhereToSave"]:
+                expected.add("WFFileDestinationPath")
         assert set(p) == expected | {"UUID"}, (kind, list(p))
         if "WFVariableName" in p:
             variables.add(p["WFVariableName"])

@@ -4,7 +4,15 @@ import math, json, plistlib, re
 from pathlib import Path
 
 
-def run(name, answers=(), draw=500000, logits=None, projection_size=None):
+def run(
+    name,
+    answers=(),
+    draw=500000,
+    logits=None,
+    projection_size=None,
+    storage=None,
+    fetch=None,
+):
     actions = plistlib.loads(
         Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
     )["WFWorkflowActions"]
@@ -69,7 +77,7 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
             if (
                 a == "conditional"
                 and p["WFCondition"] == 4
-                and p["WFNumberValue"] == 4
+                and p.get("WFNumberValue") == 4
                 and "id" in env
             ):
                 trace.append((env["id"] - 1, env["best"]))
@@ -141,6 +149,15 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                 out = next(inputs)
             elif a == "detect.text":
                 out = val()
+            elif a == "downloadurl":
+                assert p["WFHTTPMethod"] == "GET" and fetch is not None
+                out = fetch(p["WFURL"])
+            elif a == "documentpicker.open":
+                assert storage is not None and not p["WFFileErrorIfNotFound"]
+                out = storage.get(p["WFGetFilePath"])
+            elif a == "documentpicker.save" and not p["WFAskWhereToSave"]:
+                assert storage is not None and p["WFSaveFileOverwrite"]
+                storage[p["WFFileDestinationPath"]] = val()
             elif a == "documentpicker.save":
                 messages.append("saved " + val())
             elif a == "gettext":
@@ -208,7 +225,10 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                 else:
                     x = read(p["WFInput"]["Variable"])
                     c = p["WFCondition"]
-                    if c == 100:
+                    if "WFConditionalActionString" in p:
+                        assert c == 4
+                        count = int(x == val("WFConditionalActionString"))
+                    elif c == 100:
                         count = int(x is not None)
                     else:
                         y = val("WFNumberValue")

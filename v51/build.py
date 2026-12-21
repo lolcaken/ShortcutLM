@@ -254,7 +254,7 @@ def finish51():
         emit("exit")
 
 
-def generate(name, embedded=False):
+def generate(name, embedded=False, auto=False):
     A.clear()
     models = list(widths) if name == "Engine" else [name]
     if embedded:
@@ -262,7 +262,13 @@ def generate(name, embedded=False):
         put("width", number(widths[name]))
         put("params", number(metadata(name)["parameters"]))
     else:
-        manager(models)
+        if auto:
+            assert name == "Micro" and not embedded
+            from v51.automatic import bootstrap
+
+            bootstrap(metadata(name))
+        else:
+            manager(models)
         put("weights", parse(emit("detect.text", WFInput=attach("$source"))))
         guard(value("$weights", "format"), 2, "File version")
         put("params", value("$weights", "params"))
@@ -270,12 +276,23 @@ def generate(name, embedded=False):
     put("history", txt(" "))
     for key in ["turns", "again", "loaded"]:
         put(key, number(0))
+    if auto:
+        guard(value("$weights", "width"), 64, "Micro width")
+        guard(
+            value("$weights", "params"),
+            metadata(name)["parameters"],
+            "Micro parameters",
+        )
+        put("again", number(1))
     with loop(100):
         put("send", number(0))
         with cond("$again", 4, 0):
             home()
         with cond("$again", 2, 0):
-            put("question", ask("Next question"))
+            put(
+                "question",
+                ask("Chat with Micro • Enter a message" if auto else "Next question"),
+            )
             put("send", "$again")
             put("again", number(0))
         with cond("$send", 2, 0):
@@ -314,7 +331,7 @@ def generate(name, embedded=False):
                             )
                     finish51()
     show("Session complete.")
-    save(name + "51")
+    save("MicroAuto51" if auto else name + "51")
     print(name, len(A), bounds(A), flush=True)
 
 
