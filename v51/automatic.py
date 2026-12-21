@@ -17,6 +17,7 @@ def open_cache():
         "documentpicker.open",
         WFGetFilePath=CACHE,
         WFShowFilePicker=False,
+        WFGetFolderContents=False,
         WFFile={"fileLocation": {"relativeSubpath": ""}, "filename": "Shortcuts", "displayName": "Shortcuts"},
         WFFileErrorIfNotFound=False,
     )

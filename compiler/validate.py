@@ -153,6 +153,7 @@ def run(
                 assert p["WFHTTPMethod"] == "GET" and fetch is not None
                 out = fetch(p["WFURL"])
             elif a == "documentpicker.open":
+                assert p["WFShowFilePicker"] is False and p["WFGetFolderContents"] is False
                 assert storage is not None and not p["WFFileErrorIfNotFound"]
                 out = storage.get(p["WFGetFilePath"])
             elif a == "documentpicker.save" and not p["WFAskWhereToSave"]:
