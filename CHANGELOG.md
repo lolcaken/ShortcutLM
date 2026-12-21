@@ -19,3 +19,5 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 5.1 distribution refresh — First run offers jsDelivr downloads with numbered progress, manual import from Files, or cancellation. Verified cached weights still load directly.
 
 5.1 verification update — CDN setup verifies every part, uses Combine Text, and reports the stage and computed digest if verification fails.
+
+5.1 startup verification — The three models verify the raw CDN response and check SHA-256 on a small fixture at startup. The action interpreter covers raw byte and missing response cases.
