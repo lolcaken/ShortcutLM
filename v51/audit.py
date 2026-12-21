@@ -15,7 +15,7 @@ ask WFAskActionPrompt WFInputType
 showresult Text
 documentpicker.save WFAskWhereToSave WFInput WFSaveFileOverwrite
 file.select SelectMultiple
-documentpicker.open WFGetFilePath WFFileErrorIfNotFound
+documentpicker.open WFGetFilePath WFFileErrorIfNotFound WFShowFilePicker WFFile
 downloadurl WFURL WFHTTPMethod
 detect.text WFInput
 hash WFInput WFHashType

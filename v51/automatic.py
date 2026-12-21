@@ -13,7 +13,13 @@ CACHE = "ShortcutLM-Micro51-feb49e9e.txt"
 
 
 def open_cache():
-    return emit("documentpicker.open", WFGetFilePath=CACHE, WFFileErrorIfNotFound=False)
+    return emit(
+        "documentpicker.open",
+        WFGetFilePath=CACHE,
+        WFShowFilePicker=False,
+        WFFile={"fileLocation": {"relativeSubpath": ""}, "filename": "Shortcuts", "displayName": "Shortcuts"},
+        WFFileErrorIfNotFound=False,
+    )
 
 
 def verify(file, expected):
