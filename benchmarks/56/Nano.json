@@ -1,0 +1,1276 @@
+{
+  "51": {
+    "legacy": {
+      "correct": 7015,
+      "total": 10624,
+      "repeat_pairs": 0,
+      "categories": {
+        "attribute": [
+          863,
+          1050
+        ],
+        "negation": [
+          778,
+          1050
+        ],
+        "contrast": [
+          530,
+          1050
+        ],
+        "turn_color": [
+          144,
+          240
+        ],
+        "turn_check": [
+          1043,
+          1050
+        ],
+        "fictional": [
+          262,
+          1050
+        ],
+        "pair": [
+          121,
+          1050
+        ],
+        "actor": [
+          768,
+          1050
+        ],
+        "recipient": [
+          678,
+          1050
+        ],
+        "numeric": [
+          922,
+          1050
+        ],
+        "physical": [
+          360,
+          360
+        ],
+        "fact": [
+          224,
+          224
+        ],
+        "pronoun": [
+          275,
+          300
+        ],
+        "unsupported": [
+          47,
+          50
+        ]
+      },
+      "examples": [
+        [
+          "attribute",
+          "bob has one white spoon today what color is it",
+          "white",
+          "white"
+        ],
+        [
+          "attribute",
+          "joe has one green leaf today what color is it",
+          "green",
+          "green"
+        ],
+        [
+          "negation",
+          "the shoe is not yellow the shoe is green what is its color",
+          "green",
+          "green"
+        ],
+        [
+          "contrast",
+          "it is a brown button not a red one is it red",
+          "no",
+          "yes"
+        ],
+        [
+          "turn_check",
+          "my favorite shirt is yellow next is it black",
+          "no",
+          "no"
+        ],
+        [
+          "fictional",
+          "the jacket is yellow and the vurnet is green what color is the vurnet",
+          "green",
+          "blue"
+        ],
+        [
+          "pair",
+          "a brown spoon is near a red umbrella what color is the spoon",
+          "brown",
+          "black"
+        ],
+        [
+          "actor",
+          "tom finds bob in the morning who finds bob",
+          "tom",
+          "sleeps"
+        ],
+        [
+          "recipient",
+          "tom helps ben on sunday who does tom help",
+          "ben",
+          "joe"
+        ],
+        [
+          "numeric",
+          "tell us is 9 smaller than 11",
+          "yes",
+          "yes"
+        ],
+        [
+          "physical",
+          "when the sofa is placed in fire it gets",
+          "hot",
+          "hot"
+        ]
+      ]
+    },
+    "science20": {
+      "correct": 7,
+      "total": 20,
+      "repeat_pairs": 0,
+      "categories": {
+        "mixed": [
+          7,
+          20
+        ]
+      },
+      "examples": [
+        [
+          "mixed",
+          "why does the sky appear blue",
+          "air scatters blue light more than red light",
+          "before"
+        ],
+        [
+          "mixed",
+          "why do leaves need sunshine",
+          "plants use sunlight to make food",
+          "now"
+        ],
+        [
+          "mixed",
+          "where do raindrops come from",
+          "water drops fall from clouds",
+          "girl"
+        ],
+        [
+          "mixed",
+          "how can a fish breathe underwater",
+          "fish use gills to get oxygen from water",
+          "solid water"
+        ],
+        [
+          "mixed",
+          "why is sleep important",
+          "sleep helps the body rest",
+          "drink can red"
+        ],
+        [
+          "mixed",
+          "what gives the moon its light",
+          "the moon reflects sunlight",
+          "scatters"
+        ],
+        [
+          "mixed",
+          "why do things fall to the ground",
+          "gravity pulls things toward earth",
+          "let down"
+        ],
+        [
+          "mixed",
+          "how can i stay dry in rain",
+          "an umbrella helps you stay dry",
+          "wet"
+        ],
+        [
+          "mixed",
+          "what is the capital city of japan please",
+          "tokyo",
+          "tokyo"
+        ],
+        [
+          "mixed",
+          "what do you call yourself",
+          "my name is shortcut lm",
+          "i am a model"
+        ],
+        [
+          "mixed",
+          "my scarf is blue next which color did i say",
+          "blue",
+          "black"
+        ],
+        [
+          "mixed",
+          "my scarf is red next which color did i say",
+          "red",
+          "red"
+        ],
+        [
+          "mixed",
+          "sue sees bob at lunch who sees bob",
+          "sue",
+          "sue"
+        ],
+        [
+          "mixed",
+          "bob sees sue at lunch who sees sue",
+          "bob",
+          "bob"
+        ],
+        [
+          "mixed",
+          "is four smaller than nine",
+          "yes",
+          "no"
+        ],
+        [
+          "mixed",
+          "who invented zarlophim",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "mixed",
+          "where is merzokland",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "mixed",
+          "what is my phone number",
+          "i do not know",
+          "trust"
+        ],
+        [
+          "mixed",
+          "the truck is not pink it is brown what color is that truck",
+          "brown",
+          "brown"
+        ],
+        [
+          "mixed",
+          "what is three plus five",
+          "8",
+          "25"
+        ]
+      ]
+    },
+    "fresh": {
+      "correct": 8,
+      "total": 48,
+      "repeat_pairs": 0,
+      "categories": {
+        "conversation": [
+          0,
+          6
+        ],
+        "fact": [
+          2,
+          6
+        ],
+        "commonsense": [
+          0,
+          6
+        ],
+        "reasoning": [
+          0,
+          6
+        ],
+        "context": [
+          2,
+          6
+        ],
+        "instruction": [
+          3,
+          6
+        ],
+        "uncertainty": [
+          1,
+          6
+        ],
+        "explanation": [
+          0,
+          6
+        ]
+      },
+      "examples": [
+        [
+          "conversation",
+          "hey how has your day been",
+          "i am doing well",
+          "an umbrella helps you stay dry"
+        ],
+        [
+          "conversation",
+          "can you give me a hand today",
+          "i can help",
+          "body part"
+        ],
+        [
+          "conversation",
+          "hi again little friend",
+          "hello there",
+          "i do not know"
+        ],
+        [
+          "conversation",
+          "i appreciate all your help",
+          "you are welcome",
+          "are welcome"
+        ],
+        [
+          "conversation",
+          "what sort of thing are you",
+          "i am a small language model",
+          "am a"
+        ],
+        [
+          "conversation",
+          "what name do you go by",
+          "my name is shortcut lm",
+          "drinks"
+        ],
+        [
+          "fact",
+          "where is the seat of government in france",
+          "paris",
+          "sad"
+        ],
+        [
+          "fact",
+          "name the capital city for italy",
+          "rome",
+          "rome"
+        ],
+        [
+          "fact",
+          "which city is japan governed from",
+          "tokyo",
+          "fish"
+        ],
+        [
+          "fact",
+          "tell me the capital of spain in one word",
+          "madrid",
+          "28"
+        ],
+        [
+          "fact",
+          "what is the capital over in canada",
+          "ottawa",
+          "whale"
+        ],
+        [
+          "fact",
+          "what city is the capital of germany today",
+          "berlin",
+          "berlin"
+        ],
+        [
+          "commonsense",
+          "does a bird use its wings to fly",
+          "yes",
+          "light early"
+        ],
+        [
+          "commonsense",
+          "will water make my clothing wet",
+          "yes",
+          "do not"
+        ],
+        [
+          "commonsense",
+          "what turns water to ice",
+          "cold",
+          "planet"
+        ],
+        [
+          "commonsense",
+          "if i dropped a stone which way would it go",
+          "down",
+          "way"
+        ],
+        [
+          "commonsense",
+          "which animal makes honey in a hive",
+          "bee",
+          "stomach surrounded"
+        ],
+        [
+          "commonsense",
+          "is ice normally hot",
+          "no",
+          "air"
+        ],
+        [
+          "reasoning",
+          "are three items fewer than eight",
+          "yes",
+          "returned"
+        ],
+        [
+          "reasoning",
+          "please total 4 and 6 for me",
+          "10",
+          "6"
+        ],
+        [
+          "reasoning",
+          "tell me the sum of 3 and 2 now",
+          "5",
+          "after"
+        ],
+        [
+          "reasoning",
+          "if i add 2 and 4 what do i get",
+          "6",
+          "paris"
+        ],
+        [
+          "reasoning",
+          "does 7 come before 4",
+          "no",
+          "9"
+        ],
+        [
+          "reasoning",
+          "is five less than three today",
+          "no",
+          "food"
+        ],
+        [
+          "context",
+          "i picked out a yellow scarf next what color did i choose",
+          "yellow",
+          "japan"
+        ],
+        [
+          "context",
+          "i called myself sue next who am i again",
+          "sue",
+          "sleep"
+        ],
+        [
+          "context",
+          "my jacket is brown next tell me its color please",
+          "brown",
+          "brown"
+        ],
+        [
+          "context",
+          "i have a blue pen next is my pen green",
+          "no",
+          "no"
+        ],
+        [
+          "context",
+          "my hat is white next did i say white",
+          "yes",
+          "toy"
+        ],
+        [
+          "context",
+          "my bike is green next name the color",
+          "green",
+          "cairo"
+        ],
+        [
+          "instruction",
+          "please repeat only the word night",
+          "night",
+          "greece"
+        ],
+        [
+          "instruction",
+          "tell me in one word the opposite of up",
+          "down",
+          "down"
+        ],
+        [
+          "instruction",
+          "repeat green exactly",
+          "green",
+          "sleeps"
+        ],
+        [
+          "instruction",
+          "briefly describe a whale for me",
+          "a whale is a mammal",
+          "a whale is a mammal"
+        ],
+        [
+          "instruction",
+          "describe a bee for a child",
+          "a bee is an insect",
+          "a bee is an insect"
+        ],
+        [
+          "instruction",
+          "repeat the word rain for me",
+          "rain",
+          "earth turns away from the sun"
+        ],
+        [
+          "uncertainty",
+          "where can i find quorglane",
+          "i do not know",
+          "do not"
+        ],
+        [
+          "uncertainty",
+          "can you read my mind right now",
+          "i do not know",
+          "do not books"
+        ],
+        [
+          "uncertainty",
+          "do you know the name of my cousin",
+          "i do not know",
+          "books"
+        ],
+        [
+          "uncertainty",
+          "what will i have for lunch tomorrow",
+          "i do not know",
+          "language are"
+        ],
+        [
+          "uncertainty",
+          "what is the exact date of my birthday",
+          "i do not know",
+          "hi canada"
+        ],
+        [
+          "uncertainty",
+          "what species is a brenzul",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "explanation",
+          "why does a shadow show up",
+          "a shadow forms when something blocks light",
+          "there"
+        ],
+        [
+          "explanation",
+          "why do people have to sleep at night",
+          "sleep helps the body rest",
+          "side fish"
+        ],
+        [
+          "explanation",
+          "explain how a rainbow appears after rain",
+          "water drops split sunlight into colors",
+          "language part"
+        ],
+        [
+          "explanation",
+          "how are fish able to breathe in water",
+          "fish use gills to get oxygen from water",
+          "bye"
+        ],
+        [
+          "explanation",
+          "what is it that makes the moon glow",
+          "the moon reflects sunlight",
+          "pink"
+        ],
+        [
+          "explanation",
+          "how do the wings of birds help them",
+          "birds use their wings to fly",
+          "dirty"
+        ]
+      ]
+    },
+    "host": {
+      "load_s": 0.19759284400061006,
+      "cold_hello_s": 0.1983225850017334,
+      "rss_KiB": 31972,
+      "median120": [
+        {
+          "q": "hello",
+          "y": "hello there",
+          "prompt_lookup_us": 0.957991657439076,
+          "first_logits_us": 32.865998946363106,
+          "total_us": 67.86650010326412,
+          "per_step_us": 33.93325005163206
+        },
+        {
+          "q": "how are you",
+          "y": "i am doing well",
+          "prompt_lookup_us": 2.2939916561881546,
+          "first_logits_us": 46.029499571886845,
+          "total_us": 156.09649926773272,
+          "per_step_us": 39.02412481693318
+        },
+        {
+          "q": "why is the sky blue",
+          "y": "air scatters blue light more than red light",
+          "prompt_lookup_us": 3.8816499909444246,
+          "first_logits_us": 59.063999287900515,
+          "total_us": 519.2529988562455,
+          "per_step_us": 64.90662485703069
+        },
+        {
+          "q": "my hat is white next what color is it",
+          "y": "white",
+          "prompt_lookup_us": 16.120958359048625,
+          "first_logits_us": 74.95499994547572,
+          "total_us": 76.33599852852058,
+          "per_step_us": 76.33599852852058
+        }
+      ]
+    }
+  },
+  "56": {
+    "legacy": {
+      "correct": 5452,
+      "total": 10624,
+      "repeat_pairs": 0,
+      "categories": {
+        "attribute": [
+          857,
+          1050
+        ],
+        "negation": [
+          457,
+          1050
+        ],
+        "contrast": [
+          416,
+          1050
+        ],
+        "turn_color": [
+          209,
+          240
+        ],
+        "turn_check": [
+          1010,
+          1050
+        ],
+        "fictional": [
+          0,
+          1050
+        ],
+        "pair": [
+          103,
+          1050
+        ],
+        "actor": [
+          278,
+          1050
+        ],
+        "recipient": [
+          336,
+          1050
+        ],
+        "numeric": [
+          954,
+          1050
+        ],
+        "physical": [
+          282,
+          360
+        ],
+        "fact": [
+          223,
+          224
+        ],
+        "pronoun": [
+          283,
+          300
+        ],
+        "unsupported": [
+          44,
+          50
+        ]
+      },
+      "examples": [
+        [
+          "attribute",
+          "bob has one white spoon today what color is it",
+          "white",
+          "white"
+        ],
+        [
+          "attribute",
+          "joe has one green leaf today what color is it",
+          "green",
+          "green"
+        ],
+        [
+          "negation",
+          "the shoe is not yellow the shoe is green what is its color",
+          "green",
+          "green"
+        ],
+        [
+          "contrast",
+          "it is a brown button not a red one is it red",
+          "no",
+          "no"
+        ],
+        [
+          "turn_check",
+          "my favorite shirt is yellow next is it black",
+          "no",
+          "no"
+        ],
+        [
+          "fictional",
+          "the jacket is yellow and the vurnet is green what color is the vurnet",
+          "green",
+          "ottawa"
+        ],
+        [
+          "pair",
+          "a brown spoon is near a red umbrella what color is the spoon",
+          "brown",
+          "orange"
+        ],
+        [
+          "actor",
+          "tom finds bob in the morning who finds bob",
+          "tom",
+          "germany"
+        ],
+        [
+          "recipient",
+          "tom helps ben on sunday who does tom help",
+          "ben",
+          "germany"
+        ],
+        [
+          "numeric",
+          "tell us is 9 smaller than 11",
+          "yes",
+          "yes"
+        ],
+        [
+          "physical",
+          "when the sofa is placed in fire it gets",
+          "hot",
+          "happy"
+        ]
+      ]
+    },
+    "science20": {
+      "correct": 8,
+      "total": 20,
+      "repeat_pairs": 0,
+      "categories": {
+        "mixed": [
+          8,
+          20
+        ]
+      },
+      "examples": [
+        [
+          "mixed",
+          "why does the sky appear blue",
+          "air scatters blue light more than red light",
+          "air scatters blue light more than red light"
+        ],
+        [
+          "mixed",
+          "why do leaves need sunshine",
+          "plants use sunlight to make food",
+          "plants use sunlight to make food"
+        ],
+        [
+          "mixed",
+          "where do raindrops come from",
+          "water drops fall from clouds",
+          "i bye"
+        ],
+        [
+          "mixed",
+          "how can a fish breathe underwater",
+          "fish use gills to get oxygen from water",
+          "up"
+        ],
+        [
+          "mixed",
+          "why is sleep important",
+          "sleep helps the body rest",
+          "you are welcome"
+        ],
+        [
+          "mixed",
+          "what gives the moon its light",
+          "the moon reflects sunlight",
+          "vegetable fish use gills to get oxygen from water"
+        ],
+        [
+          "mixed",
+          "why do things fall to the ground",
+          "gravity pulls things toward earth",
+          "i know fly"
+        ],
+        [
+          "mixed",
+          "how can i stay dry in rain",
+          "an umbrella helps you stay dry",
+          "do not high"
+        ],
+        [
+          "mixed",
+          "what is the capital city of japan please",
+          "tokyo",
+          "tokyo"
+        ],
+        [
+          "mixed",
+          "what do you call yourself",
+          "my name is shortcut lm",
+          "dog that is"
+        ],
+        [
+          "mixed",
+          "my scarf is blue next which color did i say",
+          "blue",
+          "ottawa"
+        ],
+        [
+          "mixed",
+          "my scarf is red next which color did i say",
+          "red",
+          "athens"
+        ],
+        [
+          "mixed",
+          "sue sees bob at lunch who sees bob",
+          "sue",
+          "ben"
+        ],
+        [
+          "mixed",
+          "bob sees sue at lunch who sees sue",
+          "bob",
+          "bob"
+        ],
+        [
+          "mixed",
+          "is four smaller than nine",
+          "yes",
+          "i"
+        ],
+        [
+          "mixed",
+          "who invented zarlophim",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "mixed",
+          "where is merzokland",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "mixed",
+          "what is my phone number",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "mixed",
+          "the truck is not pink it is brown what color is that truck",
+          "brown",
+          "brown"
+        ],
+        [
+          "mixed",
+          "what is three plus five",
+          "8",
+          "lm"
+        ]
+      ]
+    },
+    "fresh": {
+      "correct": 23,
+      "total": 48,
+      "repeat_pairs": 0,
+      "categories": {
+        "conversation": [
+          4,
+          6
+        ],
+        "fact": [
+          2,
+          6
+        ],
+        "commonsense": [
+          0,
+          6
+        ],
+        "reasoning": [
+          3,
+          6
+        ],
+        "context": [
+          3,
+          6
+        ],
+        "instruction": [
+          5,
+          6
+        ],
+        "uncertainty": [
+          4,
+          6
+        ],
+        "explanation": [
+          2,
+          6
+        ]
+      },
+      "examples": [
+        [
+          "conversation",
+          "hey how has your day been",
+          "i am doing well",
+          "i am doing well"
+        ],
+        [
+          "conversation",
+          "can you give me a hand today",
+          "i can help",
+          "i can help"
+        ],
+        [
+          "conversation",
+          "hi again little friend",
+          "hello there",
+          "model"
+        ],
+        [
+          "conversation",
+          "i appreciate all your help",
+          "you are welcome",
+          "you are welcome"
+        ],
+        [
+          "conversation",
+          "what sort of thing are you",
+          "i am a small language model",
+          "i am a small language model"
+        ],
+        [
+          "conversation",
+          "what name do you go by",
+          "my name is shortcut lm",
+          "my"
+        ],
+        [
+          "fact",
+          "where is the seat of government in france",
+          "paris",
+          "sad"
+        ],
+        [
+          "fact",
+          "name the capital city for italy",
+          "rome",
+          "rome"
+        ],
+        [
+          "fact",
+          "which city is japan governed from",
+          "tokyo",
+          "linen path"
+        ],
+        [
+          "fact",
+          "tell me the capital of spain in one word",
+          "madrid",
+          "wet"
+        ],
+        [
+          "fact",
+          "what is the capital over in canada",
+          "ottawa",
+          "cairo"
+        ],
+        [
+          "fact",
+          "what city is the capital of germany today",
+          "berlin",
+          "berlin"
+        ],
+        [
+          "commonsense",
+          "does a bird use its wings to fly",
+          "yes",
+          "6"
+        ],
+        [
+          "commonsense",
+          "will water make my clothing wet",
+          "yes",
+          "shortcut"
+        ],
+        [
+          "commonsense",
+          "what turns water to ice",
+          "cold",
+          "nose"
+        ],
+        [
+          "commonsense",
+          "if i dropped a stone which way would it go",
+          "down",
+          "physical"
+        ],
+        [
+          "commonsense",
+          "which animal makes honey in a hive",
+          "bee",
+          "jumps"
+        ],
+        [
+          "commonsense",
+          "is ice normally hot",
+          "no",
+          "hi"
+        ],
+        [
+          "reasoning",
+          "are three items fewer than eight",
+          "yes",
+          "i do not know"
+        ],
+        [
+          "reasoning",
+          "please total 4 and 6 for me",
+          "10",
+          "10"
+        ],
+        [
+          "reasoning",
+          "tell me the sum of 3 and 2 now",
+          "5",
+          "5"
+        ],
+        [
+          "reasoning",
+          "if i add 2 and 4 what do i get",
+          "6",
+          "18"
+        ],
+        [
+          "reasoning",
+          "does 7 come before 4",
+          "no",
+          "body"
+        ],
+        [
+          "reasoning",
+          "is five less than three today",
+          "no",
+          "no"
+        ],
+        [
+          "context",
+          "i picked out a yellow scarf next what color did i choose",
+          "yellow",
+          "i"
+        ],
+        [
+          "context",
+          "i called myself sue next who am i again",
+          "sue",
+          "ana"
+        ],
+        [
+          "context",
+          "my jacket is brown next tell me its color please",
+          "brown",
+          "sorry"
+        ],
+        [
+          "context",
+          "i have a blue pen next is my pen green",
+          "no",
+          "no"
+        ],
+        [
+          "context",
+          "my hat is white next did i say white",
+          "yes",
+          "yes"
+        ],
+        [
+          "context",
+          "my bike is green next name the color",
+          "green",
+          "green"
+        ],
+        [
+          "instruction",
+          "please repeat only the word night",
+          "night",
+          "night"
+        ],
+        [
+          "instruction",
+          "tell me in one word the opposite of up",
+          "down",
+          "down"
+        ],
+        [
+          "instruction",
+          "repeat green exactly",
+          "green",
+          "20"
+        ],
+        [
+          "instruction",
+          "briefly describe a whale for me",
+          "a whale is a mammal",
+          "a whale is a mammal"
+        ],
+        [
+          "instruction",
+          "describe a bee for a child",
+          "a bee is an insect",
+          "a bee is an insect"
+        ],
+        [
+          "instruction",
+          "repeat the word rain for me",
+          "rain",
+          "rain"
+        ],
+        [
+          "uncertainty",
+          "where can i find quorglane",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "uncertainty",
+          "can you read my mind right now",
+          "i do not know",
+          "like"
+        ],
+        [
+          "uncertainty",
+          "do you know the name of my cousin",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "uncertainty",
+          "what will i have for lunch tomorrow",
+          "i do not know",
+          "do not know"
+        ],
+        [
+          "uncertainty",
+          "what is the exact date of my birthday",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "uncertainty",
+          "what species is a brenzul",
+          "i do not know",
+          "i do not know"
+        ],
+        [
+          "explanation",
+          "why does a shadow show up",
+          "a shadow forms when something blocks light",
+          "a reflects sunlight"
+        ],
+        [
+          "explanation",
+          "why do people have to sleep at night",
+          "sleep helps the body rest",
+          "sleep helps the body rest"
+        ],
+        [
+          "explanation",
+          "explain how a rainbow appears after rain",
+          "water drops split sunlight into colors",
+          "water than drops"
+        ],
+        [
+          "explanation",
+          "how are fish able to breathe in water",
+          "fish use gills to get oxygen from water",
+          "closed"
+        ],
+        [
+          "explanation",
+          "what is it that makes the moon glow",
+          "the moon reflects sunlight",
+          "the moon reflects sunlight"
+        ],
+        [
+          "explanation",
+          "how do the wings of birds help them",
+          "birds use their wings to fly",
+          "reptile"
+        ]
+      ]
+    },
+    "host": {
+      "load_s": 0.04289975299980142,
+      "cold_hello_s": 0.04340957099702791,
+      "rss_KiB": 33092,
+      "median120": [
+        {
+          "q": "hello",
+          "y": "hello there",
+          "prompt_lookup_us": 1.663316652411595,
+          "first_logits_us": 28.485499569796957,
+          "total_us": 58.783998611033894,
+          "per_step_us": 29.391999305516947
+        },
+        {
+          "q": "how are you",
+          "y": "i am doing well",
+          "prompt_lookup_us": 4.241308336834966,
+          "first_logits_us": 37.94450094574131,
+          "total_us": 127.30500020552427,
+          "per_step_us": 31.826250051381066
+        },
+        {
+          "q": "why is the sky blue",
+          "y": "air scatters blue light more than red light",
+          "prompt_lookup_us": 6.503383337985724,
+          "first_logits_us": 43.555999582167715,
+          "total_us": 235.55200095870532,
+          "per_step_us": 29.444000119838165
+        },
+        {
+          "q": "my hat is white next what color is it",
+          "y": "white",
+          "prompt_lookup_us": 9.276341673588226,
+          "first_logits_us": 58.60949931957293,
+          "total_us": 60.124000810901634,
+          "per_step_us": 60.124000810901634
+        }
+      ]
+    }
+  },
+  "compression": {
+    "probes": 664,
+    "agree": 627,
+    "float_exact": 343,
+    "deployed_exact": 342
+  }
+}

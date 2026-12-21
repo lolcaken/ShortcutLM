@@ -12,7 +12,17 @@ cache = Path(".cache/56")
 schedules = {"Nano": 14000, "Micro": 17000, "Experimental": 19000}
 
 
-def make():
+from v51 import spec as previous
+
+
+def contextual(q, ix):
+    words = q.split()
+    return [
+        route(words[i - 1][0] if i else "", word, ix) for i, word in enumerate(words)
+    ]
+
+
+def make(direct=None):
     data, val = split()
     out = json.loads(Path(".cache/51/out.json").read_text())
     labels = {w: i for i, w in enumerate(out)}
@@ -25,6 +35,17 @@ def make():
         | {"~"}
         | {"_" + w for a, g, q in data.values() for w in a.split()[:-1]}
     )
+    if direct:
+        previous_ix = previous.load(direct)["rows"]
+        v = sorted(
+            set(v)
+            | {
+                key
+                for q in data
+                for key in contextual(q, previous_ix)
+                if key[1:2] == "_"
+            }
+        )
     ix = {w: i + 1 for i, w in enumerate(v)}
     bits = ((t.arange(4096)[:, None] >> t.arange(12)) & 1).float()
 
@@ -34,7 +55,11 @@ def make():
         wt = []
         targets = []
         for q, (answer, group, orig) in dataset.items():
-            ids = [ix[route("", w, ix)] for w in q.split()]
+            ids = (
+                [ix[k] for k in contextual(q, ix)]
+                if direct
+                else [ix[route("", w, ix)] for w in q.split()]
+            )
             for i, w in enumerate(answer.split()):
                 x.append(ids)
                 last = i + 1 == len(answer.split())
@@ -62,7 +87,7 @@ def make():
 
     train = samples(data)
     valid = samples({q: (a, "val", q) for q, a in val.items()})
-    t.save((train, valid, v, out), cache / "data.pt")
+    t.save((train, valid, v, out), cache / ((direct or "") + "data.pt"))
     print(
         "prompts",
         len(data),
@@ -92,23 +117,36 @@ def init(v, d, projection):
 
 
 def run(name, mode="both", pilot=False):
-    d = widths[name]
-    steps = 1000 if pilot else schedules[name]
+    direct = name if mode == "direct" else None
+    d = (previous.widths if direct else widths)[name]
+    steps = 1000 if pilot else (5000 if direct else schedules[name])
     batch = 128
     seed = 5600 + d
     t.manual_seed(seed)
     prefix = cache / (name + "-" + mode + ("-pilot" if pilot else ""))
     ckpt = prefix.with_suffix(".pt")
-    train, valid, v, out = t.load(cache / "data.pt", weights_only=True)
+    train, valid, v, out = t.load(
+        cache / ((direct or "") + "data.pt"), weights_only=True
+    )
     x, y, wt, soft = train
     va, vy = valid[:2]
-    enable = mode in ("both", "distill")
+    enable = mode in ("both", "distill", "direct")
     table = init(v, d, mode in ("both", "projection"))
     m = t.zeros_like(table)
     s = t.zeros_like(m)
     head = nn.Linear(d, 12)
     mix = nn.Parameter(t.zeros(d))
     head.register_parameter("mix", mix)
+    if direct:
+        old = previous.load(name)
+        assert old["out"] == out
+        with t.no_grad():
+            head.weight.copy_(t.tensor(old["head"]))
+            head.bias.copy_(t.tensor(old["bias"]))
+            mix.copy_(t.tensor(old["mix"]))
+            src = [(i, old["rows"][w]) for i, w in enumerate(v, 1) if w in old["rows"]]
+            a, g = t.tensor([list(row) for i, row in src]).float().chunk(2, 1)
+            table[[i for i, row in src]] = t.cat([(a - 50) / 10, g / 70], 1)
     opt = t.optim.AdamW(head.parameters(), lr=0.015, weight_decay=0.002)
 
     def forward(ids, rows, quant):
@@ -143,10 +181,12 @@ def run(name, mode="both", pilot=False):
         ids = x[sel, : int(n.max())]
         processed += int(n.sum())
         lr = 0.0015 + 0.023 * (0.5 + 0.5 * math.cos(math.pi * i / steps))
+        if direct:
+            lr *= 0.25
         opt.param_groups[0]["lr"] = lr * 0.8
         u, idx = t.unique(ids, return_inverse=True)
         sub = table[u].requires_grad_()
-        pred = forward(idx, sub, i >= steps * 0.55)
+        pred = forward(idx, sub, bool(direct) or i >= steps * 0.55)
         target = y[sel]
         if enable:
             target = target.lerp(soft[sel], 0.24 if i < steps * 0.75 else 0.08)
@@ -219,7 +259,7 @@ def run(name, mode="both", pilot=False):
     )
     if pilot:
         return
-    dest = Path("models", name + "56")
+    dest = Path("models", name + "56" + ("direct" if direct else ""))
     dest.mkdir(exist_ok=True)
     obj = dict(
         d=d,
@@ -233,12 +273,12 @@ def run(name, mode="both", pilot=False):
     )
     assert "~" in obj["rows"]
     raw = json.dumps(obj, separators=(",", ":")).encode()
-    (dest / "checkpoint.json.gz").write_bytes(gzip.compress(raw, mtime=0))
+    write_parts(dest, gzip.compress(raw, mtime=0))
 
 
 if __name__ == "__main__":
     if sys.argv[1] == "prepare":
-        make()
+        make(*sys.argv[2:])
     elif sys.argv[1] == "pilot":
         for name, mode in [
             ("Nano", "plain"),

@@ -1,0 +1,50 @@
+{
+  "Nano": {
+    "file": "Nano56.weights.txt",
+    "width": 32,
+    "rows": 5224,
+    "bytes": 1129227,
+    "sha256": "6449aa8b9c0809878549e4fbbd214723b2e3b7ad1668e8776805e6e068aa080f",
+    "parameters": 213088
+  },
+  "NanoDirect": {
+    "file": "NanoDirect56.weights.txt",
+    "width": 48,
+    "rows": 8823,
+    "bytes": 2695549,
+    "sha256": "29a16d53b1508bd11e12324bfaa4470e74b3f683f2ffb7f67e89806a2022317f",
+    "parameters": 468448
+  },
+  "Micro": {
+    "file": "Micro56.weights.txt",
+    "width": 48,
+    "rows": 5215,
+    "bytes": 1623628,
+    "sha256": "87f092464cbb157606f17d60d3841f5260503022c4c88d54b01fc4851044741d",
+    "parameters": 304053
+  },
+  "MicroDirect": {
+    "file": "MicroDirect56.weights.txt",
+    "width": 64,
+    "rows": 9467,
+    "bytes": 3781040,
+    "sha256": "c71c8e827bc108b69bd841f6dd42793189767a700ede4a4d4b9ee2f35e6e6f62",
+    "parameters": 590569
+  },
+  "Experimental": {
+    "file": "Experimental56.weights.txt",
+    "width": 64,
+    "rows": 5249,
+    "bytes": 2133674,
+    "sha256": "a682a3a76f18380b95b37258f17a4d3b32e692d7a37843033bf8351f81c4953e",
+    "parameters": 427629
+  },
+  "ExperimentalDirect": {
+    "file": "ExperimentalDirect56.weights.txt",
+    "width": 96,
+    "rows": 9856,
+    "bytes": 5787560,
+    "sha256": "ef9cb1ef8319a11d4573a035e722a2c4636ca8e9f529ff9a222390199a4a987a",
+    "parameters": 889862
+  }
+}

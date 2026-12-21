@@ -1,0 +1,28 @@
+name: Publish 5.6 preview weights
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weights56.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish only verified public model data under a dedicated tag
+        run: |
+          set -euo pipefail
+          tag=weights-56-r1
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then exit 0; fi
+          python3 -m v56.weights
+          mkdir distribution
+          cp shortcuts/packages/*56.weights.txt distribution/
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_INDEX_FILE="$RUNNER_TEMP/weight-index"
+          git add -f distribution/*.txt
+          tree=$(git write-tree)
+          commit=$(git commit-tree "$tree" -m "Verified public 5.6 weights from $GITHUB_SHA")
+          git push origin "$commit:refs/tags/$tag"

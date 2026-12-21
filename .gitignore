@@ -16,3 +16,6 @@ shortcuts/generated/ShortcutLM-Diagnostics.shortcut
 shortcuts/release/*51.shortcut
 shortcuts/release/ShortcutLM-Diagnostics.shortcut
 shortcuts/packages/
+models/*56*/checkpoint.json.gz
+shortcuts/generated/*56.shortcut
+shortcuts/release/*56.shortcut
