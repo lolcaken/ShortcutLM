@@ -8,7 +8,7 @@ Train small language models from scratch and run their learned weights through A
 
 ## 5.1 · Offline release candidates
 
-**[Get Nano, Micro or Experimental](https://lolcaken.github.io/ShortcutLM/#downloads)** · [Signed files and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-family.6)
+**[Get Nano, Micro or Experimental](https://lolcaken.github.io/ShortcutLM/#downloads)** · [Signed files and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-family.7)
 
 Install one shortcut. Choose **Download weights** for CDN setup or **Manual • Choose file** for the matching .weights.txt from the release. Allow notifications and folder access. Keep its weights downloaded for offline use. Physical verification of this refresh is pending.
 
@@ -20,7 +20,7 @@ Install one shortcut. Choose **Download weights** for CDN setup or **Manual • 
 | Micro | 10,146,401 | 972 | 61.4% | 32.31 MB on first run |
 | Experimental | 20,918,462 | 1,452 | 68.0% | 65.37 MB on first run |
 
-The older shared engine opens the original three JSON packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50843558264). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
+The older shared engine opens the original three JSON packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50844936979). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
 
 ## NanoV5 · Archived research preview
 

@@ -23,3 +23,5 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 5.1 startup verification — The three models verify the raw CDN response and check SHA-256 on a small fixture at startup. The action interpreter covers raw byte and missing response cases.
 
 5.1 package check repair — Header checks validate exact text before comparing a numeric match count. This avoids direct numeric conditions on dynamically typed dictionary values.
+
+5.1 reply rendering — The family preserves generated tokens directly and reports input, decoder and output counts if a reply is empty.
