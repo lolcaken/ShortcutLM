@@ -14,10 +14,13 @@ def exercise(name):
     events = []
     calls = []
 
+    links = urls(name, len(raw))
+
     def fetch(url):
-        assert url == BASE + name + ".weights.txt"
+        i = len(calls)
+        assert url == links[i]
         calls.append(url)
-        return raw
+        return raw[i * CHUNK : (i + 1) * CHUNK]
 
     def play(args, download=None):
         events.clear()
@@ -46,7 +49,7 @@ def exercise(name):
             ("ask", "Chat with " + name + " • Enter a message")
         ]
         assert ("Downloading" in str(events)) == (i == 0)
-        assert len(calls) == 1
+        assert calls == links
         metrics.append(dict(prompt=q, answer=expected, actions=cost))
     assert len(storage) == 1
     assert play(["my hat is red", "Follow up", "what color is it", "Done"])[0][
@@ -76,7 +79,7 @@ def exercise(name):
     answer = ["AI • " + predict(model, "hello")]
     assert play(["Manual • Choose file", raw, "hello", "Done"])[0] == answer
     assert list(storage.values()) == [raw] and "Downloading" not in str(events)
-    assert play(["hello", "Done"])[0] == answer and len(calls) == 1
+    assert play(["hello", "Done"])[0] == answer and calls == links
     print(name, steps, metrics, flush=True)
     return dict(serialized=steps, samples=metrics)
 

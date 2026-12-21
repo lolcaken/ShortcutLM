@@ -8,8 +8,16 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.2"
+TAG = "v5.1.0-family.3"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
+
+
+CDN = "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-51-r1/distribution/"
+CHUNK = 8_000_000
+
+
+def urls(name, size):
+    return [CDN + f"{name}-{i:02d}.txt" for i in range((size + CHUNK - 1) // CHUNK)]
 
 
 def pack(name):
@@ -70,17 +78,22 @@ def setup(name):
         size = f"{meta['bytes']/1e6:.2f} MB"
         filename = name + ".weights.txt"
         with menu(
-            f"{name} 5.1 • {size}\nDownload time depends on Wi-Fi or mobile speed. For manual setup, select {filename} in Files.",
+            f"{name} 5.1 • {size}\nCDN download time depends on Wi-Fi or mobile speed. For manual setup, select {filename} in Files.",
             ["Download weights", "Manual • Choose file", "Cancel"],
         ) as choice:
             choice("Download weights")
-            notify(
-                name,
-                f"Downloading {size} from GitHub. If stalled, stop and rerun with Manual.",
-            )
-            remote = emit("downloadurl", WFURL=BASE + filename, WFHTTPMethod="GET")
+            parts = []
+            links = urls(name, meta["bytes"])
+            for index, url in enumerate(links, 1):
+                notify(
+                    name,
+                    f"Downloading part {index} of {len(links)} via CDN • {size} total",
+                )
+                remote = emit("downloadurl", WFURL=url, WFHTTPMethod="GET")
+                parts.append(emit("detect.text", WFInput=attach(remote)))
             notify(name, "Download complete. Checking the model…")
-            verify(remote, expected)
+            # ASCII chunks have no added separators or newlines.
+            verify(txt("".join(parts)), expected)
             choice("Manual • Choose file")
             local = file_input()
             notify(name, "Checking the selected file…")
