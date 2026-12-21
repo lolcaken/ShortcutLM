@@ -44,7 +44,7 @@ def structural(name):
     actions = plistlib.loads((root / (name + ".shortcut")).read_bytes())[
         "WFWorkflowActions"
     ]
-    known = set()
+    known = {}
     variables = set()
     groups = []
 
@@ -88,6 +88,16 @@ def structural(name):
                         "choosefrommenu": {"WFMenuItems", "WFMenuPrompt"},
                     }[kind]
                 )
+                if (
+                    name.startswith("Family")
+                    and kind == "conditional"
+                    and "WFNumberValue" in p
+                ):
+                    reference = p["WFInput"]["Variable"]["Value"]
+                    source = known.get(reference.get("OutputUUID"))
+                    assert (
+                        source != "getvalueforkey"
+                    ), "Use a typed numeric action before comparing a Dictionary Value"
                 if kind == "conditional" and p["WFCondition"] != 100:
                     expected.add(
                         "WFConditionalActionString"
@@ -104,7 +114,7 @@ def structural(name):
         if "WFVariableName" in p:
             variables.add(p["WFVariableName"])
         assert p["UUID"] not in known
-        known.add(p["UUID"])
+        known[p["UUID"]] = kind
     assert not groups
     return len(actions), bounds(actions)
 

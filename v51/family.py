@@ -7,7 +7,7 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.5"
+TAG = "v5.1.0-family.6"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 
 
@@ -67,6 +67,17 @@ def verify(file, expected, already_text=False):
     source = file if already_text else emit("detect.text", WFInput=attach(file))
     put("source", source)
     put("verified", matches_digest("$source", expected))
+
+
+def check_package_field(key, expected, label):
+    field = value("$weights", key)
+    # Dictionary Value is dynamically typed in Shortcuts. Match the exact
+    # decimal header text, then compare the explicitly numeric Count result.
+    field_text = txt(field)
+    matched = matches(field_text, f"^{expected}$")
+    with cond(count(matched), 4, 0):
+        show(f"{label} failed. Expected {expected}, got [{field_text}].")
+        emit("exit")
 
 
 def setup(name):
@@ -162,8 +173,8 @@ def setup(name):
     notify(name, "Opening verified weights…")
     put("weights", parse("$source"))
     put("source", txt(" "))
-    guard(value("$weights", "format"), 3, "Package format")
-    guard(value("$weights", "width"), widths[name], "Model width")
+    check_package_field("format", 3, "Package format")
+    check_package_field("width", widths[name], "Model width")
     put("params", value("$weights", "params"))
     put("model", txt(name))
     put("width", number(widths[name]))
