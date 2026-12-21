@@ -1,0 +1,66 @@
+{
+  "name": "Micro51",
+  "correct": 6523,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      982
+    ],
+    "negation": [
+      1050,
+      642
+    ],
+    "contrast": [
+      1050,
+      513
+    ],
+    "turn_color": [
+      240,
+      162
+    ],
+    "turn_check": [
+      1050,
+      866
+    ],
+    "fictional": [
+      1050,
+      0
+    ],
+    "pair": [
+      1050,
+      75
+    ],
+    "actor": [
+      1050,
+      743
+    ],
+    "recipient": [
+      1050,
+      658
+    ],
+    "numeric": [
+      1050,
+      983
+    ],
+    "physical": [
+      360,
+      359
+    ],
+    "fact": [
+      224,
+      224
+    ],
+    "pronoun": [
+      300,
+      289
+    ],
+    "unsupported": [
+      50,
+      27
+    ]
+  },
+  "repeated": 0,
+  "abstain50": 27,
+  "seconds": 1.4187993779999957
+}

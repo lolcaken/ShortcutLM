@@ -1,0 +1,66 @@
+{
+  "name": "ExperimentalFast",
+  "correct": 3143,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      924
+    ],
+    "negation": [
+      1050,
+      148
+    ],
+    "contrast": [
+      1050,
+      0
+    ],
+    "turn_color": [
+      240,
+      201
+    ],
+    "turn_check": [
+      1050,
+      1
+    ],
+    "fictional": [
+      1050,
+      18
+    ],
+    "pair": [
+      1050,
+      5
+    ],
+    "actor": [
+      1050,
+      9
+    ],
+    "recipient": [
+      1050,
+      7
+    ],
+    "numeric": [
+      1050,
+      1006
+    ],
+    "physical": [
+      360,
+      348
+    ],
+    "fact": [
+      224,
+      222
+    ],
+    "pronoun": [
+      300,
+      254
+    ],
+    "unsupported": [
+      50,
+      0
+    ]
+  },
+  "repeated": 124,
+  "abstain50": 0,
+  "seconds": 2.0976579760008462
+}

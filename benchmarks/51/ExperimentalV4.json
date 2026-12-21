@@ -1,0 +1,66 @@
+{
+  "name": "ExperimentalV4",
+  "correct": 3818,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      111
+    ],
+    "negation": [
+      1050,
+      613
+    ],
+    "contrast": [
+      1050,
+      0
+    ],
+    "turn_color": [
+      240,
+      202
+    ],
+    "turn_check": [
+      1050,
+      0
+    ],
+    "fictional": [
+      1050,
+      868
+    ],
+    "pair": [
+      1050,
+      205
+    ],
+    "actor": [
+      1050,
+      0
+    ],
+    "recipient": [
+      1050,
+      0
+    ],
+    "numeric": [
+      1050,
+      996
+    ],
+    "physical": [
+      360,
+      287
+    ],
+    "fact": [
+      224,
+      224
+    ],
+    "pronoun": [
+      300,
+      292
+    ],
+    "unsupported": [
+      50,
+      20
+    ]
+  },
+  "repeated": 170,
+  "abstain50": 20,
+  "seconds": 2.5850708529997064
+}

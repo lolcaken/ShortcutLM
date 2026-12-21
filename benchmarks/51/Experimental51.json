@@ -1,0 +1,66 @@
+{
+  "name": "Experimental51",
+  "correct": 7223,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      987
+    ],
+    "negation": [
+      1050,
+      606
+    ],
+    "contrast": [
+      1050,
+      477
+    ],
+    "turn_color": [
+      240,
+      181
+    ],
+    "turn_check": [
+      1050,
+      1048
+    ],
+    "fictional": [
+      1050,
+      67
+    ],
+    "pair": [
+      1050,
+      230
+    ],
+    "actor": [
+      1050,
+      891
+    ],
+    "recipient": [
+      1050,
+      840
+    ],
+    "numeric": [
+      1050,
+      1003
+    ],
+    "physical": [
+      360,
+      358
+    ],
+    "fact": [
+      224,
+      224
+    ],
+    "pronoun": [
+      300,
+      287
+    ],
+    "unsupported": [
+      50,
+      24
+    ]
+  },
+  "repeated": 0,
+  "abstain50": 24,
+  "seconds": 2.0611436500000053
+}

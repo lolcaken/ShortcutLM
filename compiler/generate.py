@@ -30,7 +30,7 @@ def fmt(s):
     out = ""
     att = {}
     for part in re.split(r"([@$]\w+)", s):
-        if part.startswith(("@", "$")):
+        if re.fullmatch(r"[@$]\w+", part):
             att["{%d, 1}" % len(out)] = ref(part)
             out += "\ufffc"
         else:

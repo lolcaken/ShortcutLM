@@ -1,0 +1,94 @@
+{
+  "static": 1601,
+  "bounds": [
+    8,
+    126,
+    374
+  ],
+  "cases": [
+    {
+      "prompt": "hello",
+      "answer": "hello there",
+      "actions": 1486,
+      "seconds": 0.3376069010000009,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "why is the sky blue",
+      "answer": "air scatters blue light more than red light",
+      "actions": 7571,
+      "seconds": 0.4300486109999966,
+      "error": 2.842170943040401e-14
+    },
+    {
+      "prompt": "what is the capital of japan",
+      "answer": "tokyo",
+      "actions": 2914,
+      "seconds": 0.34499408399999965,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "my hat is red next what color is it",
+      "answer": "red",
+      "actions": 4195,
+      "seconds": 0.3368416630000013,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "zyxql",
+      "answer": "i do not know",
+      "actions": 2945,
+      "seconds": 0.3800753880000016,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "2 plus 2",
+      "answer": "4",
+      "actions": 1633,
+      "seconds": 0.4407130620000004,
+      "error": 2.1316282072803006e-14
+    },
+    {
+      "prompt": "how are you",
+      "answer": "i am doing well",
+      "actions": 3808,
+      "seconds": 0.3920897080000003,
+      "error": 7.105427357601002e-15
+    },
+    {
+      "prompt": "what is your name",
+      "answer": "my name is shortcut lm",
+      "actions": 4957,
+      "seconds": 0.4241859769999934,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "I\u2019m feeling OK!",
+      "answer": "that is good",
+      "actions": 3931,
+      "seconds": 0.5741521229999975,
+      "error": 2.1316282072803006e-14
+    },
+    {
+      "prompt": "\u4f60\u597d",
+      "answer": "i do not know",
+      "actions": 3381,
+      "seconds": 0.4278079000000048,
+      "error": 1.4210854715202004e-14
+    },
+    {
+      "prompt": "the little cat",
+      "answer": "hot",
+      "actions": 1624,
+      "seconds": 0.3831639749999951,
+      "error": 8.881784197001252e-15
+    },
+    {
+      "prompt": "tell me a story",
+      "answer": "a little bird lost its way. a friend helped it get home.",
+      "actions": 11491,
+      "seconds": 0.5759440530000006,
+      "error": 1.4210854715202004e-14
+    }
+  ]
+}

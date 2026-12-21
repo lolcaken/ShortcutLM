@@ -100,6 +100,13 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
 
                 out = hashlib.sha256(val().encode()).hexdigest()
             elif a == "number":
+                if (
+                    logits is not None
+                    and projection_size == 12
+                    and i >= 12
+                    and all(k == "calculateexpression" for k, _ in actions[i - 12 : i])
+                ):
+                    logits.append([env[b["UUID"]] for _, b in actions[i - 12 : i]])
                 out = val("WFNumberActionNumber")
             elif a == "math":
                 x = val()
@@ -112,6 +119,8 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                     "×": lambda: x * y,
                     "÷": lambda: x / y,
                 }[op]()
+            elif a == "text.replace" and not p["WFReplaceTextRegularExpression"]:
+                out = val().replace(p["WFReplaceTextFind"], p["WFReplaceTextReplace"])
             elif a == "text.replace":
                 assert (
                     p["WFReplaceTextRegularExpression"]
@@ -141,7 +150,7 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
             elif a == "text.split":
                 out = val("text").split(p["WFTextCustomSeparator"])
             elif a == "text.match":
-                out = re.findall(p["WFMatchTextPattern"], val("text"))
+                out = re.findall(val("WFMatchTextPattern"), val("text"))
             elif a == "text.changecase":
                 out = val("text").lower()
             elif a == "detect.dictionary":
@@ -179,6 +188,7 @@ def run(name, answers=(), draw=500000, logits=None, projection_size=None):
                     and (key != "code" or actions[i - 2][0] == "calculateexpression")
                     and actions[i - 1][0] == "calculateexpression"
                     and logits is not None
+                    and projection_size != 12
                 ):
                     size = projection_size or len(
                         next(

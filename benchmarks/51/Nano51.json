@@ -1,0 +1,66 @@
+{
+  "name": "Nano51",
+  "correct": 7015,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      863
+    ],
+    "negation": [
+      1050,
+      778
+    ],
+    "contrast": [
+      1050,
+      530
+    ],
+    "turn_color": [
+      240,
+      144
+    ],
+    "turn_check": [
+      1050,
+      1043
+    ],
+    "fictional": [
+      1050,
+      262
+    ],
+    "pair": [
+      1050,
+      121
+    ],
+    "actor": [
+      1050,
+      768
+    ],
+    "recipient": [
+      1050,
+      678
+    ],
+    "numeric": [
+      1050,
+      922
+    ],
+    "physical": [
+      360,
+      360
+    ],
+    "fact": [
+      224,
+      224
+    ],
+    "pronoun": [
+      300,
+      275
+    ],
+    "unsupported": [
+      50,
+      47
+    ]
+  },
+  "repeated": 0,
+  "abstain50": 47,
+  "seconds": 2.9393798080000124
+}

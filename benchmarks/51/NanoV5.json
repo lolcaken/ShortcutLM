@@ -1,0 +1,66 @@
+{
+  "name": "NanoV5",
+  "correct": 5850,
+  "n": 10624,
+  "groups": {
+    "attribute": [
+      1050,
+      861
+    ],
+    "negation": [
+      1050,
+      649
+    ],
+    "contrast": [
+      1050,
+      529
+    ],
+    "turn_color": [
+      240,
+      106
+    ],
+    "turn_check": [
+      1050,
+      810
+    ],
+    "fictional": [
+      1050,
+      86
+    ],
+    "pair": [
+      1050,
+      51
+    ],
+    "actor": [
+      1050,
+      394
+    ],
+    "recipient": [
+      1050,
+      457
+    ],
+    "numeric": [
+      1050,
+      1016
+    ],
+    "physical": [
+      360,
+      360
+    ],
+    "fact": [
+      224,
+      213
+    ],
+    "pronoun": [
+      300,
+      288
+    ],
+    "unsupported": [
+      50,
+      30
+    ]
+  },
+  "repeated": 0,
+  "abstain50": 30,
+  "seconds": 1.3142249079992325
+}
