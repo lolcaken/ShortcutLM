@@ -7,7 +7,7 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.4"
+TAG = "v5.1.0-family.5"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 
 
@@ -46,13 +46,24 @@ def notify(name, body):
 
 
 def matches_digest(source, expected):
-    actual = digest(source)
-    cleaned = emit("text.trimwhitespace", WFInput=attach(actual))
-    put("actual", cleaned)
-    return count(matches("$actual", "(?i)^" + expected + "$"))
+    # Keep the native Hash output, even when another action cannot coerce it.
+    put("actual", digest(source))
+    return count(matches("$actual", r"(?i)^\s*" + expected + r"\s*$"))
+
+
+def check_hash_action():
+    expected = hashlib.sha256(b"abc").hexdigest()
+    with cond(matches_digest(txt("abc"), expected), 4, 0):
+        show(
+            "The Shortcuts SHA-256 self-test failed before download. Expected "
+            + expected
+            + " for abc. Hash output between brackets: [$actual]"
+        )
+        emit("exit")
 
 
 def verify(file, expected, already_text=False):
+    # Verify exactly the text provided to the model parser.
     source = file if already_text else emit("detect.text", WFInput=attach(file))
     put("source", source)
     put("verified", matches_digest("$source", expected))
@@ -77,6 +88,7 @@ def setup(name):
             WFFileErrorIfNotFound=False,
         )
 
+    check_hash_action()
     notify(name, "Checking the saved model…")
     put("verified", number(0))
     file = read()
@@ -102,10 +114,15 @@ def setup(name):
                     f"Downloading part {index} of {len(links)} via CDN • {size} total",
                 )
                 remote = emit("downloadurl", WFURL=url, WFHTTPMethod="GET")
-                part = emit("detect.text", WFInput=attach(remote))
-                with cond(matches_digest(part, part_hashes[index - 1]), 4, 0):
+                with cond(matches_digest(remote, part_hashes[index - 1]), 4, 0):
                     show(
-                        f"{name} CDN part {index} of {len(links)} failed verification. Nothing saved. Received SHA-256 $actual"
+                        f"{name} CDN part {index} of {len(links)} failed raw response verification. Nothing saved. Hash output between brackets: [$actual]"
+                    )
+                    emit("exit")
+                part = emit("detect.text", WFInput=attach(remote))
+                with cond(count(matches(part, r"^.")), 4, 0):
+                    show(
+                        f"{name} CDN part {index} matched its checksum, but Get Text returned no text. Nothing saved."
                     )
                     emit("exit")
                 emit("appendvariable", WFVariableName="cdnParts", WFInput=attach(part))

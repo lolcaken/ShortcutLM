@@ -107,7 +107,12 @@ def run(
             elif a == "hash":
                 import hashlib
 
-                out = hashlib.sha256(val().encode()).hexdigest()
+                source = val()
+                if source is None:
+                    out = ""
+                else:
+                    data = source if isinstance(source, bytes) else source.encode()
+                    out = hashlib.sha256(data).hexdigest()
             elif a == "number":
                 if (
                     logits is not None
@@ -151,7 +156,8 @@ def run(
             elif a == "file.select":
                 out = next(inputs)
             elif a == "detect.text":
-                out = val()
+                source = val()
+                out = source.decode("utf-8") if isinstance(source, bytes) else source
             elif a == "notification":
                 if events is not None:
                     events.append(("status", val("WFNotificationActionBody")))

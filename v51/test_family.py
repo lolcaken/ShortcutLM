@@ -20,7 +20,7 @@ def exercise(name):
         i = len(calls)
         assert url == links[i]
         calls.append(url)
-        return raw[i * CHUNK : (i + 1) * CHUNK]
+        return raw[i * CHUNK : (i + 1) * CHUNK].encode("ascii")
 
     def play(args, download=None):
         events.clear()
@@ -68,6 +68,8 @@ def exercise(name):
     ]
     storage.clear()
     assert not play(["Cancel"])[0] and not storage
+    messages = play(["Download weights"], lambda _: None)[0]
+    assert "part 1" in messages[0] and "[]" in messages[0] and not storage
     assert (
         "Nothing saved" in play(["Download weights"], lambda _: "broken")[0][0]
         and not storage
