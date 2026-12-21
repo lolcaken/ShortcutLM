@@ -13,6 +13,7 @@ setvariable WFInput WFVariableName
 appendvariable WFInput WFVariableName
 text.combine Show-text WFTextSeparator WFTextCustomSeparator text
 number WFNumberActionNumber
+runworkflow WFWorkflowName WFWorkflow WFInput
 ask WFAskActionPrompt WFInputType
 showresult Text
 documentpicker.save WFAskWhereToSave WFInput WFSaveFileOverwrite
@@ -108,6 +109,8 @@ def structural(name):
                 expected.add("WFMenuItemTitle")
         else:
             expected = schema[kind].copy()
+            if kind == "text.split" and name.endswith("56"):
+                expected.add("Show-text")
             if kind == "documentpicker.save" and not p["WFAskWhereToSave"]:
                 expected.add("WFFileDestinationPath")
         assert set(p) == expected | {"UUID"}, (kind, list(p))

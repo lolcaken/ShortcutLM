@@ -110,9 +110,10 @@ def manager(models):
         emit("exit")
 
 
-def home(family=False):
+def home(family=False, runtime=None):
     with menu(
-        "ShortcutLM 5.1 • $model\nOffline • $limit output tokens",
+        ("ShortcutLM 5.6" if runtime else "ShortcutLM 5.1")
+        + " • $model\nOffline • $limit output tokens",
         [
             "Chat with AI",
             "Example prompts",
@@ -154,14 +155,17 @@ def home(family=False):
             with cond("$turns", 2, 0):
                 show("$history")
             option("Save transcript")
-            copyfile(txt("ShortcutLM transcript 51\n$history"))
-            option("Read transcript")
-            file = emit("detect.text", WFInput=attach(file_input()))
-            ok = count(matches(file, "^ShortcutLM transcript 51"))
-            with cond(ok, 4, 1):
-                show(file)
-            with cond(ok, 4, 0):
-                show("Unrecognized transcript. Session unchanged.")
+            if runtime:
+                runtime.history(option)
+            else:
+                copyfile(txt("ShortcutLM transcript 51\n$history"))
+                option("Read transcript")
+                file = emit("detect.text", WFInput=attach(file_input()))
+                ok = count(matches(file, "^ShortcutLM transcript 51"))
+                with cond(ok, 4, 1):
+                    show(file)
+                with cond(ok, 4, 0):
+                    show("Unrecognized transcript. Session unchanged.")
             option("Clear and reset")
             put("history", txt(" "))
             put("prior", txt(" "))
@@ -213,10 +217,18 @@ def home(family=False):
             defaults()
             option("Back")
         choose("Diagnostics")
-        check()
+        if runtime:
+            runtime.support()
+        else:
+            check()
         choose("About this model")
         show(
-            "$model 5.1 • $params learned parameters\n2,048 output tokens • input limit $cap\nFollow up uses your last question. Replies can be inaccurate. History stays in this run unless you save it."
+            (
+                "$model 5.6 • $params parameters with gradient signal"
+                if runtime
+                else "$model 5.1 • $params learned parameters"
+            )
+            + "\n2,048 output tokens • input limit $cap\nFollow up uses your last question. Replies can be inaccurate. History stays in this run unless you save it."
         )
         choose("Done")
         emit("exit")
@@ -360,23 +372,27 @@ def generate(name, embedded=False, auto=False, family=False):
                     finish51(family)
     show("Session complete.")
     if family:
-        # Text parameters are token strings. Avoid single attachment coercion in Ask UI.
-        for action in A:
-            params = action["WFWorkflowActionParameters"]
-            if action["WFWorkflowActionIdentifier"].endswith(
-                (".text.changecase", ".text.match")
-            ):
-                field = params["text"]
-                if field.get("WFSerializationType") == "WFTextTokenAttachment":
-                    params["text"] = {
-                        "WFSerializationType": "WFTextTokenString",
-                        "Value": {
-                            "string": "\ufffc",
-                            "attachmentsByRange": {"{0, 1}": field["Value"]},
-                        },
-                    }
+        normalize_text_fields()
     save("Family" + name + "51" if family else "MicroAuto51" if auto else name + "51")
     print(name, len(A), bounds(A), flush=True)
+
+
+def normalize_text_fields():
+    # Text parameters are token strings. Avoid single attachment coercion in Ask UI.
+    for action in A:
+        params = action["WFWorkflowActionParameters"]
+        if action["WFWorkflowActionIdentifier"].endswith(
+            (".text.changecase", ".text.match")
+        ):
+            field = params["text"]
+            if field.get("WFSerializationType") == "WFTextTokenAttachment":
+                params["text"] = {
+                    "WFSerializationType": "WFTextTokenString",
+                    "Value": {
+                        "string": "\ufffc",
+                        "attachmentsByRange": {"{0, 1}": field["Value"]},
+                    },
+                }
 
 
 def project(d, m, family=False):
@@ -433,7 +449,7 @@ def sample(z):
                 put("code", calc("$code+$flip"))
 
 
-def infer(words, n, d, m, family=False):
+def infer(words, n, d, m, family=False, runtime=None, compact_rows=False):
     one = number(1)
     zero = number(0)
     if not m:
@@ -460,23 +476,34 @@ def infer(words, n, d, m, family=False):
             if family:
                 put("steps", j)
             put("found", zero)
-            with cond(j, 1, n):
-                with cond(j, 2, 1):
-                    attempt("$last-$input")
-            with cond("$found", 4, 0):
+            if compact_rows:
                 attempt("$input")
-            with cond(j, 1, n):
-                put("last", get(matches("$input", "^."), one))
+            else:
+                with cond(j, 1, n):
+                    with cond(j, 2, 1):
+                        attempt("$last-$input")
                 with cond("$found", 4, 0):
+                    attempt("$input")
+            with cond(j, 1, n):
+                if not compact_rows:
+                    put("last", get(matches("$input", "^."), one))
+                with cond("$found", 4, 0):
+                    if compact_rows:
+                        put("last", get(matches("$input", "^."), one))
                     attempt("~$last")
                 with cond("$found", 4, 0):
                     attempt("~")
                 with cond("$found", 4, 0):
-                    stop("Missing fallback embedding. Check the model file.")
+                    (
+                        runtime.fault(203)
+                        if runtime
+                        else stop("Missing fallback embedding. Check the model file.")
+                    )
             with cond("$found", 4, 0):
                 put("ended", one)
             with cond("$ended", 4, 0):
-                v = vector(value(parse("$active"), "n"), d)
+                row = value(parse("$active"), "n")
+                v = runtime.vector(row, d) if runtime else vector(row, d)
                 with cond(j, 4, 1):
                     for k in range(d):
                         put(f"x{k}", index(v, k + 1) if family else update(v, k, d))
@@ -495,16 +522,24 @@ def infer(words, n, d, m, family=False):
                 with cond(j, 3, n):
                     z = project(d, m, family)
                     sample(z)
+                    if runtime:
+                        runtime.validate_token()
                     with cond("$code", 4, "$previousCode"):
                         put("ended", one)
+                        if runtime:
+                            runtime.fault(401, stop=False)
                     put("previousCode", "$code")
                     with cond("$ended", 4, 0):
                         w = get("$vocab", "$code")
                         if family:
                             token = txt(w)
                             with cond(count(matches(token, r"\S")), 4, 0):
-                                stop(
-                                    "The output vocabulary returned empty text for token index [$code]."
+                                (
+                                    runtime.fault(301)
+                                    if runtime
+                                    else stop(
+                                        "The output vocabulary returned empty text for token index [$code]."
+                                    )
                                 )
                             with cond("$produced", 4, 0):
                                 put("answer", token)

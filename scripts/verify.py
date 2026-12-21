@@ -47,6 +47,9 @@ if Path("shortcuts/release/51").is_dir():
     subprocess.run([sys.executable, "-m", "v51.release"], check=True)
     subprocess.run([sys.executable, "-m", "v51.family"], check=True)
 
+if Path("shortcuts/release/56").is_dir():
+    subprocess.run([sys.executable, "-m", "v56.release"], check=True)
+
 for archive in generated.glob("*.shortcut.gz"):
     expanded = archive.with_suffix("")
     unpacked = gzip.decompress(archive.read_bytes())

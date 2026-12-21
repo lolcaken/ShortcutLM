@@ -13,6 +13,7 @@ def run(
     storage=None,
     fetch=None,
     events=None,
+    inject=None,
 ):
     actions = plistlib.loads(
         Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
@@ -100,6 +101,9 @@ def run(
                 execute(start, stop)
                 steps += 2
                 i = ends[i]
+            elif a == "runworkflow":
+                assert p["WFWorkflowName"] == p["WFWorkflow"]["workflowName"]
+                messages.append("launch " + p["WFWorkflowName"])
             elif a == "getitemtype":
                 out = type(val()).__name__
             elif a == "setclipboard":
@@ -184,7 +188,7 @@ def run(
             elif a == "text.split":
                 out = val("text").split(p["WFTextCustomSeparator"])
             elif a == "text.match":
-                out = re.findall(val("WFMatchTextPattern"), val("text"))
+                out = re.findall(val("WFMatchTextPattern"), str(val("text")))
             elif a == "text.changecase":
                 out = val("text").lower()
             elif a == "detect.dictionary":
@@ -233,7 +237,7 @@ def run(
                     )
                     logits.append([env[u["UUID"]] for _, u in actions[i - size : i]])
                 if a == "setvariable":
-                    env[key] = val()
+                    env[key] = val() if inject is None else inject(key, val(), env)
                 else:
                     env.setdefault(key, []).append(val())
             elif a in ("conditional", "repeat.count"):

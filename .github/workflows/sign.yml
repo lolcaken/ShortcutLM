@@ -63,3 +63,26 @@ jobs:
           done
           (cd publish && sha256sum *.shortcut *.txt > SHA256SUMS)
           gh release create v5.1.0-family.7 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Nano, Micro and Experimental" --notes "Download only the .shortcut for the model you want. Allow notifications, CDN access and Shortcuts folder access. Choose Download weights or Manual on first run. For Manual, save the matching .weights.txt file in Files first. The shortcut verifies and caches either choice. Keep the cache downloaded for offline use. Verified on macOS and with a Python action harness. Physical iPhone testing pending."
+  preview56:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Test the emitted workflows and publish the 5.6 preview
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v5.6.0-preview.1
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          python3 -m v51.family
+          python3 -m v56.release
+          python3 -m v56.test
+          git diff --exit-code benchmarks/56/native.json
+          python3 -m v56.check_downloads
+          gh release create "$tag" .cache/56/publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Compact and Direct preview" --notes "Add Nano56, Micro56 or Experimental56. Choose Compact for fewer actions or Direct for continued 5.1 weights. Download once via jsDelivr or choose Manual and select the matching file, e.g. Micro56.weights.txt for Compact or MicroDirect56.weights.txt for Direct. Keep both local copies downloaded. Self-test is under Options. Signed payloads checked on macOS. iPhone testing pending. All variants scored below 5.1 on the historical suite, despite gains on 48 new questions. Keep your 5.1 shortcut."

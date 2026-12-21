@@ -52,12 +52,7 @@ def measure(name, version):
         def append(self, z):
             super().append(time.perf_counter())
 
-    class Table(dict):
-        def __getitem__(self, k):
-            self.last = time.perf_counter()
-            return super().__getitem__(k)
-
-    table = m["rows"] = Table(m["rows"])
+    table = m["rows"]
     for q in [
         "hello",
         "how are you",
@@ -100,7 +95,11 @@ def measure(name, version):
     return dict(
         load_s=load_time,
         cold_hello_s=cold,
-        rss_KiB=resource.getrusage(resource.RUSAGE_SELF).ru_maxrss,
+        rss_KiB=(
+            int(re.search(r"VmHWM:\s+(\d+)", Path("/proc/self/status").read_text())[1])
+            if Path("/proc/self/status").exists()
+            else resource.getrusage(resource.RUSAGE_SELF).ru_maxrss
+        ),
         median120=rows,
     )
 

@@ -1,0 +1,448 @@
+{
+  "Nano": {
+    "static": 2917,
+    "limits": [
+      8,
+      127,
+      375
+    ],
+    "install_hello": 751,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 712,
+        "additional": 623
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 1646,
+        "additional": 1557
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 3165,
+        "additional": 3076
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 1721,
+        "additional": 1632
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "black",
+        "steps": 1,
+        "cached": 1246,
+        "additional": 1157
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1321,
+        "additional": 1232
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1318,
+        "additional": 1229
+      }
+    ]
+  },
+  "NanoDirect": {
+    "static": 2917,
+    "limits": [
+      8,
+      127,
+      375
+    ],
+    "install_hello": 938,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 899,
+        "additional": 810
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 2197,
+        "additional": 2108
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 4294,
+        "additional": 4205
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 2398,
+        "additional": 2309
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2902,
+        "additional": 2813
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1719,
+        "additional": 1630
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1716,
+        "additional": 1627
+      }
+    ]
+  },
+  "Micro": {
+    "static": 3189,
+    "limits": [
+      8,
+      127,
+      375
+    ],
+    "install_hello": 927,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 888,
+        "additional": 799
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 2158,
+        "additional": 2069
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 4221,
+        "additional": 4132
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 2305,
+        "additional": 2216
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "athens",
+        "steps": 1,
+        "cached": 1627,
+        "additional": 1538
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1705,
+        "additional": 1616
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 1702,
+        "additional": 1613
+      }
+    ]
+  },
+  "MicroDirect": {
+    "static": 3189,
+    "limits": [
+      8,
+      127,
+      375
+    ],
+    "install_hello": 1114,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 1075,
+        "additional": 986
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 2709,
+        "additional": 2620
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 5350,
+        "additional": 5261
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 2982,
+        "additional": 2893
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 3606,
+        "additional": 3517
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2103,
+        "additional": 2014
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2100,
+        "additional": 2011
+      }
+    ]
+  },
+  "Experimental": {
+    "static": 3621,
+    "limits": [
+      8,
+      126,
+      374
+    ],
+    "install_hello": 1103,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 1064,
+        "additional": 975
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 2670,
+        "additional": 2581
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 5277,
+        "additional": 5188
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 2889,
+        "additional": 2800
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "21",
+        "steps": 1,
+        "cached": 2022,
+        "additional": 1933
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2089,
+        "additional": 2000
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2086,
+        "additional": 1997
+      }
+    ]
+  },
+  "ExperimentalDirect": {
+    "static": 3621,
+    "limits": [
+      8,
+      126,
+      374
+    ],
+    "install_hello": 1514,
+    "logit_error_under": 1e-07,
+    "work": [
+      {
+        "prompt": "hello",
+        "reply": "hello there",
+        "steps": 2,
+        "cached": 1475,
+        "additional": 1386
+      },
+      {
+        "prompt": "how are you",
+        "reply": "i am doing well",
+        "steps": 4,
+        "cached": 3829,
+        "additional": 3740
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "air scatters blue light more than red light",
+        "steps": 8,
+        "cached": 7654,
+        "additional": 7565
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "white",
+        "steps": 1,
+        "cached": 4174,
+        "additional": 4085
+      },
+      {
+        "prompt": "wildly running 1023",
+        "reply": "11",
+        "steps": 1,
+        "cached": 2890,
+        "additional": 2801
+      },
+      {
+        "prompt": "\ud83c\udf32",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2967,
+        "additional": 2878
+      },
+      {
+        "prompt": "flurgulent?",
+        "reply": "i do not know",
+        "steps": 4,
+        "cached": 2964,
+        "additional": 2875
+      }
+    ]
+  },
+  "baseline": {
+    "Nano": [
+      {
+        "prompt": "hello",
+        "reply": "AI \u2022 hello there",
+        "cached": 848,
+        "additional": 786
+      },
+      {
+        "prompt": "how are you",
+        "reply": "AI \u2022 i am doing well",
+        "cached": 2142,
+        "additional": 2080
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "AI \u2022 air scatters blue light more than red light",
+        "cached": 4231,
+        "additional": 4169
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "AI \u2022 white",
+        "cached": 2349,
+        "additional": 2287
+      }
+    ],
+    "Micro": [
+      {
+        "prompt": "hello",
+        "reply": "AI \u2022 hello there",
+        "cached": 1024,
+        "additional": 962
+      },
+      {
+        "prompt": "how are you",
+        "reply": "AI \u2022 i am doing well",
+        "cached": 2654,
+        "additional": 2592
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "AI \u2022 air scatters blue light more than red light",
+        "cached": 5287,
+        "additional": 5225
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "AI \u2022 white",
+        "cached": 2933,
+        "additional": 2871
+      }
+    ],
+    "Experimental": [
+      {
+        "prompt": "hello",
+        "reply": "AI \u2022 hello there",
+        "cached": 1424,
+        "additional": 1362
+      },
+      {
+        "prompt": "how are you",
+        "reply": "AI \u2022 i am doing well",
+        "cached": 3774,
+        "additional": 3712
+      },
+      {
+        "prompt": "why is the sky blue",
+        "reply": "AI \u2022 air scatters blue light more than red light",
+        "cached": 7591,
+        "additional": 7529
+      },
+      {
+        "prompt": "my hat is white next what color is it",
+        "reply": "AI \u2022 white",
+        "cached": 4125,
+        "additional": 4063
+      }
+    ]
+  }
+}

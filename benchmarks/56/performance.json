@@ -1,0 +1,1163 @@
+{
+  "Nano51": {
+    "bytes": 16572933,
+    "sha256": "9f12e987564c0964053395780dc7209b67d7a82c65b1cdecc52a75275867f11a",
+    "open_and_hash_s": 0.2494368250008847,
+    "row_us": {
+      "json": 10.313530029115725,
+      "packed": 19.011516601885603,
+      "warm": 0.04492602467820461
+    },
+    "samples": [
+      {
+        "load_s": 0.24484922700139578,
+        "cold_hello_s": 0.24513280000246596,
+        "rss_KiB": 32096,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.851466666063061,
+            "first_logits_us": 36.66849988803733,
+            "total_us": 75.35950135206804,
+            "per_step_us": 37.67975067603402
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 1.8811583079999157,
+            "first_logits_us": 49.81050005881116,
+            "total_us": 190.5289991555037,
+            "per_step_us": 47.632249788875924
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.493433334573638,
+            "first_logits_us": 58.25700100103859,
+            "total_us": 338.897500114399,
+            "per_step_us": 42.362187514299876
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 5.196183337830007,
+            "first_logits_us": 70.8405004843371,
+            "total_us": 72.26100024126936,
+            "per_step_us": 72.26100024126936
+          }
+        ]
+      },
+      {
+        "load_s": 0.18286320100014564,
+        "cold_hello_s": 0.18330814400178497,
+        "rss_KiB": 31960,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.869724984416583,
+            "first_logits_us": 37.27599869307596,
+            "total_us": 76.17050141561776,
+            "per_step_us": 38.08525070780888
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 1.8907666647767958,
+            "first_logits_us": 46.962501073721796,
+            "total_us": 182.9129996622214,
+            "per_step_us": 45.72824991555535
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 2.52753331248338,
+            "first_logits_us": 58.667499615694396,
+            "total_us": 404.34899892716203,
+            "per_step_us": 50.543624865895254
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 18.30197500870175,
+            "first_logits_us": 73.07299893000163,
+            "total_us": 74.82149885618128,
+            "per_step_us": 74.82149885618128
+          }
+        ]
+      },
+      {
+        "load_s": 0.13119327099775546,
+        "cold_hello_s": 0.13166811799965217,
+        "rss_KiB": 31968,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.6846333285987687,
+            "first_logits_us": 33.16149923193734,
+            "total_us": 68.19749978603795,
+            "per_step_us": 34.098749893018976
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 1.8209083161006372,
+            "first_logits_us": 46.81399877881631,
+            "total_us": 168.4849976300029,
+            "per_step_us": 42.12124940750073
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 3.4282666698951894,
+            "first_logits_us": 65.0449983368162,
+            "total_us": 412.26249959436245,
+            "per_step_us": 51.53281244929531
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 6.04458333934114,
+            "first_logits_us": 83.0114986456465,
+            "total_us": 84.8795007186709,
+            "per_step_us": 84.8795007186709
+          }
+        ]
+      }
+    ]
+  },
+  "Nano56": {
+    "bytes": 1129227,
+    "sha256": "6449aa8b9c0809878549e4fbbd214723b2e3b7ad1668e8776805e6e068aa080f",
+    "open_and_hash_s": 0.005180202999326866,
+    "row_us": {
+      "json": 4.151722899692345,
+      "packed": 10.786170410170826,
+      "warm": 0.04239941375772105
+    },
+    "samples": [
+      {
+        "load_s": 0.03546353699857718,
+        "cold_hello_s": 0.036380319001182215,
+        "rss_KiB": 17868,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 13.905400010116864,
+            "first_logits_us": 29.208000341895968,
+            "total_us": 59.39949915045872,
+            "per_step_us": 29.69974957522936
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 6.406183335154007,
+            "first_logits_us": 35.42100057529751,
+            "total_us": 121.28250091336668,
+            "per_step_us": 30.32062522834167
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 6.717366644200713,
+            "first_logits_us": 47.51049891638104,
+            "total_us": 279.8195000650594,
+            "per_step_us": 34.977437508132425
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 11.76205835993945,
+            "first_logits_us": 61.4950004091952,
+            "total_us": 63.13450103334617,
+            "per_step_us": 63.13450103334617
+          }
+        ]
+      },
+      {
+        "load_s": 0.030668864001199836,
+        "cold_hello_s": 0.03121507000105339,
+        "rss_KiB": 17864,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.1976833472241804,
+            "first_logits_us": 27.32050052145496,
+            "total_us": 55.342999985441566,
+            "per_step_us": 27.671499992720783
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.9782250193335735,
+            "first_logits_us": 35.4369985871017,
+            "total_us": 140.3620008204598,
+            "per_step_us": 35.09050020511495
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 6.250074996690576,
+            "first_logits_us": 43.89049900055397,
+            "total_us": 247.55850063229445,
+            "per_step_us": 30.944812579036807
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.368141662785395,
+            "first_logits_us": 57.122500948025845,
+            "total_us": 58.48649925610516,
+            "per_step_us": 58.48649925610516
+          }
+        ]
+      },
+      {
+        "load_s": 0.024282571001094766,
+        "cold_hello_s": 0.024597743002232164,
+        "rss_KiB": 17864,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.8418166594832048,
+            "first_logits_us": 24.23049954813905,
+            "total_us": 48.91900061920751,
+            "per_step_us": 24.459500309603754
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.642841688308787,
+            "first_logits_us": 31.794001188245602,
+            "total_us": 105.20749856368639,
+            "per_step_us": 26.301874640921596
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.066450012236601,
+            "first_logits_us": 45.83200097840745,
+            "total_us": 289.3939999921713,
+            "per_step_us": 36.17424999902141
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 12.204566670940645,
+            "first_logits_us": 63.985000451793894,
+            "total_us": 65.70600089617074,
+            "per_step_us": 65.70600089617074
+          }
+        ]
+      }
+    ]
+  },
+  "NanoDirect56": {
+    "bytes": 2695549,
+    "sha256": "29a16d53b1508bd11e12324bfaa4470e74b3f683f2ffb7f67e89806a2022317f",
+    "open_and_hash_s": 0.01161078999939491,
+    "row_us": {
+      "json": 6.420542968399445,
+      "packed": 17.567821533504002,
+      "warm": 0.028216308400885737
+    },
+    "samples": [
+      {
+        "load_s": 0.0770872880020761,
+        "cold_hello_s": 0.07770505900043645,
+        "rss_KiB": 26488,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 2.1597999875666574,
+            "first_logits_us": 33.28300044813659,
+            "total_us": 67.55900176358409,
+            "per_step_us": 33.779500881792046
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.6196916830182695,
+            "first_logits_us": 44.417500248528086,
+            "total_us": 149.6365002822131,
+            "per_step_us": 37.40912507055327
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 17.622566671586053,
+            "first_logits_us": 61.198499679449014,
+            "total_us": 367.9664987430442,
+            "per_step_us": 45.99581234288053
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.606341659993632,
+            "first_logits_us": 76.68600119359326,
+            "total_us": 78.11749856045935,
+            "per_step_us": 78.11749856045935
+          }
+        ]
+      },
+      {
+        "load_s": 0.07097070099916891,
+        "cold_hello_s": 0.07145234899871866,
+        "rss_KiB": 26536,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2297249971500908,
+            "first_logits_us": 37.188499845797196,
+            "total_us": 75.32499876106158,
+            "per_step_us": 37.66249938053079
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 5.5034666729625314,
+            "first_logits_us": 45.62250069284346,
+            "total_us": 153.96900016639847,
+            "per_step_us": 38.49225004159962
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.119291679671733,
+            "first_logits_us": 63.66799971146975,
+            "total_us": 401.5374997834442,
+            "per_step_us": 50.19218747293053
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.636508325958857,
+            "first_logits_us": 73.02300036826637,
+            "total_us": 74.53299986082129,
+            "per_step_us": 74.53299986082129
+          }
+        ]
+      },
+      {
+        "load_s": 0.09587554199970327,
+        "cold_hello_s": 0.09723063400087995,
+        "rss_KiB": 26532,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 17.529641657650547,
+            "first_logits_us": 38.279500586213544,
+            "total_us": 77.97149919497315,
+            "per_step_us": 38.985749597486574
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.303158337075729,
+            "first_logits_us": 44.14950126374606,
+            "total_us": 148.28150051471312,
+            "per_step_us": 37.07037512867828
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.185849992509854,
+            "first_logits_us": 57.96149889647495,
+            "total_us": 342.22350041090976,
+            "per_step_us": 42.77793755136372
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 9.495833334464502,
+            "first_logits_us": 72.87349944817834,
+            "total_us": 74.50949851772748,
+            "per_step_us": 74.50949851772748
+          }
+        ]
+      }
+    ]
+  },
+  "Micro51": {
+    "bytes": 32313500,
+    "sha256": "4a1affc56d9a07bc97f4987d75022793f51f069733698eb5f7e8e655d301aa13",
+    "open_and_hash_s": 0.29582473000118625,
+    "row_us": {
+      "json": 7.943745849559036,
+      "packed": 22.520974853890152,
+      "warm": 0.028388183359595587
+    },
+    "samples": [
+      {
+        "load_s": 0.3474702090024948,
+        "cold_hello_s": 0.3479566240021086,
+        "rss_KiB": 49652,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 3.181099994738664,
+            "first_logits_us": 48.328998673241585,
+            "total_us": 107.15449934650678,
+            "per_step_us": 53.57724967325339
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.0118916533344113,
+            "first_logits_us": 66.60300095973071,
+            "total_us": 247.13950006116647,
+            "per_step_us": 61.78487501529162
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 2.8185999932854124,
+            "first_logits_us": 79.24649980850518,
+            "total_us": 560.8400006167358,
+            "per_step_us": 70.10500007709197
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 6.958083334514716,
+            "first_logits_us": 96.4539995038649,
+            "total_us": 98.11999916564673,
+            "per_step_us": 98.11999916564673
+          }
+        ]
+      },
+      {
+        "load_s": 0.29377178799768444,
+        "cold_hello_s": 0.29407077900032164,
+        "rss_KiB": 49556,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.7847583219700027,
+            "first_logits_us": 41.59600030106958,
+            "total_us": 84.7964984131977,
+            "per_step_us": 42.39824920659885
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.410374999172442,
+            "first_logits_us": 54.8209991393378,
+            "total_us": 191.24099890177604,
+            "per_step_us": 47.81024972544401
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.065816665388411,
+            "first_logits_us": 76.6139983170433,
+            "total_us": 483.8170007133158,
+            "per_step_us": 60.477125089164474
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 8.270299986179452,
+            "first_logits_us": 99.11399865814019,
+            "total_us": 100.75599857373163,
+            "per_step_us": 100.75599857373163
+          }
+        ]
+      },
+      {
+        "load_s": 0.4679405599999882,
+        "cold_hello_s": 0.4682515530003002,
+        "rss_KiB": 49656,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.7847083300778953,
+            "first_logits_us": 45.7559999631485,
+            "total_us": 93.10399946116377,
+            "per_step_us": 46.55199973058188
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 1.63623332506783,
+            "first_logits_us": 56.233498980873264,
+            "total_us": 193.94449736864772,
+            "per_step_us": 48.48612434216193
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 2.727108342999903,
+            "first_logits_us": 79.91399979800917,
+            "total_us": 492.72300020675175,
+            "per_step_us": 61.59037502584397
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 5.869291665779504,
+            "first_logits_us": 99.82249866880011,
+            "total_us": 101.57100041396916,
+            "per_step_us": 101.57100041396916
+          }
+        ]
+      }
+    ]
+  },
+  "Micro56": {
+    "bytes": 1623628,
+    "sha256": "87f092464cbb157606f17d60d3841f5260503022c4c88d54b01fc4851044741d",
+    "open_and_hash_s": 0.006693724000797374,
+    "row_us": {
+      "json": 6.200478759765815,
+      "packed": 17.652682617885773,
+      "warm": 0.03136621096189174
+    },
+    "samples": [
+      {
+        "load_s": 0.052198442001099465,
+        "cold_hello_s": 0.052552427998307394,
+        "rss_KiB": 20428,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.983866665492921,
+            "first_logits_us": 35.995499274577014,
+            "total_us": 75.42400089732837,
+            "per_step_us": 37.712000448664185
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 4.865575010626344,
+            "first_logits_us": 47.585501306457445,
+            "total_us": 169.10449812712613,
+            "per_step_us": 42.276124531781534
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 9.310358321575526,
+            "first_logits_us": 58.95049798709806,
+            "total_us": 368.0534991872264,
+            "per_step_us": 46.0066873984033
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 12.23307502489964,
+            "first_logits_us": 80.3380007710075,
+            "total_us": 81.91400047508068,
+            "per_step_us": 81.91400047508068
+          }
+        ]
+      },
+      {
+        "load_s": 0.04284724799799733,
+        "cold_hello_s": 0.0433503929998551,
+        "rss_KiB": 20424,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 2.7453583243186586,
+            "first_logits_us": 35.248498534201644,
+            "total_us": 74.41150046361145,
+            "per_step_us": 37.20575023180572
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.246716642024694,
+            "first_logits_us": 48.39449866267387,
+            "total_us": 172.3474979371531,
+            "per_step_us": 43.08687448428827
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 8.447216684241235,
+            "first_logits_us": 59.21350202697795,
+            "total_us": 347.2070002317196,
+            "per_step_us": 43.40087502896495
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.6878166510141455,
+            "first_logits_us": 81.41649959725328,
+            "total_us": 83.00199806399178,
+            "per_step_us": 83.00199806399178
+          }
+        ]
+      },
+      {
+        "load_s": 0.071994101999735,
+        "cold_hello_s": 0.07239432600181317,
+        "rss_KiB": 20428,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2460666463690966,
+            "first_logits_us": 39.28949990950059,
+            "total_us": 79.56650006235577,
+            "per_step_us": 39.783250031177886
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.2080750012634476,
+            "first_logits_us": 43.72850162326358,
+            "total_us": 144.56649842031766,
+            "per_step_us": 36.141624605079414
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.446733328222763,
+            "first_logits_us": 56.70849895977881,
+            "total_us": 349.7280013107229,
+            "per_step_us": 43.71600016384036
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 6.384299983134649,
+            "first_logits_us": 72.41549974423833,
+            "total_us": 73.79300041066017,
+            "per_step_us": 73.79300041066017
+          }
+        ]
+      }
+    ]
+  },
+  "MicroDirect56": {
+    "bytes": 3781040,
+    "sha256": "c71c8e827bc108b69bd841f6dd42793189767a700ede4a4d4b9ee2f35e6e6f62",
+    "open_and_hash_s": 0.01309782099997392,
+    "row_us": {
+      "json": 8.30410253893632,
+      "packed": 20.549123535218428,
+      "warm": 0.029538085755120846
+    },
+    "samples": [
+      {
+        "load_s": 0.10766198499914026,
+        "cold_hello_s": 0.10811087599722669,
+        "rss_KiB": 31056,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.3455666703521274,
+            "first_logits_us": 47.93900006916374,
+            "total_us": 97.65099821379408,
+            "per_step_us": 48.82549910689704
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.8488166814592355,
+            "first_logits_us": 60.786000176449306,
+            "total_us": 214.3950005120132,
+            "per_step_us": 53.5987501280033
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.617599981633248,
+            "first_logits_us": 72.21700070658699,
+            "total_us": 426.2604998075403,
+            "per_step_us": 53.28256247594254
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 18.907624992910616,
+            "first_logits_us": 107.94250010803808,
+            "total_us": 109.76899829984177,
+            "per_step_us": 109.76899829984177
+          }
+        ]
+      },
+      {
+        "load_s": 0.1296370520030905,
+        "cold_hello_s": 0.13025174700305797,
+        "rss_KiB": 31136,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2632083477607619,
+            "first_logits_us": 46.92900074587669,
+            "total_us": 94.7680000535911,
+            "per_step_us": 47.38400002679555
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.9823833150051846,
+            "first_logits_us": 60.62050124455709,
+            "total_us": 219.82450016366784,
+            "per_step_us": 54.95612504091696
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.348175000108313,
+            "first_logits_us": 80.5194995336933,
+            "total_us": 483.7555006815819,
+            "per_step_us": 60.46943758519774
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.370399998762878,
+            "first_logits_us": 106.29050120769534,
+            "total_us": 108.10999992827419,
+            "per_step_us": 108.10999992827419
+          }
+        ]
+      },
+      {
+        "load_s": 0.10501751600168063,
+        "cold_hello_s": 0.10537990200100467,
+        "rss_KiB": 31100,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2500166424918764,
+            "first_logits_us": 42.88550007913727,
+            "total_us": 86.59400009491947,
+            "per_step_us": 43.29700004745973
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 4.473049981849424,
+            "first_logits_us": 63.15199971140828,
+            "total_us": 244.63849877065513,
+            "per_step_us": 61.15962469266378
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 7.239166643557837,
+            "first_logits_us": 75.6544995965669,
+            "total_us": 456.44499914487824,
+            "per_step_us": 57.05562489310978
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 11.978516674086373,
+            "first_logits_us": 103.24299910280388,
+            "total_us": 104.8419981088955,
+            "per_step_us": 104.8419981088955
+          }
+        ]
+      }
+    ]
+  },
+  "Experimental51": {
+    "bytes": 65366236,
+    "sha256": "aff6d9e9fbad021e6e017337f215e32d24faea35a26abeca9d56c069e275a643",
+    "open_and_hash_s": 0.343623500000831,
+    "row_us": {
+      "json": 12.182065673549403,
+      "packed": 30.10477758813579,
+      "warm": 0.038373291211257765
+    },
+    "samples": [
+      {
+        "load_s": 0.4820925059975707,
+        "cold_hello_s": 0.48252429999774904,
+        "rss_KiB": 84292,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.1669749862145788,
+            "first_logits_us": 67.71649896109011,
+            "total_us": 139.3964976159623,
+            "per_step_us": 69.69824880798114
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 1.6793166651041247,
+            "first_logits_us": 87.71200009505264,
+            "total_us": 367.8465000120923,
+            "per_step_us": 91.96162500302307
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.614366667335465,
+            "first_logits_us": 105.36499939917121,
+            "total_us": 619.0924996190006,
+            "per_step_us": 77.38656245237507
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 6.483708330051741,
+            "first_logits_us": 153.6604995635571,
+            "total_us": 156.43349979654886,
+            "per_step_us": 156.43349979654886
+          }
+        ]
+      },
+      {
+        "load_s": 0.3693777280022914,
+        "cold_hello_s": 0.36973253800169914,
+        "rss_KiB": 84288,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.7676499990338925,
+            "first_logits_us": 59.49750084255356,
+            "total_us": 121.46649896749295,
+            "per_step_us": 60.73324948374648
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.237050011899555,
+            "first_logits_us": 81.07299981929827,
+            "total_us": 295.65999830083456,
+            "per_step_us": 73.91499957520864
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 2.7592833248490933,
+            "first_logits_us": 110.16999997082166,
+            "total_us": 639.4554984581191,
+            "per_step_us": 79.93193730726489
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 4.793150007268802,
+            "first_logits_us": 136.54750000569038,
+            "total_us": 138.47900117980316,
+            "per_step_us": 138.47900117980316
+          }
+        ]
+      },
+      {
+        "load_s": 0.45233218500288785,
+        "cold_hello_s": 0.4526874940020207,
+        "rss_KiB": 84284,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 0.86254164367953,
+            "first_logits_us": 66.46049951086752,
+            "total_us": 138.01149907521904,
+            "per_step_us": 69.00574953760952
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.4500750138637764,
+            "first_logits_us": 89.3694978003623,
+            "total_us": 342.5914983381517,
+            "per_step_us": 85.64787458453793
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.147883343345408,
+            "first_logits_us": 105.36650006542914,
+            "total_us": 613.0434994702227,
+            "per_step_us": 76.63043743377784
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 4.706208316444342,
+            "first_logits_us": 133.94199959293474,
+            "total_us": 136.01700084109325,
+            "per_step_us": 136.01700084109325
+          }
+        ]
+      }
+    ]
+  },
+  "Experimental56": {
+    "bytes": 2133674,
+    "sha256": "a682a3a76f18380b95b37258f17a4d3b32e692d7a37843033bf8351f81c4953e",
+    "open_and_hash_s": 0.00747033600055147,
+    "row_us": {
+      "json": 7.920216308576755,
+      "packed": 20.28293994182917,
+      "warm": 0.050721435052025754
+    },
+    "samples": [
+      {
+        "load_s": 0.048954741996567464,
+        "cold_hello_s": 0.04927984399910201,
+        "rss_KiB": 22492,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.9538500055205077,
+            "first_logits_us": 41.60249955020845,
+            "total_us": 84.20300036959816,
+            "per_step_us": 42.10150018479908
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.8950666748860385,
+            "first_logits_us": 57.07299897039775,
+            "total_us": 199.29849986510817,
+            "per_step_us": 49.82462496627704
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.202850019889108,
+            "first_logits_us": 70.7535000401549,
+            "total_us": 405.13649946660735,
+            "per_step_us": 50.64206243332592
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.190575009493235,
+            "first_logits_us": 90.98949885810725,
+            "total_us": 92.6195007195929,
+            "per_step_us": 92.6195007195929
+          }
+        ]
+      },
+      {
+        "load_s": 0.07745891399827087,
+        "cold_hello_s": 0.07782319800026016,
+        "rss_KiB": 22496,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.3606916581920814,
+            "first_logits_us": 49.139000111608766,
+            "total_us": 102.16750160907395,
+            "per_step_us": 51.083750804536976
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 2.4814083493159464,
+            "first_logits_us": 57.05550029233564,
+            "total_us": 202.5600006163586,
+            "per_step_us": 50.64000015408965
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.418083340676579,
+            "first_logits_us": 76.29650099261198,
+            "total_us": 504.13000280968845,
+            "per_step_us": 63.016250351211056
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 6.6290250288147945,
+            "first_logits_us": 93.27500083600171,
+            "total_us": 94.8074994084891,
+            "per_step_us": 94.8074994084891
+          }
+        ]
+      },
+      {
+        "load_s": 0.05331633900277666,
+        "cold_hello_s": 0.05369493699981831,
+        "rss_KiB": 22492,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2430999959178735,
+            "first_logits_us": 47.27200030174572,
+            "total_us": 96.0020006459672,
+            "per_step_us": 48.0010003229836
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 4.156499987099475,
+            "first_logits_us": 56.097998822224326,
+            "total_us": 196.23650041467045,
+            "per_step_us": 49.05912510366761
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.791241675169052,
+            "first_logits_us": 69.41050014575012,
+            "total_us": 387.9190007864963,
+            "per_step_us": 48.48987509831204
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 12.13572498575862,
+            "first_logits_us": 99.17549868987408,
+            "total_us": 100.8020008157473,
+            "per_step_us": 100.8020008157473
+          }
+        ]
+      }
+    ]
+  },
+  "ExperimentalDirect56": {
+    "bytes": 5787560,
+    "sha256": "ef9cb1ef8319a11d4573a035e722a2c4636ca8e9f529ff9a222390199a4a987a",
+    "open_and_hash_s": 0.029286753000633325,
+    "row_us": {
+      "json": 9.749922119439702,
+      "packed": 33.20849365273659,
+      "warm": 0.03366552725481142
+    },
+    "samples": [
+      {
+        "load_s": 0.17542574099934427,
+        "cold_hello_s": 0.1759296810014348,
+        "rss_KiB": 41656,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 3.720008347348388,
+            "first_logits_us": 66.0660007270053,
+            "total_us": 134.93050028046127,
+            "per_step_us": 67.46525014023064
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 5.4276833301022025,
+            "first_logits_us": 92.73400064557791,
+            "total_us": 340.32599978672806,
+            "per_step_us": 85.08149994668202
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 4.35779999558387,
+            "first_logits_us": 108.631000330206,
+            "total_us": 660.6500010093441,
+            "per_step_us": 82.58125012616802
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.317441668419633,
+            "first_logits_us": 136.54200120072346,
+            "total_us": 138.56350051355548,
+            "per_step_us": 138.56350051355548
+          }
+        ]
+      },
+      {
+        "load_s": 0.15915110700007062,
+        "cold_hello_s": 0.15963698900304735,
+        "rss_KiB": 41660,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2125083230785094,
+            "first_logits_us": 61.60399971122388,
+            "total_us": 125.20500058599282,
+            "per_step_us": 62.60250029299641
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.736341659532627,
+            "first_logits_us": 89.08100244298112,
+            "total_us": 306.77900031150784,
+            "per_step_us": 76.69475007787696
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 7.249191670174089,
+            "first_logits_us": 112.2210014727898,
+            "total_us": 709.1464995028218,
+            "per_step_us": 88.64331243785273
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 7.917866666199795,
+            "first_logits_us": 143.73399972100742,
+            "total_us": 152.99350161512848,
+            "per_step_us": 152.99350161512848
+          }
+        ]
+      },
+      {
+        "load_s": 0.15626717199847917,
+        "cold_hello_s": 0.15670093500011717,
+        "rss_KiB": 41660,
+        "median120": [
+          {
+            "q": "hello",
+            "y": "hello there",
+            "prompt_lookup_us": 1.2956000015644047,
+            "first_logits_us": 66.28799928876106,
+            "total_us": 134.9835019937018,
+            "per_step_us": 67.4917509968509
+          },
+          {
+            "q": "how are you",
+            "y": "i am doing well",
+            "prompt_lookup_us": 3.9567583371535875,
+            "first_logits_us": 82.8100000944687,
+            "total_us": 282.8505002980819,
+            "per_step_us": 70.71262507452047
+          },
+          {
+            "q": "why is the sky blue",
+            "y": "air scatters blue light more than red light",
+            "prompt_lookup_us": 5.549766683543567,
+            "first_logits_us": 116.01699952734634,
+            "total_us": 663.4185010625515,
+            "per_step_us": 82.92731263281894
+          },
+          {
+            "q": "my hat is white next what color is it",
+            "y": "white",
+            "prompt_lookup_us": 9.163674985757098,
+            "first_logits_us": 140.35749882168602,
+            "total_us": 142.61149954108987,
+            "per_step_us": 142.61149954108987
+          }
+        ]
+      }
+    ]
+  }
+}
