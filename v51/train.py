@@ -129,6 +129,7 @@ def train(name):
         best = ck["best"]
         processed = ck["tokens"]
         start -= ck["elapsed"]
+        elapsed = ck["elapsed"]
         snapshot = ck["snapshot"]
         rows, m, s = ck["state"]
         opt.load_state_dict(ck["opt"])
