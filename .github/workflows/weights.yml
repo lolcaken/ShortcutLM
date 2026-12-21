@@ -1,0 +1,31 @@
+name: Publish weight chunks
+on:
+  push:
+    branches: [main]
+    paths: ['.github/workflows/weights.yml']
+permissions:
+  contents: write
+jobs:
+  publish:
+    if: github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Publish only verified public model data under a dedicated tag
+        run: |
+          set -euo pipefail
+          tag=weights-51-r1
+          if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then exit 0; fi
+          python3 -m v51.family
+          mkdir distribution
+          for name in Nano Micro Experimental; do
+            split -b 8000000 -d --additional-suffix=.txt shortcuts/packages/$name.weights.txt distribution/$name-
+            cat distribution/$name-*.txt | cmp - shortcuts/packages/$name.weights.txt
+          done
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          export GIT_INDEX_FILE="$RUNNER_TEMP/weight-index"
+          git add -f distribution/*.txt
+          tree=$(git write-tree)
+          commit=$(git commit-tree "$tree" -m "Verified public 5.1 weights from $GITHUB_SHA")
+          git push origin "$commit:refs/tags/$tag"
