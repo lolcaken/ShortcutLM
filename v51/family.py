@@ -7,7 +7,7 @@ from v51.spec import widths
 from pathlib import Path
 import hashlib
 
-TAG = "v5.1.0-family.6"
+TAG = "v5.1.0-family.7"
 BASE = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 
 

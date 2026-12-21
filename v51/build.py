@@ -227,20 +227,28 @@ def defaults():
         put(var, number(n))
 
 
-def finish51():
-    put("answer", emit("text.trimwhitespace", WFInput=attach("$answer")))
-    for mark in [".", "?"]:
-        put(
-            "answer",
-            emit(
-                "text.replace",
-                WFInput=attach("$answer"),
-                WFReplaceTextFind=" " + mark,
-                WFReplaceTextReplace=mark,
-                WFReplaceTextRegularExpression=False,
-                WFReplaceTextCaseSensitive=True,
-            ),
-        )
+def finish51(family=False):
+    if family:
+        with cond(count(matches("$answer", r"\S")), 4, 0):
+            show(
+                "No reply text was generated. "
+                "Input tokens [$count], decoder steps [$steps], output tokens [$produced]."
+            )
+            emit("exit")
+    else:
+        put("answer", emit("text.trimwhitespace", WFInput=attach("$answer")))
+        for mark in [".", "?"]:
+            put(
+                "answer",
+                emit(
+                    "text.replace",
+                    WFInput=attach("$answer"),
+                    WFReplaceTextFind=" " + mark,
+                    WFReplaceTextReplace=mark,
+                    WFReplaceTextRegularExpression=False,
+                    WFReplaceTextCaseSensitive=True,
+                ),
+            )
     put("turns", calc("$turns+1"))
     put("history", txt("$history\nYou • $question\nAI • $answer\n"))
     put("reply", txt("AI • $answer"))
@@ -338,16 +346,18 @@ def generate(name, embedded=False, auto=False, family=False):
                         put("loaded", number(1))
                     if family:
                         notify(name, "Generating a reply on this device…")
-                    for model in models:
-                        with cond("$width", 4, widths[model]):
-                            infer(
-                                words,
-                                n,
-                                widths[model],
-                                load(model) if name != "Engine" else None,
-                                family,
-                            )
-                    finish51()
+                    if family:
+                        infer(words, n, widths[name], load(name), family=True)
+                    else:
+                        for model in models:
+                            with cond("$width", 4, widths[model]):
+                                infer(
+                                    words,
+                                    n,
+                                    widths[model],
+                                    load(model) if name != "Engine" else None,
+                                )
+                    finish51(family)
     show("Session complete.")
     if family:
         # Text parameters are token strings. Avoid single attachment coercion in Ask UI.
@@ -442,9 +452,13 @@ def infer(words, n, d, m, family=False):
     put("answer", txt(" "))
     for key in ["ended", "previousCode", "produced"]:
         put(key, zero)
+    if family:
+        put("steps", zero)
     j = put("j", one)
     with loop(calc("$count+$limit-1")):
         with cond("$ended", 4, 0):
+            if family:
+                put("steps", j)
             put("found", zero)
             with cond(j, 1, n):
                 with cond(j, 2, 1):
@@ -486,7 +500,22 @@ def infer(words, n, d, m, family=False):
                     put("previousCode", "$code")
                     with cond("$ended", 4, 0):
                         w = get("$vocab", "$code")
-                        put("answer", txt("$answer " + w))
+                        if family:
+                            token = txt(w)
+                            with cond(count(matches(token, r"\S")), 4, 0):
+                                stop(
+                                    "The output vocabulary returned empty text for token index [$code]."
+                                )
+                            with cond("$produced", 4, 0):
+                                put("answer", token)
+                            with cond("$produced", 2, 0):
+                                punctuation = count(matches(token, r"^[.?]$"))
+                                with cond(punctuation, 4, 1):
+                                    put("answer", txt("$answer" + token))
+                                with cond(punctuation, 4, 0):
+                                    put("answer", txt("$answer " + token))
+                        else:
+                            put("answer", txt("$answer " + w))
                         put("produced", calc("$produced+1"))
                         with cond(z[-1], 2, 0):
                             put("ended", one)
