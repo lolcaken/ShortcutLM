@@ -80,7 +80,9 @@ with sync_playwright() as p:
         ]:
             if not page.is_visible("nav"):
                 page.click("#expand")
-            page.click(f'#nav a[href="#{section}"]')
+            page.click(
+                "#rail .brand" if section == "home" else f'#nav a[href="#{section}"]'
+            )
             page.wait_for_selector("#" + section, state="visible")
             if section == "benchmarks":
                 for metric in [
