@@ -220,6 +220,9 @@ def save(name):
         WFWorkflowInputContentItemClasses=[],
         WFWorkflowMinimumClientVersion=900,
     )
+    if name == "MicroAuto51":
+        # Declare the file action schema so signing avoids legacy picker migrations.
+        root["WFWorkflowClientVersion"] = "3218.0.4.100"
     Path("shortcuts/generated/" + name + ".shortcut").write_bytes(
         plistlib.dumps(root, fmt=plistlib.FMT_BINARY)
     )
