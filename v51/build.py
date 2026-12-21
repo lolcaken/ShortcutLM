@@ -110,7 +110,7 @@ def manager(models):
         emit("exit")
 
 
-def home():
+def home(family=False):
     with menu(
         "ShortcutLM 5.1 • $model\nOffline • $limit output tokens",
         [
@@ -124,8 +124,11 @@ def home():
         ],
     ) as choose:
         choose("Chat with AI")
-        put("question", ask("Chat with AI • Ask a short question"))
-        put("send", number(1))
+        if family:
+            put("again", number(1))
+        else:
+            put("question", ask("Chat with AI • Ask a short question"))
+            put("send", number(1))
         choose("Example prompts")
         samples = [
             "Hello",
@@ -254,10 +257,14 @@ def finish51():
         emit("exit")
 
 
-def generate(name, embedded=False, auto=False):
+def generate(name, embedded=False, auto=False, family=False):
     A.clear()
     models = list(widths) if name == "Engine" else [name]
-    if embedded:
+    from v51.family import setup, notify
+
+    if family:
+        setup(name)
+    elif embedded:
         put("model", txt(name))
         put("width", number(widths[name]))
         put("params", number(metadata(name)["parameters"]))
@@ -276,6 +283,8 @@ def generate(name, embedded=False, auto=False):
     put("history", txt(" "))
     for key in ["turns", "again", "loaded"]:
         put(key, number(0))
+    if family:
+        put("again", number(1))
     if auto:
         guard(value("$weights", "width"), 64, "Micro width")
         guard(
@@ -287,11 +296,17 @@ def generate(name, embedded=False, auto=False):
     with loop(100):
         put("send", number(0))
         with cond("$again", 4, 0):
-            home()
+            home(family)
         with cond("$again", 2, 0):
             put(
                 "question",
-                ask("Chat with Micro • Enter a message" if auto else "Next question"),
+                ask(
+                    "Chat with " + name + " • Enter a message"
+                    if family
+                    else (
+                        "Chat with Micro • Enter a message" if auto else "Next question"
+                    )
+                ),
             )
             put("send", "$again")
             put("again", number(0))
@@ -321,6 +336,8 @@ def generate(name, embedded=False, auto=False):
                         put("vocab", value("$weights", "outputs"))
                         guard(count("$vocab"), 2048, "Vocabulary")
                         put("loaded", number(1))
+                    if family:
+                        notify(name, "Generating a reply on this device…")
                     for model in models:
                         with cond("$width", 4, widths[model]):
                             infer(
@@ -328,14 +345,31 @@ def generate(name, embedded=False, auto=False):
                                 n,
                                 widths[model],
                                 load(model) if name != "Engine" else None,
+                                family,
                             )
                     finish51()
     show("Session complete.")
-    save("MicroAuto51" if auto else name + "51")
+    if family:
+        # Text parameters are token strings. Avoid single attachment coercion in Ask UI.
+        for action in A:
+            params = action["WFWorkflowActionParameters"]
+            if action["WFWorkflowActionIdentifier"].endswith(
+                (".text.changecase", ".text.match")
+            ):
+                field = params["text"]
+                if field.get("WFSerializationType") == "WFTextTokenAttachment":
+                    params["text"] = {
+                        "WFSerializationType": "WFTextTokenString",
+                        "Value": {
+                            "string": "\ufffc",
+                            "attachmentsByRange": {"{0, 1}": field["Value"]},
+                        },
+                    }
+    save("Family" + name + "51" if family else "MicroAuto51" if auto else name + "51")
     print(name, len(A), bounds(A), flush=True)
 
 
-def project(d, m):
+def project(d, m, family=False):
     # Explicit numeric substitutions. The universal path takes all projections
     # from the selected model. Dedicated builds fold them into expressions.
     hidden = []
@@ -344,6 +378,8 @@ def project(d, m):
             f"({m['mix'][k]:.6f})" if m else "(" + index("$mix", k + 1) + "/1000000)"
         )
         x = f"($x{k}+($x{(k-1)%d})*{weight})"
+        if family:
+            x = f"(($x{k}-50)+($x{(k-1)%d}-50)*{weight})"
         hidden.append(calc(f"(abs({x})+{x})/20"))
     sums = []
     for j in range(12):
@@ -387,7 +423,7 @@ def sample(z):
                 put("code", calc("$code+$flip"))
 
 
-def infer(words, n, d, m):
+def infer(words, n, d, m, family=False):
     one = number(1)
     zero = number(0)
     if not m:
@@ -429,14 +465,21 @@ def infer(words, n, d, m):
                 v = vector(value(parse("$active"), "n"), d)
                 with cond(j, 4, 1):
                     for k in range(d):
-                        put(f"x{k}", update(v, k, d))
+                        put(f"x{k}", index(v, k + 1) if family else update(v, k, d))
                 with cond(j, 2, 1):
                     for k in range(d):
                         b = index(v, k + 1)
                         g = index(v, d + k + 1)
-                        put(f"x{k}", calc(f"($x{k})*({g}-100)/70+({b}-150)"))
+                        put(
+                            f"x{k}",
+                            calc(
+                                f"(($x{k})-50)*({g})/70+({b})"
+                                if family
+                                else f"($x{k})*({g}-100)/70+({b}-150)"
+                            ),
+                        )
                 with cond(j, 3, n):
-                    z = project(d, m)
+                    z = project(d, m, family)
                     sample(z)
                     with cond("$code", 4, "$previousCode"):
                         put("ended", one)

@@ -1,0 +1,77 @@
+{
+  "Nano": {
+    "serialized": 1039,
+    "samples": [
+      {
+        "prompt": "hello",
+        "answer": "hello there",
+        "actions": 831
+      },
+      {
+        "prompt": "why is the sky blue",
+        "answer": "air scatters blue light more than red light",
+        "actions": 4128
+      },
+      {
+        "prompt": "How are you?",
+        "answer": "i am doing well",
+        "actions": 2093
+      },
+      {
+        "prompt": "my hat is red",
+        "answer": "animal",
+        "actions": 1146
+      }
+    ]
+  },
+  "Micro": {
+    "serialized": 1175,
+    "samples": [
+      {
+        "prompt": "hello",
+        "answer": "hello there",
+        "actions": 1007
+      },
+      {
+        "prompt": "why is the sky blue",
+        "answer": "air scatters blue light more than red light",
+        "actions": 5184
+      },
+      {
+        "prompt": "How are you?",
+        "answer": "i am doing well",
+        "actions": 2605
+      },
+      {
+        "prompt": "my hat is red",
+        "answer": "animal",
+        "actions": 1410
+      }
+    ]
+  },
+  "Experimental": {
+    "serialized": 1471,
+    "samples": [
+      {
+        "prompt": "hello",
+        "answer": "hello there",
+        "actions": 1407
+      },
+      {
+        "prompt": "why is the sky blue",
+        "answer": "air scatters blue light more than red light",
+        "actions": 7488
+      },
+      {
+        "prompt": "How are you?",
+        "answer": "i am doing well",
+        "actions": 3725
+      },
+      {
+        "prompt": "my hat is red",
+        "answer": "no",
+        "actions": 1965
+      }
+    ]
+  }
+}

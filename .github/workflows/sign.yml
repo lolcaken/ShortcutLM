@@ -37,3 +37,29 @@ jobs:
           cp shortcuts/release/MicroAuto51.shortcut publish/
           (cd publish && sha256sum MicroAuto51.shortcut Micro51.weights.txt > SHA256SUMS)
           gh release create v5.1.0-micro-auto.1 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Micro Auto" --notes "Install only MicroAuto51.shortcut. The first run fetches the 42.7 MB Micro weights from this release and asks for Shortcuts folder access. Later runs use the verified cache. Keep the cached file downloaded for offline use. Physical iPhone testing pending."
+  family:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Publish 5.1 family after numerical checks
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          if gh release view v5.1.0-family.1 >/dev/null 2>&1; then exit 0; fi
+          python3 -m v51.family
+          python3 -m v51.test_family
+          git diff --exit-code benchmarks/51/family.json
+          mkdir publish
+          for name in Nano Micro Experimental; do
+            cp shortcuts/release/Family${name}51.shortcut publish/$name.shortcut
+            cp shortcuts/packages/$name.weights.txt publish/
+          done
+          (cd publish && sha256sum *.shortcut *.txt > SHA256SUMS)
+          gh release create v5.1.0-family.1 publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Nano, Micro and Experimental" --notes "Download only the .shortcut for the model you want. Allow notifications, GitHub access and Shortcuts folder access. A single initial download sets up the local weights. Keep the cache downloaded for offline use. Verified on macOS and with a Python action harness. Physical iPhone testing pending."

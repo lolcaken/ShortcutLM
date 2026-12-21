@@ -12,6 +12,7 @@ def run(
     projection_size=None,
     storage=None,
     fetch=None,
+    events=None,
 ):
     actions = plistlib.loads(
         Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
@@ -144,16 +145,23 @@ def run(
             elif a == "date":
                 out = "time"
             elif a == "ask":
+                if events is not None:
+                    events.append(("ask", val("WFAskActionPrompt")))
                 out = next(inputs, 0)
             elif a == "file.select":
                 out = next(inputs)
             elif a == "detect.text":
                 out = val()
+            elif a == "notification":
+                if events is not None:
+                    events.append(("status", val("WFNotificationActionBody")))
             elif a == "downloadurl":
                 assert p["WFHTTPMethod"] == "GET" and fetch is not None
                 out = fetch(p["WFURL"])
             elif a == "documentpicker.open":
-                assert p["WFShowFilePicker"] is False and p["WFGetFolderContents"] is False
+                assert (
+                    p["WFShowFilePicker"] is False and p["WFGetFolderContents"] is False
+                )
                 assert storage is not None and not p["WFFileErrorIfNotFound"]
                 out = storage.get(p["WFGetFilePath"])
             elif a == "documentpicker.save" and not p["WFAskWhereToSave"]:

@@ -17,6 +17,7 @@ documentpicker.save WFAskWhereToSave WFInput WFSaveFileOverwrite
 file.select SelectMultiple
 documentpicker.open WFGetFilePath WFFileErrorIfNotFound WFShowFilePicker WFFile WFGetFolderContents
 downloadurl WFURL WFHTTPMethod
+notification WFNotificationActionTitle WFNotificationActionBody WFNotificationActionSound
 detect.text WFInput
 hash WFInput WFHashType
 text.match WFMatchTextPattern text
