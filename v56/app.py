@@ -37,7 +37,7 @@ def main_menu():
         "Done",
     ]
     with menu(
-        "ShortcutLM 5.6  /  $model\n$status · $storageMode · $mode", options
+        "ShortcutLM 5.6 p3  /  $model\n$status · $storageMode · $mode", options
     ) as c:
         c(options[0])
         new_chat()
@@ -80,7 +80,8 @@ def manager(meta):
     with menu("$model\n$list", titles) as c:
         c(titles[0])
         with menu(
-            "Available • select one model", [label(n) for n in names] + ["Back"]
+            "Compact • smaller and faster\nDirect • continued from 5.1\nBoth learned from SmolLM2.",
+            [label(n) for n in names] + ["Back"],
         ) as variant:
             for i, n in enumerate(names, 1):
                 variant(label(n))
@@ -129,7 +130,10 @@ def settings(g):
         "Reset & Recovery",
         "Back",
     ]
-    with menu("$model · $limit tokens · $mode", titles) as c:
+    sett("settingsHeader", "$model · $limit tokens · $mode")
+    with cond("$pauseSettings", 4, 1):
+        sett("settingsHeader", "$settingsHeader\nSettings apply to this session only")
+    with menu("$settingsHeader", titles) as c:
         c(titles[0])
         go(PREFS)
         with menu(
@@ -191,6 +195,7 @@ def settings(g):
                 opt(title)
                 with cond("$autosave", 4, 1 - k):
                     setn("autosave", k)
+                    setn("pauseHistory", 0)
                     setn("dirty", 1)
                     empty_chat()
                     setn("historyReady", 0)
@@ -218,20 +223,22 @@ def settings(g):
                 init_settings()
                 select(1)
                 setn("settingsBlocked", 0)
+                setn("pauseSettings", 0)
                 setn("safe", 0)
                 empty_chat()
                 setn("historyReady", 0)
                 yes("Back")
             opt("Clear Chat History")
             with menu(
-                "Clear both saved chat copies and this session? Exported files stay in Files.",
+                "Clear current chat files and this session? Older backups and exports stay in Files.",
                 ["Clear Both Copies", "Back"],
             ) as yes:
                 yes("Clear Both Copies")
                 empty_chat()
                 setn("historyBlocked", 0)
                 setn("historyReady", 1)
-                g.persist(False)
+                setn("pauseHistory", 0)
+                g.persist(False, clearing=True)
                 yes("Back")
             opt("Safe Mode")
             setn("safe", 1)
@@ -326,7 +333,7 @@ def controls():
         c("Main Menu")
         go(MAIN)
         c("Done")
-        emit("exit")
+        setn("quit", 1)
 
 
 def message(g):
@@ -387,17 +394,12 @@ def finish(g):
     sett("reply", "$model\n$answer")
     with cond("$details", 4, 1):
         sett("reply", "$reply\n$count in · $produced out")
-    with cond("$safe", 4, 0):
-        with cond("$autosave", 4, 1):
-            with cond("$historyBlocked", 4, 0):
-                g.persist(False)
-    with cond("$autosave", 4, 0):
-        g.mark()
-    with cond("$autosave", 4, 1):
-        with cond("$safe", 4, 1):
-            g.mark()
-        with cond("$historyBlocked", 4, 1):
-            g.mark()
+    with cond("$pauseHistory", 4, 1):
+        sett("reply", "$reply\nSession only · history save paused")
+    # No history operation may gate displaying an answer. Commit after the
+    # user acknowledges the reply, including Done from the reply menu.
+    with cond("$stream", 4, 0):
+        setn("openControls", 1)
     setn("regen", 0)
     setn("fresh", 0)
     go(REPLY)
@@ -440,6 +442,7 @@ def generate():
     sett("reply", " ")
     setn("regen", 0)
     with loop(400):
+        setn("openControls", 0)
         put("page", "$screen")
         go(MAIN)
         with cond("$page", 4, MAIN):
@@ -459,6 +462,8 @@ def generate():
                 sett("storageMode", "Auto-save")
             with cond("$historyBlocked", 4, 1):
                 sett("storageMode", "Save blocked")
+            with cond("$pauseHistory", 4, 1):
+                sett("storageMode", "Save paused")
             with cond("$safe", 4, 1):
                 sett("mode", "Safe · greedy 16")
                 sett("storageMode", "Saving off")
@@ -472,7 +477,7 @@ def generate():
         with cond("$page", 4, STATUS):
             monitor(g, meta)
         with cond("$page", 4, REPLY):
-            controls()
+            setn("openControls", 1)
         for page in (CHAT, HISTORY):
             with cond("$page", 4, page):
                 with cond("$historyReady", 4, 0):
@@ -533,7 +538,12 @@ def generate():
             with cond("$safe", 4, 1):
                 setn("temp", 0)
                 setn("limit", 16)
-            g.mark("inference")
+            with cond("$safe", 4, 0):
+                with cond("$autosave", 4, 1):
+                    with cond("$historyBlocked", 4, 0):
+                        with cond("$pauseHistory", 4, 0):
+                            setn("saveTurn", 1)
+                            g.mark("turn")
             announce("ShortcutLM", "Generating on this device…")
             setn("clockReady", 0)
             setn("timeValid", 1)
@@ -565,6 +575,13 @@ def generate():
                 put("limit", "$saveLimit")
                 put("temp", "$saveTemp")
             finish(g)
+        with cond("$openControls", 4, 1):
+            controls()
+        with cond("$saveTurn", 4, 1):
+            g.persist(False)
+            setn("saveTurn", 0)
+        with cond("$quit", 4, 1):
+            emit("exit")
         with cond("$dirty", 4, 1):
             sett("mode", "Normal")
             with cond("$debug", 4, 1):
@@ -575,7 +592,8 @@ def generate():
                 with cond("$tier", 4, i):
                     sett("model", label(n))
             with cond("$settingsBlocked", 4, 0):
-                g.persist(True)
+                with cond("$pauseSettings", 4, 0):
+                    g.persist(True)
             with cond("$settingsBlocked", 4, 1):
                 show("Session change only. Reset settings to repair storage.")
             setn("dirty", 0)

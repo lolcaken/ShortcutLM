@@ -101,10 +101,10 @@ jobs:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          tag=v5.6.0-preview.2
+          tag=v5.6.0-preview.3
           if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
           python3 -m v56.app_release
           python3 -m v56.test_app
           python3 -m v56.check_downloads
           (cd .cache/56/shared && sha256sum -c SHA256SUMS)
-          gh release create "$tag" .cache/56/shared/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Shared interface test preview" --notes "Physical iPhone testing pending. Keep 5.1. Add ShortcutLM56.shortcut, then choose New Chat for Nano Compact or Model Manager to switch. Choose Download weights or Manual. The previous and current chat are automatically saved as readable files in the Shortcuts folder, which may sync with iCloud. Choose Settings → Storage → Session only before chatting to opt out. Type /menu after an answer for controls. System Status → Refresh Status requests battery and timing data. CPU, RAM and free space are unavailable. These are the same six students as preview 1. They improved on 48 prompts and regressed on the historical suite. See docs/V56.md on main for validation and migration."
+          gh release create "$tag" .cache/56/shared/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Chat and settings save fix" --notes "Replace ShortcutLM56 and check for 5.6 p3. All six weight packages are unchanged. Replies appear before history is saved. Failed history or settings verification pauses further saves of that kind for the session. Weight verification remains mandatory. Chat files are readable and may sync with iCloud. Use Settings → Storage → Session only to opt out. Type /menu after a reply to access controls. Signed payload checked on macOS. Physical iPhone validation is pending. Keep 5.1."

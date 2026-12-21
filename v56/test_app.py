@@ -94,7 +94,7 @@ def matrix():
         s = {}
         switch = ["Model Manager", "Switch Model", v]
         play(s, *switch, "Done")
-        assert CONFIG in s and s[CONFIG] == s[CONFIG + ".bak"]
+        assert CONFIG in s and s[CONFIG] == s[backup(CONFIG)]
         cache = cache_name(n, meta[n])
         for args in [
             ["New Chat", "Cancel"],
@@ -219,8 +219,12 @@ def matrix():
         )[0]
         assert cont[-1] == predict(m, "my hat is red next " + question)
         assert s[CHAT].count("You · " + question) == 1
-        play(s, "New Chat", "hello", CANCEL)
-        assert orig != s[CHAT] and "hello" in s[CHAT]
+        committed = s[CHAT]
+        cancelled = play(s, "New Chat", "hello", CANCEL)
+        assert any(
+            event[0] == "ask" and "hello there" in event[1] for event in cancelled[1]
+        )
+        assert orig != committed and s[CHAT] == committed
         settings(s, "Conversation", "Context", "Current message only")
         warm = []
         for q in cases[:3]:
@@ -235,11 +239,11 @@ def matrix():
         assert (
             "Recovered" in play(s, "Chat History", "Current Chat", "Back", "Done")[0][0]
         )
-        s[CHAT + ".bak"] = "bad too"
+        s[backup(CHAT)] = "bad too"
         assert "SLM-500" in play(s, "New Chat", "hello", "/menu", "Done")[0][0]
         assert s[CHAT] == "bad history"
         settings(s, "Reset & Recovery", "Clear Chat History", "Clear Both Copies")
-        assert s[CHAT] == s[CHAT + ".bak"] and "You ·" not in s[CHAT]
+        assert s[CHAT] == s[backup(CHAT)] and "You ·" not in s[CHAT]
         for battery, times, expect in [
             (83, ["12000", "14000", "now"], "1 tokens/s"),
             (None, [None, None, "later"], "N/A"),
@@ -332,12 +336,116 @@ def matrix():
         recovered = dict(torn)
         play(recovered, "New Chat", "hello", "/menu", "Done")
         assert recovered[cache] == raw[n]
+        storage_regressions(play, settings, s)
     exercise_options(play, settings, s, raw)
     missing = branches - hits
     print("menu coverage", len(hits), len(branches), sorted(missing)[:8])
     assert not missing
     results.update(actions=static, bounds=limits, branches=len(branches), **suite)
     return results
+
+
+def storage_regressions(play, settings, s):
+    # The iPhone symptom can be reproduced with a text-only file provider.
+    class Provider(dict):
+        fault = None
+        behaviour = "partial"
+
+        def __init__(self, base):
+            super().__init__(base)
+            self.writes = []
+            self.stale = False
+
+        def __setitem__(self, k, v):
+            self.writes.append(k)
+            if k == self.fault:
+                if self.behaviour == "missing":
+                    return
+                if self.behaviour == "partial":
+                    v = "partial"
+                if self.behaviour == "stale":
+                    self.stale = True
+            super().__setitem__(k if k.endswith(".txt") else k + ".txt", v)
+
+        def get(self, k, default=None):
+            if self.stale and k == self.fault:
+                self.stale = False
+                return "stale text"
+            return super().get(k, default)
+
+    def counts(d):
+        return settings(d, "Generation", "Show Token Counts", "Show")
+
+    def chat(d):
+        return play(d, "New Chat", "hello", "/menu", "Copy Response", "Done")
+
+    d = Provider(s)
+    assert "SLM-601" not in str(counts(d))
+    result, events, _ = chat(d)
+    assert result[-1] == "hello there" and "1 in · 2 out" in str(events)
+    assert all(k.endswith(".txt") for k in d.writes)
+    assert d[CHAT] == d[backup(CHAT)] and d[CONFIG] == d[backup(CONFIG)]
+    # Preview 2 backup can be opened even if the primary file went missing.
+    legacy = dict(d)
+    for key in [CHAT, CONFIG]:
+        del legacy[key]
+        legacy[key + ".bak"] = legacy.pop(backup(key))
+    assert "Recovered" in str(
+        play(legacy, "Chat History", "Current Chat", "Back", "Done")[0]
+    )
+
+    for key in [CHAT, CONFIG]:
+        for location in [key, backup(key)]:
+            for problem in ["partial", "missing", "stale"]:
+                broken = Provider(s)
+                broken.fault = location
+                broken.behaviour = problem
+                broken.pop(location, None)
+                if key == CONFIG:
+                    output, ev, _ = play(
+                        broken,
+                        "Settings",
+                        "Generation",
+                        "Show Token Counts",
+                        "Show",
+                        "Back",
+                        "New Chat",
+                        "hello",
+                        "/menu",
+                        "Copy Response",
+                        "Done",
+                    )
+                    assert "1 in · 2 out" in str(ev)
+                else:
+                    output, ev, _ = play(
+                        broken,
+                        "New Chat",
+                        "hello",
+                        "hello",
+                        "/menu",
+                        "Copy Response",
+                        "Done",
+                    )
+                assert output[-1] == "hello there" and "SLM-204" not in str(output)
+                error = "SLM-501" if key == CHAT else "SLM-601"
+                assert (error in str(output + ev)) == (problem != "stale"), (
+                    problem,
+                    location,
+                    ev,
+                )
+                if problem != "stale" and location == backup(key):
+                    assert key not in broken.writes
+                if key == CHAT and problem != "stale":
+                    assert broken.writes.count(location) == 1
+    # End the turn with Done in reply-menu mode. Changes must still commit.
+    settings(d, "Conversation", "Reply Controls", "Reply menu")
+    play(d, "New Chat", "why is the sky blue", "Done")
+    assert "why is the sky blue" in d[CHAT]
+    # Chat persistence stays opt-out. No post-message file write in Session only.
+    settings(d, "Storage", "Session only")
+    d.writes.clear()
+    play(d, "New Chat", "hello", "Done")
+    assert CHAT not in d.writes and backup(CHAT) not in d.writes
 
 
 def exercise_options(play, settings, s, raw):
@@ -415,18 +523,20 @@ def exercise_options(play, settings, s, raw):
         settings(s, "Reset & Recovery", t, "Back")
     settings(s, "Reset & Recovery", "Back")
     play(s, "Settings", "Reset & Recovery", "Safe Mode", "Done")
-    s[CONFIG] = s[CONFIG + ".bak"] = "invalid"
+    s[CONFIG] = s[backup(CONFIG)] = "invalid"
     assert "SLM-600" in play(s, "Done")[0][0]
     settings(s, "Reset & Recovery", "Restore Defaults", "Reset Settings")
-    assert s[CONFIG] == s[CONFIG + ".bak"] != "invalid"
+    assert s[CONFIG] == s[backup(CONFIG)] != "invalid"
 
     class Torn(dict):
         def __setitem__(self, k, v):
             super().__setitem__(k, "partial" if k == CHAT else v)
 
     crash = Torn()
-    res = play(crash, "New Chat", "Download weights", "hello")[0]
-    assert "SLM-204" in res[-1]
+    res, events, _ = play(
+        crash, "New Chat", "Download weights", "hello", "/menu", "Copy Response", "Done"
+    )
+    assert res[-1] == "hello there" and "SLM-501" in str(events)
     assert (
         "Recovered"
         in play(dict(crash), "Chat History", "Current Chat", "Back", "Done")[0][0]

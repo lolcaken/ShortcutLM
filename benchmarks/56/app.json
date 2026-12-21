@@ -1,71 +1,71 @@
 {
   "Nano": {
-    "install": 1145,
-    "cached_copy": 1165,
+    "install": 1247,
+    "cached_copy": 1265,
     "additional": [
-      743,
-      3196,
-      1677
+      789,
+      3242,
+      1723
     ],
     "max_error": 8.881784197001252e-15
   },
   "NanoDirect": {
-    "install": 1332,
-    "cached_copy": 1352,
+    "install": 1434,
+    "cached_copy": 1452,
     "additional": [
-      930,
-      4325,
-      2228
+      976,
+      4371,
+      2274
     ],
     "max_error": 7.105427357601002e-15
   },
   "Micro": {
-    "install": 1321,
-    "cached_copy": 1341,
+    "install": 1423,
+    "cached_copy": 1441,
     "additional": [
-      919,
-      4252,
-      2189
+      965,
+      4298,
+      2235
     ],
     "max_error": 1.4210854715202004e-14
   },
   "MicroDirect": {
-    "install": 1508,
-    "cached_copy": 1528,
+    "install": 1610,
+    "cached_copy": 1628,
     "additional": [
-      1106,
-      5381,
-      2740
+      1152,
+      5427,
+      2786
     ],
     "max_error": 7.105427357601002e-15
   },
   "Experimental": {
-    "install": 1497,
-    "cached_copy": 1517,
+    "install": 1599,
+    "cached_copy": 1617,
     "additional": [
-      1095,
-      5308,
-      2701
+      1141,
+      5354,
+      2747
     ],
     "max_error": 7.105427357601002e-15
   },
   "ExperimentalDirect": {
-    "install": 1908,
-    "cached_copy": 1928,
+    "install": 2010,
+    "cached_copy": 2028,
     "additional": [
-      1506,
-      7685,
-      3860
+      1552,
+      7731,
+      3906
     ],
     "max_error": 1.4210854715202004e-14
   },
-  "actions": 8952,
+  "actions": 9502,
   "bounds": [
     8,
     127,
     375
   ],
   "branches": 117,
-  "sessions": 447,
+  "sessions": 561,
   "cancellations": 31
 }

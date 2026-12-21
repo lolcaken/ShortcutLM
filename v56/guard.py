@@ -48,6 +48,16 @@ errors = {
         "Unrecognized or damaged transcript.",
         "Select a complete 5.6 transcript. Session unchanged.",
     ),
+    501: (
+        "history",
+        "Chat save could not be confirmed.",
+        "Chat remains available in this session. Export the transcript before leaving.",
+    ),
+    601: (
+        "settings",
+        "Settings save could not be confirmed.",
+        "Changes work in this session. Check them again after reopening.",
+    ),
     600: ("settings", "Invalid settings.", "Restore defaults or use Safe mode."),
     700: (
         "startup",
@@ -63,14 +73,18 @@ def report(name, code, stage=None):
     )
     return dict(
         protocol=1,
-        status="warning" if code in (302, 401, 700) else "error" if code else "ok",
+        status=(
+            "warning"
+            if code in (302, 401, 501, 601, 700)
+            else "error" if code else "ok"
+        ),
         code=f"SLM-{code:03d}",
         stage=stage or default,
         model=name,
         version="5.6",
         message=message,
         hint=hint,
-        retryable=code in (100, 200, 201, 204, 302, 400, 401, 500, 600, 700),
+        retryable=code in (100, 200, 201, 204, 302, 400, 401, 500, 501, 600, 601, 700),
         diagnostic_id=f"56-{name}-{code:03d}",
     )
 

@@ -5,7 +5,7 @@ from pathlib import Path
 from v56.app import generate, KEY
 from v56.weights import names, dest
 
-TAG = "v5.6.0-preview.2"
+TAG = "v5.6.0-preview.3"
 URL = "https://github.com/lolcaken/ShortcutLM/releases/download/" + TAG + "/"
 publish = Path(".cache/56/shared")
 
@@ -13,11 +13,11 @@ publish = Path(".cache/56/shared")
 def package():
     generate()
     release = Path("shortcuts/release")
-    raw = b"".join(p.read_bytes() for p in sorted((release / "56app").glob("Shared.*")))
+    raw = b"".join(p.read_bytes() for p in sorted((release / "56app3").glob("Shared.*")))
     assert (
         raw.startswith(b"AEA1")
         and hashlib.sha256(raw).hexdigest()
-        == "3fb674b7a3602d97d98b4105c1828ab486ddf845fe032fd952c57dad9cf2d77f"
+        == "030a2a15ccd35dd7e29b8a38fd16cf3b9938cafe892d43708515b80d9878c57e"
     )
     signed = release / (KEY + ".shortcut")
     if signed.exists():

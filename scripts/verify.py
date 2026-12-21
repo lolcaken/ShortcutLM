@@ -50,7 +50,7 @@ if Path("shortcuts/release/51").is_dir():
 if Path("shortcuts/release/56").is_dir():
     subprocess.run([sys.executable, "-m", "v56.release"], check=True)
 
-if Path("shortcuts/release/56app").is_dir():
+if Path("shortcuts/release/56app3").is_dir():
     subprocess.run([sys.executable, "-m", "v56.app_release"], check=True)
 
 for archive in generated.glob("*.shortcut.gz"):

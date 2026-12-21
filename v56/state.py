@@ -65,6 +65,18 @@ def shape(body, config):
     )
 
 
+def backup(path):
+    # Save File may add a text extension when its input is text.
+    return path + ".bak.txt"
+
+
+def same_hash(left, right):
+    # Only the input contains magic variables. The pattern is constant.
+    # Fail closed even if both hash outputs are empty.
+    pair = txt(left + ":" + right)
+    return count(matches(pair, r"(?i)^\s*([0-9a-f]{64})\s*:\s*\1\s*$"))
+
+
 def init_settings():
     defaults()
     for k, n in [
@@ -92,16 +104,26 @@ class Session(Guard):
         write(self.journal, txt(stage + "|$lastError"))
 
     def verify_saved(self, path, sha):
-        fd = read(path)
+        # Never replace verified in-memory bytes with an untrusted disk read.
         setn("verified", 0)
-        with has(fd):
-            verify(fd, sha)
+        for _ in range(2):
+            with cond("$verified", 4, 0):
+                fd = read(path)
+                with has(fd):
+                    contents = text_of(fd)
+                    with has(contents):
+                        put("verified", matches_digest(contents, sha))
 
     def fault(self, code, stop=True):
         sett("lastError", f"SLM-{code:03d}")
         if code == 401:
             setn("timeValid", 0)
         item = report("$model", code)
+        if code == 204:
+            item["message"] = "The saved weight file failed verification."
+            item["hint"] = (
+                "Open Model Manager and verify the model again. No unverified weights were loaded."
+            )
         if code == 100:
             item["hint"] = (
                 "Use up to $cap tokens including context. Start New Chat to reset it."
@@ -130,6 +152,10 @@ class Session(Guard):
             "regen",
             "fresh",
             "clockReady",
+            "pauseHistory",
+            "pauseSettings",
+            "saveTurn",
+            "quit",
         ]:
             setn(key, 0)
         sett("lastError", "None")
@@ -145,7 +171,14 @@ class Session(Guard):
             x = text_of(f)
             with cond(ismatch(x, r"^[a-z]+[|](?:None|SLM-[0-9]{3})$"), 4, 1):
                 put("lastError", item(split(x, "|"), 2))
-            with cond(ismatch(x, r"^idle[|](?:None|SLM-[0-9]{3})$"), 4, 0):
+            with cond(ismatch(x, r"^turn[|]"), 4, 1):
+                # Cancel in Ask for Input stops iOS before a turn can be committed.
+                announce(
+                    "ShortcutLM",
+                    "Last turn was cancelled or interrupted. Your previous saved chat is available if present.",
+                )
+                self.mark()
+            with cond(ismatch(x, r"^(?:idle|turn)[|](?:None|SLM-[0-9]{3})$"), 4, 0):
                 self.fault(700, False)
                 for stage in [
                     "weights",
@@ -167,7 +200,7 @@ class Session(Guard):
         code = 600 if config else 500
         setn("valid", 0)
         setn("damaged", 0)
-        for which, f in enumerate([path, path + ".bak"]):
+        for which, f in enumerate([path, backup(path), path + ".bak"]):
             with cond("$valid", 4, 0):
                 fd = read(f)
                 with has(fd):
@@ -180,15 +213,7 @@ class Session(Guard):
                         with cond(shape(body, config), 4, 1):
                             entries = split(body, SEP)
                             with cond(count(entries), 4, 10 if config else 5):
-                                with cond(
-                                    count(
-                                        matches(
-                                            checksum, fmt("(?i)^" + digest(body) + "$")
-                                        )
-                                    ),
-                                    4,
-                                    1,
-                                ):
+                                with cond(same_hash(checksum, digest(body)), 4, 1):
                                     if config:
                                         for i, k in enumerate(fields, 2):
                                             put(k, calc(item(entries, i) + "+0"))
@@ -216,27 +241,60 @@ class Session(Guard):
         if not config:
             setn("historyReady", 1)
 
-    def persist(self, config):
+    def save_problem(self, config, clearing):
+        code = 601 if config else 501
+        setn("pauseSettings" if config else "pauseHistory", 1)
+        sett("lastError", f"SLM-{code}")
+        info = report("$model", code)
+        info["copy"] = "$savingCopy"
+        info["reason"] = "$saveReason"
+        if clearing:
+            info["message"] = "Clearing chat files could not be confirmed."
+            info["hint"] = (
+                "Check the saved files in Files. Older copies may still exist."
+            )
+        sett("log", json.dumps(info, separators=(",", ":")))
+        with cond("$debug", 4, 1):
+            copy("$log")
+        notice = info["code"] + " • " + info["message"] + " " + info["hint"]
+        if config or clearing:
+            show(notice)
+        else:
+            announce("ShortcutLM", notice)
+            sett("reply", "$reply\nSession only · history save unconfirmed")
+
+    def persist(self, config, clearing=False):
         path = CONFIG if config else CHAT
         keys = list(fields) if config else ["turns", "prior", "history", "older"]
         payload = txt(
             ("P56" if config else "H56") + SEP + SEP.join("$" + k for k in keys)
         )
-        with cond(shape(payload, config), 4, 0):
-            self.fault(600 if config else 500)
         self.mark("settings" if config else "history")
-        sealed = txt(payload + SEAL + digest(payload))
-        expected = digest(sealed)
-        # Primary is untouched until the second copy has been read back.
-        for f in (path + ".bak", path):
-            write(f, sealed)
-            disk = read(f)
-            setn("readOK", 0)
-            with has(disk):
-                saved = digest(text_of(disk))
-                put("readOK", count(matches(saved, fmt("(?i)^" + expected + "$"))))
-            with cond("$readOK", 4, 0):
-                self.fault(204)
+        put("writeOK", shape(payload, config))
+        sett("savingCopy", "payload")
+        sett("saveReason", "invalid shape")
+        with cond("$writeOK", 4, 1):
+            sealed = txt(payload + SEAL + digest(payload))
+            expected = digest(sealed)
+            # One retry for a stale provider read. Never rewrite a failed
+            # backup or advance to the primary on an unverified read.
+            for target, label in [(backup(path), "backup"), (path, "primary")]:
+                with cond("$writeOK", 4, 1):
+                    sett("savingCopy", label)
+                    sett("saveReason", "missing file")
+                    write(target, sealed)
+                    setn("writeOK", 0)
+                    for _ in range(2):
+                        with cond("$writeOK", 4, 0):
+                            disk = read(target)
+                            with has(disk):
+                                saved = text_of(disk)
+                                sett("saveReason", "empty text")
+                                with has(saved):
+                                    sett("saveReason", "digest mismatch")
+                                    put("writeOK", same_hash(digest(saved), expected))
+        with cond("$writeOK", 4, 0):
+            self.save_problem(config, clearing)
         self.mark()
 
 
