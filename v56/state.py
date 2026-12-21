@@ -1,0 +1,309 @@
+"""Native, bounded state. Strict shape checks precede every conversion."""
+
+from v56.guard import *
+from v56.weights import names
+from v51.build import defaults
+
+CONFIG = "ShortcutLM-56-settings.txt"
+CHAT = "ShortcutLM-56-chats.txt"
+SEP = "~slm56~"
+SEAL = "~seal56~"
+fields = {
+    "tier": "[1-6]",
+    "limit": "16|32|64|128|256",
+    "cap": "16|24|32",
+    "temp": "0|5|10|20",
+    "context": "[01]",
+    "autosave": "[01]",
+    "details": "[01]",
+    "debug": "[01]",
+    "stream": "[01]",
+}
+
+
+def setn(k, v):
+    put(k, number(v))
+
+
+def sett(k, v):
+    put(k, txt(v))
+
+
+def ismatch(x, rex):
+    return count(matches(txt(x), rex))
+
+
+def split(x, sep):
+    return emit(
+        "text.split",
+        text=attach(x),
+        WFTextSeparator="Custom",
+        WFTextCustomSeparator=sep,
+        **{"Show-text": True},
+    )
+
+
+def item(seq, i):
+    return get(seq, number(i))
+
+
+def shape(body, config):
+    if config:
+        spec = SEP.join("(?:" + v + ")" for v in fields.values())
+        return ismatch(body, "^P56" + SEP + spec + "$")
+    return ismatch(
+        body,
+        r"(?s)^H56"
+        + SEP
+        + "(?:[0-9]|1[0-2])"
+        + SEP
+        + ".{1,512}"
+        + SEP
+        + ".{1,80000}"
+        + SEP
+        + ".{1,80000}$",
+    )
+
+
+def init_settings():
+    defaults()
+    for k, n in [
+        ("tier", 1),
+        ("context", 1),
+        ("autosave", 1),
+        ("debug", 0),
+        ("stream", 1),
+    ]:
+        setn(k, n)
+
+
+def empty_chat():
+    for k in ["prior", "history", "older"]:
+        sett(k, "—")
+    setn("turns", 0)
+
+
+class Session(Guard):
+    def __init__(self):
+        super().__init__("ShortcutLM")
+        self.journal = "ShortcutLM-56-stage.txt"
+
+    def mark(self, stage="idle"):
+        write(self.journal, txt(stage + "|$lastError"))
+
+    def verify_saved(self, path, sha):
+        fd = read(path)
+        setn("verified", 0)
+        with has(fd):
+            verify(fd, sha)
+
+    def fault(self, code, stop=True):
+        sett("lastError", f"SLM-{code:03d}")
+        if code == 401:
+            setn("timeValid", 0)
+        item = report("$model", code)
+        if code == 100:
+            item["hint"] = (
+                "Use up to $cap tokens including context. Start New Chat to reset it."
+            )
+        sett("log", json.dumps(item, separators=(",", ":")))
+        if stop or code in (100, 500, 600):
+            self.mark()
+        with cond("$debug", 4, 1):
+            copy("$log")
+        show(item["code"] + " • " + item["message"] + " " + item["hint"])
+        if stop:
+            emit("exit")
+
+    def boot(self):
+        init_settings()
+        empty_chat()
+        for key in [
+            "safe",
+            "repair",
+            "loaded",
+            "screen",
+            "dirty",
+            "historyBlocked",
+            "settingsBlocked",
+            "historyReady",
+            "regen",
+            "fresh",
+            "clockReady",
+        ]:
+            setn(key, 0)
+        sett("lastError", "None")
+        sett("model", "ShortcutLM")
+        sett("status", "Not loaded")
+        sett(
+            "log",
+            json.dumps(report(self.name, 0, "ready") | {"message": "Session started."}),
+        )
+        sett("snapshot", "No snapshot yet. Choose Refresh Status.")
+        f = read(self.journal)
+        with has(f):
+            x = text_of(f)
+            with cond(ismatch(x, r"^[a-z]+[|](?:None|SLM-[0-9]{3})$"), 4, 1):
+                put("lastError", item(split(x, "|"), 2))
+            with cond(ismatch(x, r"^idle[|](?:None|SLM-[0-9]{3})$"), 4, 0):
+                self.fault(700, False)
+                for stage in [
+                    "weights",
+                    "download",
+                    "install",
+                    "inference",
+                    "history",
+                    "settings",
+                    "check",
+                    "monitor",
+                ]:
+                    with cond(ismatch(x, "^" + stage + r"[|]"), 4, 1):
+                        show("Last stage • " + stage)
+                self.mark()
+        self.restore(True)
+
+    def restore(self, config):
+        path = CONFIG if config else CHAT
+        code = 600 if config else 500
+        setn("valid", 0)
+        setn("damaged", 0)
+        for which, f in enumerate([path, path + ".bak"]):
+            with cond("$valid", 4, 0):
+                fd = read(f)
+                with has(fd):
+                    setn("damaged", 1)
+                    sealed = text_of(fd)
+                    chunks = split(sealed, SEAL)
+                    with cond(count(chunks), 4, 2):
+                        body = item(chunks, 1)
+                        checksum = item(chunks, 2)
+                        with cond(shape(body, config), 4, 1):
+                            entries = split(body, SEP)
+                            with cond(count(entries), 4, 10 if config else 5):
+                                with cond(
+                                    count(
+                                        matches(
+                                            checksum, fmt("(?i)^" + digest(body) + "$")
+                                        )
+                                    ),
+                                    4,
+                                    1,
+                                ):
+                                    if config:
+                                        for i, k in enumerate(fields, 2):
+                                            put(k, calc(item(entries, i) + "+0"))
+                                    else:
+                                        put("turns", calc(item(entries, 2) + "+0"))
+                                        for i, k in enumerate(
+                                            ["prior", "history", "older"], 3
+                                        ):
+                                            put(k, item(entries, i))
+                                    setn("valid", 1)
+                                    if which:
+                                        show(
+                                            f"SLM-{code} • Recovered the verified backup. The primary copy will be repaired on the next save."
+                                        )
+                                        sett("lastError", f"SLM-{code}")
+        with cond("$valid", 4, 0):
+            with cond("$damaged", 4, 1):
+                setn("settingsBlocked" if config else "historyBlocked", 1)
+                self.fault(code, False)
+                if config:
+                    setn("autosave", 0)
+                show(
+                    "Both copies are invalid. Automatic overwrites are blocked. Use Reset & Recovery."
+                )
+        if not config:
+            setn("historyReady", 1)
+
+    def persist(self, config):
+        path = CONFIG if config else CHAT
+        keys = list(fields) if config else ["turns", "prior", "history", "older"]
+        payload = txt(
+            ("P56" if config else "H56") + SEP + SEP.join("$" + k for k in keys)
+        )
+        with cond(shape(payload, config), 4, 0):
+            self.fault(600 if config else 500)
+        self.mark("settings" if config else "history")
+        sealed = txt(payload + SEAL + digest(payload))
+        expected = digest(sealed)
+        # Primary is untouched until the second copy has been read back.
+        for f in (path + ".bak", path):
+            write(f, sealed)
+            disk = read(f)
+            setn("readOK", 0)
+            with has(disk):
+                saved = digest(text_of(disk))
+                put("readOK", count(matches(saved, fmt("(?i)^" + expected + "$"))))
+            with cond("$readOK", 4, 0):
+                self.fault(204)
+        self.mark()
+
+
+def monitor(g, meta):
+    with menu(
+        "SLMMonitor • $model\n$status · last error $lastError\n$snapshot",
+        ["Refresh Status", "Back"],
+    ) as choose:
+        choose("Refresh Status")
+        g.mark("monitor")
+        sett("power", "N/A")
+        battery = emit("getbatterylevel")
+        with has(battery):
+            with cond(ismatch(battery, r"^(?:[0-9]{1,2}|100)$"), 4, 1):
+                sett("power", battery + "%")
+        sett("speed", "N/A")
+        sett("memory", "N/A")
+        sett("footprint", "N/A")
+        for i, n in enumerate(names, 1):
+            with cond("$tier", 4, i):
+                m = meta[n]
+                f = read(cache_name(n, m))
+                with has(f):
+                    with cond(matches_digest(text_of(f), m["sha256"]), 4, 1):
+                        sett("memory", f"{m['bytes']:,} B verified • primary file")
+                    with cond(
+                        count(matches("$actual", r"(?i)^\s*" + m["sha256"] + r"\s*$")),
+                        4,
+                        0,
+                    ):
+                        sett("memory", "Invalid file • use Repair")
+                        sett("lastError", "SLM-201")
+                raw = m["rows"] * 2 * m["width"] + (m["width"] * 13 + 12) * 4
+                sett("footprint", f"{raw:,} B estimated numeric payload")
+        with cond("$clockReady", 4, 1):
+
+            def millis(x):
+                return emit(
+                    "format.date",
+                    WFDate=attach(x),
+                    WFDateFormatStyle="Custom",
+                    WFDateFormat="A",
+                    WFTimeFormatStyle="None",
+                )
+
+            a, b = millis("$started"), millis("$finished")
+            with cond(ismatch(a, "^[0-9]{1,8}$"), 4, 1):
+                with cond(ismatch(b, "^[0-9]{1,8}$"), 4, 1):
+                    diff = calc(b + "-" + a)
+                    with cond(diff, 2, 0):
+                        with cond(diff, 0, 86400000):
+                            rate = calc("floor(100000*$lastTokens/" + diff + ")/100")
+                            sett(
+                                "speed",
+                                "$timedModel • " + diff + " ms · " + rate + " tokens/s",
+                            )
+        now = emit("date", WFDateActionMode="Current Date")
+        sett(
+            "snapshot",
+            "Updated "
+            + now
+            + "\nBattery $power\nWeights $memory\n$footprint\nLast inference $speed\nCPU, RAM and free space • N/A",
+        )
+        g.mark()
+        show("SLMMonitor • $model\n$status · last error $lastError\n$snapshot")
+        choose("Back")
+
+
+def cache_name(n, m):
+    return "ShortcutLM-" + n + "-56-" + m["sha256"][:12] + ".txt"

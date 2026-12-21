@@ -252,6 +252,9 @@ class Guard:
             self.mark()
             show(body)
 
+    def verify_saved(self, path, sha):
+        verify(read(path), sha)
+
     def setup(self, variant, meta):
         sha = meta["sha256"]
         cache = "ShortcutLM-" + variant + "-56-" + sha[:12] + ".txt"
@@ -296,14 +299,14 @@ class Guard:
             self.mark("install")
             # Persist a verified recovery copy before touching the primary file.
             write(backup, "$source")
-            verify(read(backup), sha)
+            self.verify_saved(backup, sha)
             with cond("$verified", 4, 0):
                 self.fault(204)
             put("restore", number(1))
         with cond("$restore", 4, 1):
             self.mark("install")
             write(cache, "$source")
-            verify(read(cache), sha)
+            self.verify_saved(cache, sha)
             with cond("$verified", 4, 0):
                 self.fault(204)
         self.mark("weights")

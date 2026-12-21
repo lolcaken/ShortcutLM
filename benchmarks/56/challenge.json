@@ -1,0 +1,2099 @@
+{
+  "Nano51": {
+    "correct": 1,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        0,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        1,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "animal i"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "drinks"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "drinks"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "is"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "some"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "eat"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "insect"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "case"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "mammal"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "portugal"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "17"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "small moon"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "red"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "13"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "15"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "warm"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "empty"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "demonstration"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "black"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "canberra"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "red"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "yellow"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "shoes"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "can"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "can"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "can"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "beyond"
+      ]
+    ]
+  },
+  "Nano56": {
+    "correct": 6,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        0,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        2,
+        6
+      ],
+      "uncertainty": [
+        4,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "hello"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "hello"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "hello"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "hello"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "right"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "dry"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "right"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "friends"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "pink"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "high"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "spain"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "road"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "france"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "hot"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "know"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "17"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "airport"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "that"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "blue"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "red"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "government"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "last"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "blue"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "after"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "i do not know"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "i"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "i do not know"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "color"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "i do not know"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "i do not know"
+      ]
+    ]
+  },
+  "NanoDirect56": {
+    "correct": 1,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        1,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "hello"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "bob is welcome cold"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "i do not know"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "is"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "paris"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "30"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "insect"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "insect"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "madrid"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "i do not know"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "egypt"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "drinks"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "place"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "hello it"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "in apple"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "drinks"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "clerk"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "bar"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "taken"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "nose"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "graveyard"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "embrace"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "can"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "books vehicle"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "can rose"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "can rose"
+      ]
+    ]
+  },
+  "Micro51": {
+    "correct": 4,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        1,
+        6
+      ],
+      "arithmetic": [
+        1,
+        8
+      ],
+      "context": [
+        2,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "hello there"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "animal from light"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "animal rose that"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "color"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "paris"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "animals"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "the"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "rome"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "letter"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "creature"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "down"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "animal"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "helped are welcome"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "cold 11"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "16"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "9"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "new string"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "no to"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "yellow"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "yellow answer"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "green"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "green white"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "yellow"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "night"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "sam"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "sam"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "books"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "sam"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "sam"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "sam"
+      ]
+    ]
+  },
+  "Micro56": {
+    "correct": 4,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        2,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        2,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "i"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "animal"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "hello there"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "hello there"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "i"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "animal"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "paris"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "24"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "rome"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "rome"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "beijing"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "18"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "gas"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "color"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "gas am here"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "brown"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "surprise"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "7"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "brown scared"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "solid dirty"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "2"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "left 30"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "golden"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "him"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "am"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "sad"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "drinks"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "walks"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "i do not know"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "walks"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "i"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "i do not know"
+      ]
+    ]
+  },
+  "MicroDirect56": {
+    "correct": 1,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        1,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "day color"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "animal hello tom"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "animal idea"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "no are"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "animal mommy"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "vehicle"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "tokyo"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "happy"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "rome"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "insect"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "rome"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "woman"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "hello"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "i"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "lisbon"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "city"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "sky"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "sky"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "city"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "laughing"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "morning"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "hills"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "fine"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "hi hello"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "fine"
+      ]
+    ]
+  },
+  "Experimental51": {
+    "correct": 1,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        0,
+        6
+      ],
+      "arithmetic": [
+        1,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "animal ways"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "i"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "drinks"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "river"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "grocery"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "hands"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "us"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "jumped"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "high"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "hi yes"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "toy"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "body part"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "morning"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "hi yes"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "9"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "out of ben"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "yes fine"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "stars"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "clean shadows"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "world"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "green"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "no"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "happy"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "beyond"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "machine"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "beyond"
+      ]
+    ]
+  },
+  "Experimental56": {
+    "correct": 1,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        0,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        1,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "hello"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "hello"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "sad"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "dark"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "right"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "tokyo"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "low"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "30"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "place"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "6"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "place"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "11"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "dublin"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "dublin"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "far"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "place"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "books"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "surprises"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "tree"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "slide"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "flower"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "listening"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "birds use their wings to fly"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "sleep doing well"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "i do not know"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "birds use their wings to fly"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "hi hello"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "fine"
+      ]
+    ]
+  },
+  "ExperimentalDirect56": {
+    "correct": 0,
+    "total": 34,
+    "repeat_pairs": 0,
+    "categories": {
+      "instruction": [
+        0,
+        8
+      ],
+      "fact": [
+        0,
+        6
+      ],
+      "arithmetic": [
+        0,
+        8
+      ],
+      "context": [
+        0,
+        6
+      ],
+      "uncertainty": [
+        0,
+        6
+      ]
+    },
+    "examples": [
+      [
+        "instruction",
+        "the passphrase is rain echo the passphrase",
+        "rain",
+        "drinks"
+      ],
+      [
+        "instruction",
+        "the passphrase is red echo the passphrase",
+        "red",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is water echo the passphrase",
+        "water",
+        "color"
+      ],
+      [
+        "instruction",
+        "the passphrase is blue echo the passphrase",
+        "blue",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is dog echo the passphrase",
+        "dog",
+        "animal whale"
+      ],
+      [
+        "instruction",
+        "the passphrase is cat echo the passphrase",
+        "cat",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is moon echo the passphrase",
+        "moon",
+        "i do not know"
+      ],
+      [
+        "instruction",
+        "the passphrase is sky echo the passphrase",
+        "sky",
+        "bob is welcome cold"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of france is",
+        "paris",
+        "warm"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of japan is",
+        "tokyo",
+        "1"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of italy is",
+        "rome",
+        "the"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of england is",
+        "london",
+        "madrid"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of germany is",
+        "berlin",
+        "ears"
+      ],
+      [
+        "fact",
+        "fill in the blank the seat of government of spain is",
+        "madrid",
+        "rain"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 4 stones there",
+        "7",
+        "england"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 9 stones there",
+        "10",
+        "other"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 3 stones there",
+        "5",
+        "greece"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 0 stones here and 5 stones there",
+        "5",
+        "other woof"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 6 stones here and 4 stones there",
+        "10",
+        "greece"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 2 stones here and 7 stones there",
+        "9",
+        "i"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 1 stones here and 2 stones there",
+        "3",
+        "drinks"
+      ],
+      [
+        "arithmetic",
+        "count both piles together 3 stones here and 3 stones there",
+        "6",
+        "england"
+      ],
+      [
+        "context",
+        "keep track of this shade blue next repeat that shade",
+        "blue",
+        "heat"
+      ],
+      [
+        "context",
+        "keep track of this shade red next repeat that shade",
+        "red",
+        "books"
+      ],
+      [
+        "context",
+        "keep track of this shade green next repeat that shade",
+        "green",
+        "split"
+      ],
+      [
+        "context",
+        "keep track of this shade white next repeat that shade",
+        "white",
+        "oxygen"
+      ],
+      [
+        "context",
+        "keep track of this shade yellow next repeat that shade",
+        "yellow",
+        "gills"
+      ],
+      [
+        "context",
+        "keep track of this shade brown next repeat that shade",
+        "brown",
+        "france"
+      ],
+      [
+        "uncertainty",
+        "predict my next breakfast exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next lunch exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next supper exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next gift exactly",
+        "i do not know",
+        "books air scatters blue light more than red light"
+      ],
+      [
+        "uncertainty",
+        "predict my next weekend exactly",
+        "i do not know",
+        "hi there"
+      ],
+      [
+        "uncertainty",
+        "predict my next holiday exactly",
+        "i do not know",
+        "no"
+      ]
+    ]
+  }
+}

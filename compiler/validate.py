@@ -2,6 +2,7 @@
 
 import math, json, plistlib, re
 from pathlib import Path
+from functools import lru_cache
 
 
 def run(
@@ -14,36 +15,12 @@ def run(
     fetch=None,
     events=None,
     inject=None,
+    native=None,
+    selected=None,
 ):
-    actions = plistlib.loads(
-        Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
-    )["WFWorkflowActions"]
-    actions = [
-        (
-            a["WFWorkflowActionIdentifier"].split("actions.")[1],
-            a["WFWorkflowActionParameters"],
-        )
-        for a in actions
-    ]
-    assert len(set(p["UUID"] for _, p in actions)) == len(actions)
-    stack = []
-    ends = {}
-    menus = {}
-    for i, (a, p) in enumerate(actions):
-        if p.get("WFControlFlowMode") == 0:
-            stack.append((i, p["GroupingIdentifier"]))
-        if a == "choosefrommenu" and p.get("WFControlFlowMode") == 1:
-            owner, g = stack[-1]
-            assert g == p["GroupingIdentifier"]
-            menus.setdefault(owner, []).append((p["WFMenuItemTitle"], i))
-        if p.get("WFControlFlowMode") == 2:
-            j, g = stack.pop()
-            assert g == p["GroupingIdentifier"] and actions[j][0] == a
-            ends[j] = i
-    assert not stack
-    for owner, branches in menus.items():
-        assert actions[owner][1]["WFMenuItems"] == [title for title, _ in branches]
-
+    file = Path("shortcuts/generated/" + name + ".shortcut")
+    actions, ends, menus = compiled(name, file.stat().st_mtime_ns)
+    native = {} if native is None else native
     env = {}
     inputs = iter(answers)
     messages = []
@@ -91,8 +68,14 @@ def run(
                     if isinstance(p["WFMenuItems"], dict)
                     else p["WFMenuItems"]
                 )
+                if events is not None:
+                    events.append(("menu", val("WFMenuPrompt")))
                 choice = next(inputs, None)
+                if choice is CANCEL:
+                    raise StopIteration
                 assert choice in options, (choice, options)
+                if selected is not None:
+                    selected(p["UUID"], choice)
                 if "Ask again" in options:
                     messages.append(val("WFMenuPrompt"))
                 k = options.index(choice)
@@ -152,13 +135,22 @@ def run(
             elif a == "showresult":
                 messages.append(val("Text"))
             elif a == "date":
-                out = "time"
+                out = next(native.get("dates", iter(())), "time")
+            elif a == "format.date":
+                assert p["WFDateFormat"] == "A"
+                out = val("WFDate")
+            elif a == "getbatterylevel":
+                out = native.get("battery")
             elif a == "ask":
                 if events is not None:
                     events.append(("ask", val("WFAskActionPrompt")))
                 out = next(inputs, 0)
+                if out is CANCEL:
+                    raise StopIteration
             elif a == "file.select":
                 out = next(inputs)
+                if out is CANCEL:
+                    raise StopIteration
             elif a == "detect.text":
                 source = val()
                 out = source.decode("utf-8") if isinstance(source, bytes) else source
@@ -219,6 +211,8 @@ def run(
                     },
                 )
                 assert math.isfinite(out)
+                if isinstance(out, float) and out.is_integer():
+                    out = int(out)
             elif a in ("setvariable", "appendvariable"):
                 key = p["WFVariableName"]
                 if (
@@ -270,3 +264,40 @@ def run(
     except StopIteration:
         pass
     return messages, trace, steps, len(actions)
+
+
+@lru_cache(maxsize=2)
+def compiled(name, modified):
+    actions = plistlib.loads(
+        Path("shortcuts/generated/" + name + ".shortcut").read_bytes()
+    )["WFWorkflowActions"]
+    actions = [
+        (
+            a["WFWorkflowActionIdentifier"].split("actions.")[1],
+            a["WFWorkflowActionParameters"],
+        )
+        for a in actions
+    ]
+    assert len(set(p["UUID"] for _, p in actions)) == len(actions)
+    stack = []
+    ends = {}
+    menus = {}
+    for i, (a, p) in enumerate(actions):
+        if p.get("WFControlFlowMode") == 0:
+            stack.append((i, p["GroupingIdentifier"]))
+        if a == "choosefrommenu" and p.get("WFControlFlowMode") == 1:
+            owner, g = stack[-1]
+            assert g == p["GroupingIdentifier"]
+            menus.setdefault(owner, []).append((p["WFMenuItemTitle"], i))
+        if p.get("WFControlFlowMode") == 2:
+            j, g = stack.pop()
+            assert g == p["GroupingIdentifier"] and actions[j][0] == a
+            ends[j] = i
+    assert not stack
+    for owner, branches in menus.items():
+        assert actions[owner][1]["WFMenuItems"] == [title for title, _ in branches]
+
+    return actions, ends, menus
+
+
+CANCEL = object()

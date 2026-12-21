@@ -8,7 +8,10 @@ from compiler.generate import bounds
 from v51.test_diag import build
 
 root = Path("shortcuts/generated")
-fields = """gettext WFTextActionText
+fields = """date WFDateActionMode
+format.date WFDate WFDateFormatStyle WFTimeFormatStyle WFDateFormat
+getbatterylevel
+gettext WFTextActionText
 setvariable WFInput WFVariableName
 appendvariable WFInput WFVariableName
 text.combine Show-text WFTextSeparator WFTextCustomSeparator text

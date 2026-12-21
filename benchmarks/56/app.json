@@ -1,0 +1,71 @@
+{
+  "Nano": {
+    "install": 1145,
+    "cached_copy": 1165,
+    "additional": [
+      743,
+      3196,
+      1677
+    ],
+    "max_error": 8.881784197001252e-15
+  },
+  "NanoDirect": {
+    "install": 1332,
+    "cached_copy": 1352,
+    "additional": [
+      930,
+      4325,
+      2228
+    ],
+    "max_error": 7.105427357601002e-15
+  },
+  "Micro": {
+    "install": 1321,
+    "cached_copy": 1341,
+    "additional": [
+      919,
+      4252,
+      2189
+    ],
+    "max_error": 1.4210854715202004e-14
+  },
+  "MicroDirect": {
+    "install": 1508,
+    "cached_copy": 1528,
+    "additional": [
+      1106,
+      5381,
+      2740
+    ],
+    "max_error": 7.105427357601002e-15
+  },
+  "Experimental": {
+    "install": 1497,
+    "cached_copy": 1517,
+    "additional": [
+      1095,
+      5308,
+      2701
+    ],
+    "max_error": 7.105427357601002e-15
+  },
+  "ExperimentalDirect": {
+    "install": 1908,
+    "cached_copy": 1928,
+    "additional": [
+      1506,
+      7685,
+      3860
+    ],
+    "max_error": 1.4210854715202004e-14
+  },
+  "actions": 8952,
+  "bounds": [
+    8,
+    127,
+    375
+  ],
+  "branches": 117,
+  "sessions": 447,
+  "cancellations": 31
+}
