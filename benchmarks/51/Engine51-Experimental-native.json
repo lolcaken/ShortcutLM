@@ -1,0 +1,31 @@
+{
+  "static": 6896,
+  "bounds": [
+    8,
+    49,
+    279
+  ],
+  "cases": [
+    {
+      "prompt": "hello",
+      "answer": "hello there",
+      "actions": 4396,
+      "seconds": 0.6674538230000024,
+      "error": 1.0658141036401503e-14
+    },
+    {
+      "prompt": "why is the sky blue",
+      "answer": "air scatters blue light more than red light",
+      "actions": 18977,
+      "seconds": 0.6926003150000071,
+      "error": 2.1316282072803006e-14
+    },
+    {
+      "prompt": "what is the capital of japan",
+      "answer": "tokyo",
+      "actions": 4408,
+      "seconds": 0.6012886289999955,
+      "error": 2.842170943040401e-14
+    }
+  ]
+}

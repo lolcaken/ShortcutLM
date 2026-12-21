@@ -8,13 +8,13 @@ permissions:
 jobs:
   verify:
     runs-on: macos-15
-    timeout-minutes: 5
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
       - run: python3 scripts/verify.py
-  release-v5:
+  release-v51:
     needs: verify
     if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
     runs-on: ubuntu-latest
@@ -24,12 +24,16 @@ jobs:
       - uses: actions/checkout@v4
         with:
           persist-credentials: false
-      - name: Publish verified NanoV5 preview once
+      - name: Publish verified 5.1 candidates
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
           set -euo pipefail
-          if gh release view v5.0.0-preview.1 >/dev/null 2>&1; then exit 0; fi
-          cat shortcuts/release/parts/NanoV5.* > shortcuts/release/NanoV5.shortcut
-          echo 'e94a67faf8abefc9c0bf5bf299cb9575b5b676caea7be6772883f61f9a96b630  shortcuts/release/NanoV5.shortcut' | sha256sum -c -
-          gh release create v5.0.0-preview.1 shortcuts/release/NanoV5.shortcut --prerelease --target "$GITHUB_SHA" --title "ShortcutLM NanoV5 preview" --notes "Offline research build. Choose Diagnostics and expect -62. Follow up uses one previous message. Learned answers can be wrong. Physical iPhone testing pending."
+          if gh release view v5.1.0-rc.1 >/dev/null 2>&1; then exit 0; fi
+          python3 -m v51.release
+          git archive --format=zip --prefix=ShortcutLM/ -o ShortcutLM-5.1.zip HEAD
+          mkdir bundle
+          cp shortcuts/packages/*51.json shortcuts/release/*51.shortcut shortcuts/release/ShortcutLM-Diagnostics.shortcut v51/{probe.json,SHA256SUMS} bundle/
+          (cd bundle && sha256sum -c SHA256SUMS)
+          zip -q ShortcutLM-5.1.zip bundle/*
+          gh release create v5.1.0-rc.1 bundle/* ShortcutLM-5.1.zip --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.1 · Release candidate 1" --notes "Start with ShortcutLM-Diagnostics and probe.json, then Nano51 (standalone). Micro51 and Experimental51 need their matching JSON file. Engine51 reads any of the three packages. Save files locally. Signed archives checked on macOS. Physical iPhone testing pending."
