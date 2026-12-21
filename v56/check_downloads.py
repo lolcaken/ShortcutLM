@@ -26,5 +26,11 @@ if __name__ == "__main__":
         files = list(Path(".cache/56/publish").iterdir())
         assert len(files) >= 10
         jobs += [(release, f) for f in files]
+    if "--shared" in sys.argv:
+        from v56.app_release import publish, URL
+
+        assets = sorted(publish.iterdir())
+        assert len(assets) == 11
+        jobs += [(URL, f) for f in assets]
     with ThreadPoolExecutor(3) as pool:
         list(pool.map(verify, jobs))

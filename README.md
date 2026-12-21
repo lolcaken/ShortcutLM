@@ -4,7 +4,17 @@
 
 # ShortcutLM
 
-Train small language models from scratch and run their learned weights through Apple Shortcuts actions. The recurrent Fast edition prioritizes short replies. The transformer editions offer more controls.
+Run compact neural language models offline through Apple Shortcuts actions. Training uses a computer. Your iPhone generates replies locally.
+
+## 5.6 · Shared interface test preview
+
+[**Download the signed shortcut**](https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/ShortcutLM56.shortcut) · [Weights and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.6.0-preview.2) · [Setup](docs/V56.md) · [Research](docs/V56_RESEARCH.md) · [Open gates](docs/V56_ISSUES.md)
+
+Choose **New Chat** to try Nano. For Micro or Experimental choose **Model Manager → Switch Model** first. Choose **Download weights** or **Manual** once. Enter `/menu` after a reply for copy, regeneration and navigation. Chat auto-save uses the Shortcuts folder, which may sync to iCloud. Select **Settings → Storage → Session only** before chatting to opt out.
+
+One workflow supports six students trained with local SmolLM2-135M signals. Open **System Status → Refresh Status** to inspect the model, battery and timing when available. The [macOS payload comparison](https://github.com/lolcaken/ShortcutLM/actions/runs/50900940039) and Python menu tests passed. **iPhone testing is pending. Keep 5.1.** All six students improved on the small paraphrase set and regressed on the historical suite. Unfamiliar questions can produce nonsense.
+
+[Build and resume](PROGRESS.md) · [Training attribution](v56/NOTICE) · [Website screenshots](docs/V56.md#website-screenshots)
 
 ## 5.1 · Offline release candidates
 

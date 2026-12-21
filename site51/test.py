@@ -32,7 +32,15 @@ with sync_playwright() as p:
         assert page.locator(":focus").get_attribute("href") == "#main"
         page.locator("#suggestions button").first.click()
         assert page.input_value("#question") == "Why is the sky blue?"
-        for model in ["Nano", "Micro", "Experimental"]:
+        for model in [
+            "ShortcutLM56",
+            "Nano",
+            "Micro",
+            "Experimental",
+            "Nano56",
+            "Micro56",
+            "Experimental56",
+        ]:
             page.select_option("#model", model)
             page.click(".send")
             assert (
@@ -70,6 +78,7 @@ with sync_playwright() as p:
         page.click("#theme")
         assert page.locator("html").get_attribute("data-theme") == "dark"
         for section in [
+            "preview",
             "benchmarks",
             "models",
             "architecture",
@@ -84,6 +93,32 @@ with sync_playwright() as p:
                 "#rail .brand" if section == "home" else f'#nav a[href="#{section}"]'
             )
             page.wait_for_selector("#" + section, state="visible")
+            if section == "preview":
+                assert (
+                    page.locator('#preview a[href$="ShortcutLM56.shortcut"]').count()
+                    == 1
+                )
+                if w in (390, 1280):
+                    page.evaluate("window.scrollTo(0,0)")
+                    page.screenshot(path=out / f"shared{w}.png")
+                for index in range(5):
+                    page.select_option("#menu56", str(index))
+                    assert page.locator("#menu56-" + str(index)).is_visible()
+                if w in (390, 1280):
+                    page.locator(".tour56").screenshot(path=out / f"tour{w}.png")
+                for variant in ["Direct", "Compact"]:
+                    page.select_option("#student56", variant)
+                    assert (
+                        page.locator("#cards" + variant + " .student:visible").count()
+                        == 3
+                    )
+                    assert (
+                        page.locator(
+                            "#cards" + variant + ' a[href$=".weights.txt"]'
+                        ).count()
+                        == 3
+                    )
+                    assert page.evaluate("document.body.scrollWidth<=window.innerWidth")
             if section == "benchmarks":
                 for metric in [
                     "probes",

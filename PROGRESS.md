@@ -1,3 +1,49 @@
+# 5.6 • Shared interface test preview
+
+[Install](docs/V56.md) · [Verification register](docs/V56_ISSUES.md) · [Model cards and benchmarks](docs/V56_RESEARCH.md) · [Signed build checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50900940039)
+
+All six schedules finished. The 135M teacher produced 7,608 score distributions. The Compact students processed 16,395,888 / 19,918,123 / 22,247,097 supervised input positions with repeats. The Direct runs added 5,864,106 / 5,852,650 / 5,858,165 positions. Validation selected steps 14k / 17k / 15k for Compact and 5k for each Direct checkpoint. No extra training ran during the UI revision. Logs and full training histories are in benchmarks/56. Model folders contain the quantized best checkpoints split into numbered gzip parts. Local optimizer snapshots in .cache/56 stay outside Git.
+
+The per-tier signed archive check and the shared macOS job passed. All 117 shared menu choices were exercised in 447 Python harness sessions. All 11 shared files, 13 first-preview files and six CDN responses matched local bytes. The new students improved on 48 prompts, lost historical accuracy and generalized poorly on 34 new probes. A 2× warm speedup was not reached. Physical iPhone test and timing evidence are outstanding.
+
+## Build without training
+
+Run in a clean checkout with Python 3.12. The property-list generator, weight packer and action tests need only the standard library. The existing signature belongs to this exact workflow. Changed actions need fresh signatures.
+
+```sh
+python -m v51.family
+python -m v56.release
+python -m v56.app_release
+python -m v56.test
+python -m v56.test_app
+python scripts/verify.py
+python -m v56.check_downloads --shared --release
+python -m v56.registry
+python site51/render.py
+```
+
+The signed app and its release files appear under .cache/56/shared. Full signature and action comparison needs macOS with aea and aa. Linux verifies the certificate chain only. For the site tests, install Python Playwright and Chromium at /usr/bin/chromium. Run `python -m http.server 8018 -d docs` and separately `python site51/test.py`. The legacy file-picker test requires `python -m v51.release` first.
+
+## Training and resume
+
+Use the environment recorded in v56/requirements.txt with a CPU build of torch and curl. Install the root training dependencies too. For a fresh reproduction run `bash v56/run.sh`. Set SLM_TEACHERS to a persistent directory for teacher files. Use an empty .cache/56 for independent changes to the teacher, preprocessing or schedules. The script reuses existing artifacts, resumes every 1,000 optimizer steps and reuses teacher batches. For a continuation with prepared tensors and optimizer state, run the appropriate line below.
+
+```sh
+python -m v56.forge Nano distill
+python -m v56.forge Micro
+python -m v56.forge Experimental
+python -m v56.forge Nano direct
+python -m v56.forge Micro direct
+python -m v56.forge Experimental direct
+python -m v56.evaluate Nano Micro Experimental NanoDirect MicroDirect ExperimentalDirect
+python -m v56.challenge
+python -m v56.performance
+```
+
+Reproduction can vary across CPU and library versions. Do not reuse a published CDN tag or release checksum for a changed checkpoint. The immutable manifest fails closed on a mismatch.
+
+---
+
 # 5.1 candidate · primary schedules finished
 
 [Release](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Reproduction and resume commands](docs/V51.md) · [Logs](benchmarks/51)

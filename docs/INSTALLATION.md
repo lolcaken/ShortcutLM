@@ -1,5 +1,11 @@
 # Install on iPhone
 
+## 5.6 shared test preview
+
+[Install, choose a model and chat](V56.md) · [Known issues and test checklist](V56_ISSUES.md)
+
+Keep 5.1 installed. The 5.6 workflow uses its own settings and automatically saves readable chats in the Shortcuts folder unless you choose Session only.
+
 ## 5.1 release candidates
 
 [Installation, diagnostics and local model packages](V51.md) · [Signed 5.1 release](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1)

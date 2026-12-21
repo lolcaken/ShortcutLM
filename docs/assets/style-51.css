@@ -124,3 +124,24 @@ header{padding:0 3%;background:var(--bg)}
  #nav a{white-space:nowrap}
  #rail .brand{margin-right:12px}
 }
+#preview .variant{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px;background:var(--wash);padding:16px 20px;margin:32px 0 0;border-radius:16px;font-weight:600}
+#student56{background:var(--bg);color:var(--ink);padding:10px 28px 10px 14px;border:1px solid var(--rule);border-radius:12px;font:inherit}
+#preview .student{padding:36px 0;border-bottom:1px solid var(--rule)}
+#preview .student h3{font:600 clamp(28px,4vw,42px)/1.2 Space,sans-serif;letter-spacing:-.04em;margin:0 0 6px}
+.student span,.student dt,.student dd small{color:var(--muted);font-size:14px;font-weight:400;letter-spacing:normal}
+#preview .student dl{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin:24px 0}
+.student dd{font-size:25px;margin:4px 0 0;letter-spacing:-.03em}
+.student dd small{display:block;margin-top:4px}
+#preview .student p{font-size:16px;margin:14px 0}
+#preview .links a{overflow-wrap:anywhere;white-space:normal;min-width:0}
+#preview>small{display:block;margin:24px 0 42px;color:var(--muted)}
+@media(max-width:640px){#preview .student dl{grid-template-columns:1fr;gap:12px}.student dl div{display:flex;justify-content:space-between;align-items:center;gap:8px}.student dd{text-align:right;margin:0;font-size:20px}.student dd small{margin:0;font-size:12px}#preview .links a{font-size:14px;max-width:100%}}
+.tour56{display:grid;grid-template-columns:1.65fr 1fr;gap:clamp(18px,5vw,76px);align-items:start;padding:22px 0 48px}
+#preview .tour56 .steps{margin:0;padding-top:0}
+.map56{background:var(--wash);color:var(--ink);padding:22px;border-radius:18px;display:grid;gap:12px}
+.map56 label{font-size:18px;font-weight:600}
+.map56 select{background:var(--bg);color:var(--ink);border:1px solid var(--rule);border-radius:10px;padding:9px;font:inherit;max-width:100%}
+.map56 ul{padding:0;list-style:none;margin:0}
+.map56 li{font-size:15px;padding:6px 2px;border-bottom:1px solid var(--rule)}
+.map56 small{font-size:13px;color:var(--muted)}
+@media(max-width:760px){.tour56{grid-template-columns:1fr}}

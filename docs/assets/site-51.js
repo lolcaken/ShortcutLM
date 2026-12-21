@@ -89,10 +89,12 @@ el('composer').onsubmit=async e=>{
  if(!q){promptBox.focus();return}
  const name=el('model').value
  el('launch').href='shortcuts://run-shortcut?name='+encodeURIComponent(name)
- el('setup').href=name.startsWith('Micro')?'#micro-help':'#guide'
- el('preview').textContent=q
+ el('setup').href=name.endsWith('56')?'#preview':name.startsWith('Micro')?'#micro-help':'#guide'
+ el('promptPreview').textContent=q
  el('copyStatus').textContent='Select and copy this prompt before opening Shortcuts.'
  el('nextStep').textContent='Run '+name+'. On first use, choose Download weights or Manual • Choose file. Paste your question into the chat prompt and tap Done.'
+ if(name.endsWith('56')) el('nextStep').textContent='Run '+name+'. Choose Compact or Direct, then Download weights or Manual. Paste the question when chat opens.'
+ if(name==='ShortcutLM56') el('nextStep').textContent='Choose New Chat or Continue Chat. For Micro or Experimental, open Model Manager first. Paste your question when the message field appears.'
  el('handoff').showModal()
  try{
   await navigator.clipboard.writeText(q)
@@ -186,3 +188,12 @@ function landscape(){
  })
 }
 new ResizeObserver(landscape).observe(el('waves'))
+
+el('student56').onchange=event=>{
+ for(const variant of ['Compact','Direct']){
+  el('cards'+variant).hidden=variant!==event.target.value
+ }
+}
+el('menu56').onchange=e=>{
+ for (let i=0;i<e.target.options.length;i++) el('menu56-'+i).hidden = i!==e.target.selectedIndex
+}

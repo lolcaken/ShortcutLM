@@ -25,3 +25,8 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 5.1 package check repair — Header checks validate exact text before comparing a numeric match count. This avoids direct numeric conditions on dynamically typed dictionary values.
 
 5.1 reply rendering — The family preserves generated tokens directly and reports input, decoder and output counts if a reply is empty.
+
+## 5.6 • Research previews
+
+- Preview 1 trained Compact and Direct students across Nano, Micro and Experimental. Published signed per-tier workflows and matching local weight packages. All six improved on the 48 new questions and regressed on the historical suite.
+- Preview 2 reuses those checkpoints in a single signed app. Adds a bounded main menu, continuous chat, regeneration, copying, saved settings and history, in-process switching, verified recovery copies, Safe Mode and SLMMonitor. The project site reads the model registry and compiled menus. [Test results and limitations](docs/V56_ISSUES.md). Physical iPhone testing pending.

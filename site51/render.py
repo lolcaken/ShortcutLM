@@ -1,5 +1,7 @@
 from pathlib import Path
+from preview import section56
 import json, hashlib, re, html
+preview56=json.loads(Path("docs/preview56.json").read_text())
 
 d = Path("docs")
 r = json.loads((d / "registry.json").read_text())
@@ -75,6 +77,7 @@ def version(file):
 nav = "".join(
     f'<a href="#{key}">{icon(symbol)}{label}</a>'
     for key, symbol, label in [
+        ("preview", "layers", "5.6 preview"),
         ("guide", "message-circle", "How to chat"),
         ("models", "box", "Models"),
         ("downloads", "download", "Downloads"),
@@ -106,17 +109,17 @@ s = f"""<!doctype html>
 <div class="bottom">{link(repo,'GitHub','','github')}<button id="theme">{icon('sun')}{icon('moon')}<span>Switch theme</span></button></div></aside>
 <button id="shade" hidden aria-label="Dismiss sidebar"></button>
 <header><button id="expand" aria-controls="rail" aria-expanded="false" aria-label="Navigation">{icon('panel-left')}</button>{brand}
-<a class="button" href="#downloads">Download {icon('download')}</a></header>
+<a class="button" href="#preview">Download {icon('download')}</a></header>
 <main id="main" class="wrap" tabindex="-1">
 <div id="home">
 <div class="launch">
 <div class="edition">Model release <span>·</span> Research preview</div>
-<h1>Introducing ShortcutLM 5.1</h1>
-<p>Three small language models that run offline on your iPhone, entirely in Apple Shortcuts.</p>
-<div class="links"><a class="button" href="#models">Get ShortcutLM {icon('arrow-right')}</a><a class="guideLink" href="#guide">How to install {icon('smartphone')}</a></div>
+<h1>ShortcutLM 5.6</h1>
+<p>One native shortcut. Three language models. Chat offline on iPhone and switch models without leaving Shortcuts.</p>
+<div class="links"><a class="button" href="#preview">Get the 5.6 preview {icon('arrow-right')}</a><a class="guideLink" href="#guide">How to install {icon('smartphone')}</a></div>
 </div>
 <figure class="landscape"><canvas id="waves" aria-label="Layered contour lines representing three sizes of recurrent network"></canvas></figure>
-<article class="story"><h2>One shortcut per model</h2><p>On first use, download the weights from jsDelivr CDN or choose a saved file. The shortcut checks the model before opening chat. Your questions stay on your device.</p>
+<article class="story"><h2>Keep running 5.1</h2><p>On first use, download the weights from jsDelivr CDN or choose a saved file. The shortcut checks the model before opening chat. Your questions stay on your device.</p>
 <div class="lineup">{''.join('<div><h3>'+m['name']+'</h3><p>'+f"{m['parameters']/1e6:.2f}M parameters"+'<br>'+mb(m['package'])+' weights</p>'+download(m['shortcut'],'Get '+m['name'])+'</div>' for m in models)}</div>
 <p>Start with Nano for the smallest download. Larger models need more arithmetic for each reply. All three are early experiments and can give incorrect answers. We’re still testing this build on iPhone.</p>{link('#benchmarks','Explore results','','arrow-right')}</article>
 <div class="stage">
@@ -124,7 +127,7 @@ s = f"""<!doctype html>
 <form id="composer">
 <textarea rows="2" id="question" aria-label="Prompt for Shortcuts" placeholder="Write a prompt for your iPhone…" maxlength="700" required></textarea>
 <div class="controls">
-<label class="picker">{icon('cpu')}<select aria-label="Choose installed model" id="model">{''.join('<option value="'+m['name']+'">'+m['name']+' 5.1</option>' for m in models)}</select>{icon('chevron-down')}</label>
+<label class="picker">{icon('cpu')}<select aria-label="Choose installed model" id="model"><option value="ShortcutLM56">ShortcutLM 5.6</option>{''.join('<option value="'+m['name']+'">'+m['name']+' 5.1</option>' for m in models)}{''.join('<option value="'+m['name']+'56">'+m['name']+' 5.6 p1</option>' for m in models)}</select>{icon('chevron-down')}</label>
 <a id="find" href="#search">{icon('search')}Search lab</a>
 <button class="send" aria-label="Copy prompt and show next steps" title="Copy prompt and show next steps">{icon('arrow-up')}</button>
 </div></form>
@@ -133,11 +136,13 @@ s = f"""<!doctype html>
 </div>
 <small class="notice">No web inference. Replies run on your iPhone and can be incorrect. Device testing is pending.</small>
 </div>
-<dialog id="handoff" aria-labelledby="handoffTitle"><button id="closeDialog" aria-label="Close">{icon('x')}</button><h2 id="handoffTitle">Continue on iPhone</h2><p id="copyStatus" role="status"></p><blockquote id="preview"></blockquote>
+<dialog id="handoff" aria-labelledby="handoffTitle"><button id="closeDialog" aria-label="Close">{icon('x')}</button><h2 id="handoffTitle">Continue on iPhone</h2><p id="copyStatus" role="status"></p><blockquote id="promptPreview"></blockquote>
 <p id="nextStep"></p><div class="links"><a class="button" id="launch">Open Shortcuts {icon('arrow-up-right')}</a><a id="setup" href="#guide">Install guide</a></div>
 <small>If the shortcut has a different name, open it from your Shortcuts library.</small></dialog>
+{section56(link,doc)}
 <section id="search"><div class="tag">ShortcutLM</div><h2>Search lab</h2><input type="search" id="query" aria-label="Search the project" placeholder="Search models, downloads and guides…"><div id="results" aria-live="polite"></div></section>
 <section id="guide"><div class="tag">Getting started</div><h2>How to chat on iPhone</h2>
+<p>Open <b>ShortcutLM56</b> and tap <b>New Chat</b>. To change models first, use <b>Model Manager → Switch Model</b>. Enter <code>/menu</code> after a reply to copy or regenerate it. {link("#preview","Preview downloads and storage settings")}</p><h3>ShortcutLM 5.1</h3>
 <p>Pick one signed shortcut. Nano is the smallest. You can add the others later.</p>
 <div class="links">{''.join(download(m['shortcut'],m['name'],'button') for m in models)}</div>
 <ol class="steps">
@@ -164,12 +169,14 @@ s = f"""<!doctype html>
 </article>
 <p>Using the older Experimental51 or Engine51? Choose <b>Open installed model</b> and select the matching JSON in Files first. Store it in On My iPhone for offline use.</p>
 {link('#home','Back to overview','button','arrow-right')}</section>
-{section(1,'Models','Choose a model')}
+{section(1,'Models','5.1 models')}
+<p>{link('#preview','Explore 5.6 results and downloads')}</p>
 <p>Install the shortcut. Choose a CDN download or select the matching weights file on first use. Expand a model for details.</p>
 <div class="label"><span>Model</span><span>Parameters</span><span>Exact match</span><span>Storage</span></div>
 {''.join(map(article,models))}{target}
 <small>{r['compatibility']}. Ultra and Titan are untrained research targets.</small></section>
-{section(2,'Benchmarks','What the models got right.')}
+{section(2,'Benchmarks','5.1 benchmarks')}
+<p>{link('#preview','Explore 5.6 results and downloads')}</p>
 <div class="split"><div><p>On the same {a[0]['n']:,} questions, {a[0]['name']} matched {frac(a[0])} of reference answers. Most questions follow a small set of templates.</p>
 <p>New wording is harder. The best score on 20 additional prompts was {max(m['probes'] for m in a)}/20. Results come from the Python reference and action harness. On-device speed and memory are unknown.</p>
 {doc('benchmarks/51','Inspect raw results')}</div>
@@ -180,7 +187,8 @@ s = f"""<!doctype html>
 {section(3,'Architecture','Inside a single reply.')}
 <figure class="arch"><img src="{version('assets/mesh-51.svg')}" alt="Three stacked recurrent model surfaces" width="560" height="490"></figure><div class="flow" role="list">{''.join(f'<div role="listitem">{icon(i)}<h3>{title}</h3><p>{desc}</p></div>' for i,title,desc in [('file-text','Tokenize','Read lowercase words and digit pairs. Unfamiliar words can fall back to their first letter.'),('hard-drive','Select weights','Look up a trained row using the word and the previous initial. Decode its numeric array.'),('cpu','Update state','Gate the previous state, add a learned offset and mix neighboring channels.'),('activity','Predict a token','Eleven bits select a token. A stop score ends the reply. Otherwise the token feeds back into the state.')])}</div>
 <p>Training runs on a computer. The compiler emits lists, dictionaries, arithmetic and control flow as Apple Shortcuts actions. The model needs no network connection once its files are stored locally.</p>{doc('docs/V51.md','Read the runtime report')}</section>
-{section(4,'Downloads','Run it on your iPhone.')}
+{section(4,'Downloads','5.1 downloads')}
+<p>{link('#preview','Explore 5.6 results and downloads')}</p>
 <div class="split" id="install"><ol><li><b>Check the runtime.</b> Save the diagnostic and probe in Files → On My iPhone. Add the shortcut and run it in Airplane Mode. Choose Open probe.json. Check for 16 passes including −62.</li>
 <li><b>Add a model.</b> Download a shortcut. Choose Download weights for CDN setup or save the matching .weights.txt file and select Manual.</li>
 <li><b>Start a chat.</b> Try “hello”. Only the previous question carries over when you choose Follow up.</li></ol>
@@ -190,7 +198,7 @@ s = f"""<!doctype html>
 <div class="split"><div><p>We reused Nano’s original training run and trained two larger models from scratch. Micro scored below Nano on the historical test despite having more parameters. We publish those regressions alongside improvements.</p>
 <div class="downloads">{doc('v51/DATA.md','Datasets and licensing')}{doc('v51/train.py','Training code')}{doc('docs/V51.md','Architecture and reproducibility')}{doc('PROGRESS.md','Progress and limitations')}{link(version('registry.json'),'Model registry')}</div></div>
 <div class="history"><h3>Release history</h3>
-{''.join('<p><b>'+key+'</b><span>'+desc+'</span></p>' for key,desc in [('5.1','CDN or manual setup, smaller downloads and stage notifications.'),('5.1 RC1','Numeric arrays, local packages and three trained models.'),('V5','Sparse routing and one-turn follow-ups.'),('V4.1','Session menus and diagnostics.'),('V4','Word and phrase routing.'),('Fast','Recurrent decoding for short replies.'),('V2','Public pretraining and staged instruction tuning.'),('V1','First native transformer workflows.')])}{doc('CHANGELOG.md','Full changelog')}</div></div></section></main>
+{''.join('<p><b>'+key+'</b><span>'+desc+'</span></p>' for key,desc in [('5.6 preview','Distilled models, compact packages and recovery checks.'),('5.1','CDN or manual setup, smaller downloads and stage notifications.'),('5.1 RC1','Numeric arrays, local packages and three trained models.'),('V5','Sparse routing and one-turn follow-ups.'),('V4.1','Session menus and diagnostics.'),('V4','Word and phrase routing.'),('Fast','Recurrent decoding for short replies.'),('V2','Public pretraining and staged instruction tuning.'),('V1','First native transformer workflows.')])}{doc('CHANGELOG.md','Full changelog')}</div></div></section></main>
 
-<script type="application/json" id="registry">{json.dumps(r,separators=(',',':'))}</script></body></html>"""
+<script type="application/json" id="registry">{json.dumps(dict(r,files={**r["files"],**preview56["files"]}),separators=(',',':'))}</script></body></html>"""
 (d / "index.html").write_text(s)
