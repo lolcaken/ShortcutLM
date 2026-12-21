@@ -41,31 +41,34 @@ def build(published=True):
         if published:
             assert assets[f]["url"] == url + f
         files[f] = dict(url=url + f)
-    auto_tag = "v5.1.0-micro-auto.1"
+    sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+    from v51.family import TAG, BASE
+
+    raw = get("v51/family.json")
+    runs = get("benchmarks/51/family.json")
     if published:
-        rel = json.loads(
-            subprocess.check_output(
-                ["gh", "release", "view", auto_tag, "-R", repo, "--json", "assets"]
-            )
-        )
-        remote = {item["name"]: item for item in rel["assets"]}
-    for key, path in [
-        ("MicroAuto51.shortcut", "shortcuts/release/51/MicroAuto51.00"),
-        ("Micro51.weights.txt", "shortcuts/packages/Micro51.json"),
-    ]:
-        src = Path(path)
-        sha = hashlib.sha256(src.read_bytes()).hexdigest()
-        location = f"https://github.com/{repo}/releases/download/{auto_tag}/{key}"
-        if published:
-            assert (
-                remote[key]["size"] == src.stat().st_size
-                and remote[key]["url"] == location
-            )
-            if remote[key].get("digest"):
-                assert remote[key]["digest"] == "sha256:" + sha
-        files[key] = dict(
-            bytes=src.stat().st_size, sha256=sha, url=location, separate=True
-        )
+        remote = {
+            a["name"]: a
+            for a in json.loads(
+                subprocess.check_output(
+                    ["gh", "release", "view", TAG, "-R", repo, "--json", "assets"]
+                )
+            )["assets"]
+        }
+    for name, meta in raw.items():
+        for key, src in [
+            (name + ".shortcut", Path("shortcuts/release/51/Family" + name + "51.00")),
+            (name + ".weights.txt", Path("shortcuts/packages", name + ".weights.txt")),
+        ]:
+            sha = hashlib.sha256(src.read_bytes()).hexdigest()
+            size = src.stat().st_size
+            if key.endswith(".txt"):
+                assert sha == meta["sha256"] and size == meta["bytes"]
+            if published:
+                assert remote[key]["size"] == size and remote[key]["url"] == BASE + key
+                if remote[key].get("digest"):
+                    assert remote[key]["digest"] == "sha256:" + sha
+            files[key] = dict(bytes=size, sha256=sha, url=BASE + key, separate=True)
     models = []
     for name in ("Nano", "Micro", "Experimental"):
         k = name + "51"
@@ -103,14 +106,14 @@ def build(published=True):
             correct=report["correct"],
             n=report["n"],
             groups=report["groups"],
-            actions=graph["cases"][0]["actions"],
+            actions=runs[name]["samples"][0]["actions"],
             engineActions=shared["cases"][0]["actions"],
             nativeSeconds=None,
             probes=sum(a == y for q, a, y in probes[:20]),
             sky=probes[0][2],
-            shortcut=k + ".shortcut",
-            package=k + ".json",
-            embedded=name == "Nano",
+            shortcut=name + ".shortcut",
+            package=name + ".weights.txt",
+            embedded=False,
         )
         models.append(model)
     for n, size in [("Ultra", 500000000), ("Titan", 1000000000)]:
@@ -120,7 +123,8 @@ def build(published=True):
         for key in ["experimental2", "ExperimentalFast", "ExperimentalV4", "NanoV5"]
     }
     registry = dict(
-        tag=tag,
+        tag=TAG,
+        legacyTag=tag,
         models=models,
         legacy=legacy,
         files=files,

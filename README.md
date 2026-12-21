@@ -8,17 +8,19 @@ Train small language models from scratch and run their learned weights through A
 
 ## 5.1 · Offline release candidates
 
-[Download Micro Auto](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-micro-auto.1/MicroAuto51.shortcut) for automatic setup. Add the shortcut and run **MicroAuto51** online once. Allow GitHub and Shortcuts folder access. After it checks and saves the 42.7 MB model, enter a message. Keep the cached file downloaded for offline use. iPhone verification is pending.
+**[Get Nano, Micro or Experimental](https://lolcaken.github.io/ShortcutLM/#downloads)** · [Signed files and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-family.1)
 
-**[Start with Diagnostics](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut)** · [Test file](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json) · [Download all builds](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Install and reproduce](docs/V51.md)
+Install one shortcut. Run it online once, allow notifications and folder access, and wait for the chat prompt. Keep its weights downloaded for offline use. Physical verification of this refresh is pending.
+
+**[Start with Diagnostics](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut)** · [Test file](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json) · [Original 5.1 builds](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Install and reproduce](docs/V51.md)
 
 | Model | Learned parameters | Active maximum | Historical accuracy | Installation |
 |---|---:|---:|---:|---|
-| Nano | 5,107,527 | 732 | 66.0% | Standalone |
-| Micro | 10,146,401 | 972 | 61.4% | Micro Auto or manual JSON |
-| Experimental | 20,918,462 | 1,452 | 68.0% | Shortcut + local JSON |
+| Nano | 5,107,527 | 732 | 66.0% | 16.57 MB on first run |
+| Micro | 10,146,401 | 972 | 61.4% | 32.31 MB on first run |
+| Experimental | 20,918,462 | 1,452 | 68.0% | 65.37 MB on first run |
 
-The shared engine opens all three packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50763311176). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
+The older shared engine opens the original three JSON packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50771932213). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
 
 ## NanoV5 · Archived research preview
 

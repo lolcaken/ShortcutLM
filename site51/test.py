@@ -32,12 +32,12 @@ with sync_playwright() as p:
         assert page.locator(":focus").get_attribute("href") == "#main"
         page.locator("#suggestions button").first.click()
         assert page.input_value("#question") == "Why is the sky blue?"
-        for model in ["Nano", "Micro", "Experimental", "MicroAuto"]:
+        for model in ["Nano", "Micro", "Experimental"]:
             page.select_option("#model", model)
             page.click(".send")
             assert (
                 page.get_attribute("#launch", "href")
-                == "shortcuts://run-shortcut?name=" + model + "51"
+                == "shortcuts://run-shortcut?name=" + model
             )
             assert (
                 page.evaluate("navigator.clipboard.readText()")

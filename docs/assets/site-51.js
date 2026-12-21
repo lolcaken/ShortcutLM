@@ -28,7 +28,7 @@ el('shade').onclick=el('collapse').onclick=()=>{menu(false);el('expand').focus()
 el('rail').onclick=e=>{if(narrow.matches && e.target.closest('a'))menu(false)}
 const views=[...document.querySelectorAll('main>section,main>#home')]
 const index=views.filter(v=>v.id!=='search').map(v=>({
- id:v.id,name:v.id==='home'?'New prompt':v.id==='guide'?'How to chat':v.querySelector('.tag').textContent.split('/ ').pop(),
+ id:v.id,name:v.id==='home'?'Overview':v.id==='guide'?'How to chat':v.querySelector('.tag').textContent.split('/ ').pop(),
  body:v.textContent.replace(/\s+/g,' ').trim()
 }))
 function search(){
@@ -75,7 +75,6 @@ document.addEventListener('keydown',e=>{
  }
 })
 const promptBox=el('question')
-el('new').onclick=()=>{promptBox.value='';setTimeout(()=>promptBox.focus(),50)}
 el('suggestions').onclick=e=>{
  const button=e.target.closest('button')
  if(button){promptBox.value=button.textContent.trim();promptBox.focus()}
@@ -89,11 +88,11 @@ el('composer').onsubmit=async e=>{
  const q=promptBox.value.trim()
  if(!q){promptBox.focus();return}
  const name=el('model').value
- el('launch').href='shortcuts://run-shortcut?name='+encodeURIComponent(name+'51')
+ el('launch').href='shortcuts://run-shortcut?name='+encodeURIComponent(name)
  el('setup').href=name.startsWith('Micro')?'#micro-help':'#guide'
  el('preview').textContent=q
  el('copyStatus').textContent='Select and copy this prompt before opening Shortcuts.'
- el('nextStep').textContent=name==='MicroAuto'?'Open MicroAuto51. Allow the first model download, then paste your message directly into Chat with Micro and tap Done.':(name==='Nano'?'Open Nano51. ':'Open '+name+'51, choose Open installed model and select '+name+'51.json. ')+'Tap Chat with AI, paste the prompt and tap Done.'
+ el('nextStep').textContent='Run '+name+'. Allow the model download on first use. Paste your question into the chat prompt and tap Done.'
  el('handoff').showModal()
  try{
   await navigator.clipboard.writeText(q)
@@ -104,8 +103,8 @@ const registry=JSON.parse(el('registry').textContent)
 const notes={
  correct:'Exact answers on the historical template test. Legacy models use the same prompts.',
  probes:'Exact answers out of 20. A small test of new wording.',
- actions:'Estimated actions for a full hello reply in each dedicated workflow. No device timing.',
- bytes:'JSON packages in decimal MB. Nano includes its weights.',
+ actions:'Harness actions for a first-run hello reply, including setup. No device timing.',
+ bytes:'First download in decimal MB, excluding the shortcut.',
  steps:'Completed supervised optimizer steps.',
  positions:'Sampled training positions including repeats. Nano reuses V5 pretraining.'
 }
@@ -143,9 +142,47 @@ el('verifyFile').onchange=async event=>{
   if(file!==event.target.files[0])return
   const actual=Array.from(new Uint8Array(hash),n=>n.toString(16).padStart(2,'0')).join('')
   result.textContent=actual===info.sha256
-   ?'Match. This is the official Micro51 file. If Micro51 rejects it, try Micro Auto above. It fetches its own copy and verifies the text before opening chat.'
+   ?'Match. This is the official Micro51 file. If Micro51 rejects it, install the new Micro shortcut above.'
    :'Checksum mismatch. Download the original Micro51.json again.'
  }catch{
   result.textContent='This browser could not check the file. Try Safari with the page open in a regular tab.'
  }
 }
+
+// Three surfaces, drawn once per viewport size. The site performs no inference.
+function landscape(){
+ const canvas=el('waves'), w=canvas.clientWidth, h=canvas.clientHeight
+ if(!w||!h)return
+ const scale=Math.min(2,window.devicePixelRatio||1)
+ canvas.width=w*scale;canvas.height=h*scale
+ const c=canvas.getContext('2d')
+ c.scale(scale,scale)
+ function palette(colors) {
+   const g=c.createLinearGradient(0,0,w,h*.3)
+   colors.forEach((color,i)=>g.addColorStop(i/(colors.length-1),color))
+   return g
+ }
+ c.fillStyle=palette(['#ffceb7','#fff5d1','#d4f8e5','#93cde8'])
+ c.fillRect(0,0,w,h)
+ const layers=[
+  ['#ff9471','#ffc190','#fef1ab','#78d9c4','#1a989a'],
+  ['#c93c30','#fc754e','#ffa869','#aceace','#369ac5'],
+  ['#281967','#8a547c','#ff9262','#065d89','#02274e']]
+ layers.forEach((colors,i)=>{
+  const gradient=palette(colors)
+  for(let j=0;j<=130;j++){
+   const t=j/130
+   c.beginPath()
+   for(let x=-2;x<=w+4;x+=2){
+    const u=x/w
+    const a=6.28*(u+.1*i+.15*t)
+    const y=h*(.36+i*.19+.78*t+.18*Math.sin(a-.9)+.12*Math.cos(a*1.63+i*.3)+.045*Math.sin(a*2.4+t*3))
+    c.lineTo(x,y)
+   }
+   c.lineTo(w,h*2);c.lineTo(-2,h*2);c.closePath()
+   c.fillStyle=gradient;c.fill()
+   c.strokeStyle='rgba(255,255,255,'+(.5-.35*t)+')';c.lineWidth=.8;c.stroke()
+  }
+ })
+}
+new ResizeObserver(landscape).observe(el('waves'))
