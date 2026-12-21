@@ -8,11 +8,13 @@ Run compact neural language models offline through Apple Shortcuts actions. Trai
 
 ## 5.6 · Shared interface test preview
 
-[**Download the signed shortcut**](https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/ShortcutLM56.shortcut) · [Weights and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.6.0-preview.2) · [Setup](docs/V56.md) · [Research](docs/V56_RESEARCH.md) · [Open gates](docs/V56_ISSUES.md)
+[**Download the signed shortcut**](https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/ShortcutLM56.shortcut) · [Weights and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.6.0-preview.3) · [Setup](docs/V56.md) · [Research](docs/V56_RESEARCH.md) · [Open gates](docs/V56_ISSUES.md)
 
-Choose **New Chat** to try Nano. For Micro or Experimental choose **Model Manager → Switch Model** first. Choose **Download weights** or **Manual** once. Enter `/menu` after a reply for copy, regeneration and navigation. Chat auto-save uses the Shortcuts folder, which may sync to iCloud. Select **Settings → Storage → Session only** before chatting to opt out.
+**Updating from preview 2?** Replace ShortcutLM56 and check for **5.6 p3**. Keep your installed weights. You can read replies before saving. If a save cannot be verified, you can continue chatting with the current settings. [Save warnings and recovery](docs/V56.md#save-warnings)
 
-One workflow supports six students trained with local SmolLM2-135M signals. Open **System Status → Refresh Status** to inspect the model, battery and timing when available. The [macOS payload comparison](https://github.com/lolcaken/ShortcutLM/actions/runs/50900940039) and Python menu tests passed. **iPhone testing is pending. Keep 5.1.** All six students improved on the small paraphrase set and regressed on the historical suite. Unfamiliar questions can produce nonsense.
+Choose **New Chat** to try Nano Compact. For Micro or Experimental choose **Model Manager → Switch Model** first. Choose **Download weights** or **Manual** once. Enter `/menu` after a reply for copy, regeneration and navigation. Chat auto-save uses the Shortcuts folder, which may sync to iCloud. Select **Settings → Storage → Session only** before chatting to opt out.
+
+One workflow supports six students trained with local SmolLM2-135M signals. Open **System Status → Refresh Status** to inspect the model, battery and timing when available. The [macOS payload comparison](https://github.com/lolcaken/ShortcutLM/actions/runs/50909058179) and Python menu tests passed. **iPhone testing is pending. Keep 5.1.** All six students improved on the small paraphrase set and regressed on the historical suite. Unfamiliar questions can produce nonsense.
 
 [Build and resume](PROGRESS.md) · [Training attribution](v56/NOTICE) · [Website screenshots](docs/V56.md#website-screenshots)
 

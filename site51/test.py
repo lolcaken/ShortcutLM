@@ -2,9 +2,11 @@
 
 from playwright.sync_api import sync_playwright
 from pathlib import Path
+import json
 import sys
 
 url = sys.argv[1] if len(sys.argv) > 1 else "http://127.0.0.1:8018/"
+preview = json.loads(Path("docs/preview56.json").read_text())
 out = Path(".cache/51")
 out.mkdir(parents=True, exist_ok=True)
 with sync_playwright() as p:
@@ -98,6 +100,14 @@ with sync_playwright() as p:
                     page.locator('#preview a[href$="ShortcutLM56.shortcut"]').count()
                     == 1
                 )
+                url_expected = preview["files"]["ShortcutLM56.shortcut"]["url"]
+                assert page.get_attribute(
+                    '#preview a[href$="ShortcutLM56.shortcut"]', "href"
+                ) == url_expected
+                assert f"/v{preview['version']}/" in url_expected
+                assert f"{preview['sessions']} sessions" in page.inner_text("#preview")
+                assert "SLM-501" in page.inner_text("#preview")
+                assert "SLM-601" in page.inner_text("#preview")
                 if w in (390, 1280):
                     page.evaluate("window.scrollTo(0,0)")
                     page.screenshot(path=out / f"shared{w}.png")

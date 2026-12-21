@@ -45,58 +45,58 @@
       "Back"
     ]
   },
-  "version": "5.6.0-preview.2",
+  "version": "5.6.0-preview.3",
   "branches": 117,
-  "sessions": 447,
+  "sessions": 561,
   "device_tested": false,
   "files": {
     "Apache-2.0.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/Apache-2.0.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/Apache-2.0.txt",
       "bytes": 11358,
       "sha256": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
     },
     "Experimental56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/Experimental56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/Experimental56.weights.txt",
       "bytes": 2133674,
       "sha256": "a682a3a76f18380b95b37258f17a4d3b32e692d7a37843033bf8351f81c4953e"
     },
     "ExperimentalDirect56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/ExperimentalDirect56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/ExperimentalDirect56.weights.txt",
       "bytes": 5787560,
       "sha256": "ef9cb1ef8319a11d4573a035e722a2c4636ca8e9f529ff9a222390199a4a987a"
     },
     "Micro56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/Micro56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/Micro56.weights.txt",
       "bytes": 1623628,
       "sha256": "87f092464cbb157606f17d60d3841f5260503022c4c88d54b01fc4851044741d"
     },
     "MicroDirect56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/MicroDirect56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/MicroDirect56.weights.txt",
       "bytes": 3781040,
       "sha256": "c71c8e827bc108b69bd841f6dd42793189767a700ede4a4d4b9ee2f35e6e6f62"
     },
     "NOTICE": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/NOTICE",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/NOTICE",
       "bytes": 450,
       "sha256": "3658da808080a2c3d99746946c486c65b8bcb835725a6c224140389d2c15a185"
     },
     "Nano56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/Nano56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/Nano56.weights.txt",
       "bytes": 1129227,
       "sha256": "6449aa8b9c0809878549e4fbbd214723b2e3b7ad1668e8776805e6e068aa080f"
     },
     "NanoDirect56.weights.txt": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/NanoDirect56.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/NanoDirect56.weights.txt",
       "bytes": 2695549,
       "sha256": "29a16d53b1508bd11e12324bfaa4470e74b3f683f2ffb7f67e89806a2022317f"
     },
     "ShortcutLM56.shortcut": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/ShortcutLM56.shortcut",
-      "bytes": 483751,
-      "sha256": "3fb674b7a3602d97d98b4105c1828ab486ddf845fe032fd952c57dad9cf2d77f"
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/ShortcutLM56.shortcut",
+      "bytes": 509670,
+      "sha256": "030a2a15ccd35dd7e29b8a38fd16cf3b9938cafe892d43708515b80d9878c57e"
     },
     "manifest.json": {
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.2/manifest.json",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.6.0-preview.3/manifest.json",
       "bytes": 1365,
       "sha256": "3eafe357cc0d0adefe1c844034be3fc678b3076baa44944aeb5b3f982f25ff51"
     }
@@ -121,7 +121,7 @@
       "fresh": 23,
       "prior_fresh": 8,
       "challenge": 6,
-      "warm": 743,
+      "warm": 789,
       "prior_warm": 786,
       "host_us": 55.34
     },
@@ -144,7 +144,7 @@
       "fresh": 15,
       "prior_fresh": 8,
       "challenge": 1,
-      "warm": 930,
+      "warm": 976,
       "prior_warm": 786,
       "host_us": 75.32
     },
@@ -167,7 +167,7 @@
       "fresh": 19,
       "prior_fresh": 14,
       "challenge": 4,
-      "warm": 919,
+      "warm": 965,
       "prior_warm": 962,
       "host_us": 75.42
     },
@@ -190,7 +190,7 @@
       "fresh": 15,
       "prior_fresh": 14,
       "challenge": 1,
-      "warm": 1106,
+      "warm": 1152,
       "prior_warm": 962,
       "host_us": 94.77
     },
@@ -213,7 +213,7 @@
       "fresh": 19,
       "prior_fresh": 16,
       "challenge": 1,
-      "warm": 1095,
+      "warm": 1141,
       "prior_warm": 1362,
       "host_us": 96.0
     },
@@ -236,7 +236,7 @@
       "fresh": 18,
       "prior_fresh": 16,
       "challenge": 0,
-      "warm": 1506,
+      "warm": 1552,
       "prior_warm": 1362,
       "host_us": 134.93
     }

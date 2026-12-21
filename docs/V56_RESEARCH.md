@@ -56,15 +56,15 @@ Stored counts are independent coefficient slots for one student. Gradient signal
 | Model | Weight MB | Open checkpoint ms | Peak MiB | First logits µs | Warm reply µs | Additional actions |
 |---|---:|---:|---:|---:|---:|---:|
 | Nano 5.1 | 16.57 | 182.9 | 31.2 | 36.7 | 75.4 | 786 |
-| Nano Compact | 1.13 | 30.7 | 17.5 | 27.3 | 55.3 | 743 |
-| Nano Direct | 2.70 | 77.1 | 25.9 | 37.2 | 75.3 | 930 |
+| Nano Compact | 1.13 | 30.7 | 17.5 | 27.3 | 55.3 | 789 |
+| Nano Direct | 2.70 | 77.1 | 25.9 | 37.2 | 75.3 | 976 |
 | Micro 5.1 | 32.31 | 347.5 | 48.5 | 45.8 | 93.1 | 962 |
-| Micro Compact | 1.62 | 52.2 | 20.0 | 36.0 | 75.4 | 919 |
-| Micro Direct | 3.78 | 107.7 | 30.4 | 46.9 | 94.8 | 1,106 |
+| Micro Compact | 1.62 | 52.2 | 20.0 | 36.0 | 75.4 | 965 |
+| Micro Direct | 3.78 | 107.7 | 30.4 | 46.9 | 94.8 | 1,152 |
 | Experimental 5.1 | 65.37 | 452.3 | 82.3 | 66.5 | 138.0 | 1,362 |
-| Experimental Compact | 2.13 | 53.3 | 22.0 | 47.3 | 96.0 | 1,095 |
-| Experimental Direct | 5.79 | 159.2 | 40.7 | 66.1 | 134.9 | 1,506 |
+| Experimental Compact | 2.13 | 53.3 | 22.0 | 47.3 | 96.0 | 1,141 |
+| Experimental Direct | 5.79 | 159.2 | 40.7 | 66.1 | 134.9 | 1,552 |
 
-The serialized-action harness counts the extra actions for a second independent question in the same session. 5.6 uses auto-save and current-message-only context for comparison. Compact saves actions against 5.1. Direct has higher action counts. The shared UI adds 120 actions per second “hello” compared with the per-tier preview. The [app matrix](../benchmarks/56/app.json) includes setup and additional prompts. The Python speedups of 1.36×, 1.23× and 1.44× miss the 2× goal. They do not predict iPhone latency. Native arrays are decoded lazily. Parsing two-digit packed text with regex took 10.8–33.2 µs per row on this host compared with 4.2–12.2 µs for JSON. A cached list is cheap in Python, but native caching of every decoded row would add dictionary updates. The engine caches the package and vocabulary for a session. It rereads and verifies the file on a fresh launch.
+The serialized-action harness counts the extra actions for a second independent question in the same session. 5.6 uses auto-save and current-message-only context for comparison. For that prompt, Nano and Micro Compact each take three more actions than 5.1. Experimental Compact saves 221. Direct has higher action counts. The preview 3 interface adds 166 actions for a second “hello” compared with the per-tier preview, including 46 more than preview 2. The [app matrix](../benchmarks/56/app.json) includes setup and additional prompts. The Python speedups of 1.36×, 1.23× and 1.44× miss the 2× goal. They do not predict iPhone latency. Native arrays are decoded lazily. Parsing two-digit packed text with regex took 10.8–33.2 µs per row on this host compared with 4.2–12.2 µs for JSON. A cached list is cheap in Python, but native caching of every decoded row would add dictionary updates. The engine caches the package and vocabulary for a session. It rereads and verifies the file on a fresh launch.
 
 The controlled comparison covers diagonal versus context-routed recurrence, projection, distillation, quantization and storage. There is no measured comparison with full teacher layer pruning, an on-device transformer or a GRU in this release. New training and deployment must clear the [open gates](V56_ISSUES.md).

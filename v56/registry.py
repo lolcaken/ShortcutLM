@@ -2,7 +2,7 @@
 
 import hashlib, json, statistics
 from pathlib import Path
-from v56.app_release import URL as release, publish
+from v56.app_release import TAG, URL as release, publish
 from v56.weights import names
 from v56.app import KEY
 import plistlib
@@ -91,7 +91,7 @@ def registry():
         )
     return dict(
         menus=views,
-        version="5.6.0-preview.2",
+        version=TAG.removeprefix("v"),
         branches=shared["branches"],
         sessions=shared["sessions"],
         device_tested=False,

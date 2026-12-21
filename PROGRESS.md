@@ -1,10 +1,12 @@
 # 5.6 • Shared interface test preview
 
-[Install](docs/V56.md) · [Verification register](docs/V56_ISSUES.md) · [Model cards and benchmarks](docs/V56_RESEARCH.md) · [Signed build checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50900940039)
+[Install](docs/V56.md) · [Verification register](docs/V56_ISSUES.md) · [Model cards and benchmarks](docs/V56_RESEARCH.md) · [Signed build checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50909058179)
+
+Preview 3 fixes shared chat and settings saves. The test harness reproduced the preview 2 failure with a provider that appends a text extension to the backup. The new matrix covers that provider, failed primary and backup reads, token count preferences and cancellation. [Migration and failure handling](docs/V56.md#save-warnings)
 
 All six schedules finished. The 135M teacher produced 7,608 score distributions. The Compact students processed 16,395,888 / 19,918,123 / 22,247,097 supervised input positions with repeats. The Direct runs added 5,864,106 / 5,852,650 / 5,858,165 positions. Validation selected steps 14k / 17k / 15k for Compact and 5k for each Direct checkpoint. No extra training ran during the UI revision. Logs and full training histories are in benchmarks/56. Model folders contain the quantized best checkpoints split into numbered gzip parts. Local optimizer snapshots in .cache/56 stay outside Git.
 
-The per-tier signed archive check and the shared macOS job passed. All 117 shared menu choices were exercised in 447 Python harness sessions. All 11 shared files, 13 first-preview files and six CDN responses matched local bytes. The new students improved on 48 prompts, lost historical accuracy and generalized poorly on 34 new probes. A 2× warm speedup was not reached. Physical iPhone test and timing evidence are outstanding.
+The per-tier signed archive check and the shared macOS job passed. All 117 shared menu choices were exercised in 561 Python harness sessions. All 11 shared files, 13 first-preview files and six CDN responses matched local bytes. The new students improved on 48 prompts, lost historical accuracy and generalized poorly on 34 new probes. A 2× warm speedup was not reached. Physical iPhone test and timing evidence are outstanding.
 
 ## Build without training
 
