@@ -86,3 +86,25 @@ jobs:
           git diff --exit-code benchmarks/56/native.json
           python3 -m v56.check_downloads
           gh release create "$tag" .cache/56/publish/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Compact and Direct preview" --notes "Add Nano56, Micro56 or Experimental56. Choose Compact for fewer actions or Direct for continued 5.1 weights. Download once via jsDelivr or choose Manual and select the matching file, e.g. Micro56.weights.txt for Compact or MicroDirect56.weights.txt for Direct. Keep both local copies downloaded. Self-test is under Options. Signed payloads checked on macOS. iPhone testing pending. All variants scored below 5.1 on the historical suite, despite gains on 48 new questions. Keep your 5.1 shortcut."
+  shared56:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Require signed payload parity, regression checks and six intact CDN responses
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v5.6.0-preview.2
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          python3 -m v56.app_release
+          python3 -m v56.test_app
+          python3 -m v56.check_downloads
+          (cd .cache/56/shared && sha256sum -c SHA256SUMS)
+          gh release create "$tag" .cache/56/shared/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Shared interface test preview" --notes "Physical iPhone testing pending. Keep 5.1. Add ShortcutLM56.shortcut, then choose New Chat for Nano Compact or Model Manager to switch. Choose Download weights or Manual. The previous and current chat are automatically saved as readable files in the Shortcuts folder, which may sync with iCloud. Choose Settings → Storage → Session only before chatting to opt out. Type /menu after an answer for controls. System Status → Refresh Status requests battery and timing data. CPU, RAM and free space are unavailable. These are the same six students as preview 1. They improved on 48 prompts and regressed on the historical suite. See docs/V56.md on main for validation and migration."
