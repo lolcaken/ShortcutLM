@@ -8,9 +8,9 @@ Train small language models from scratch and run their learned weights through A
 
 ## 5.1 · Offline release candidates
 
-**[Get Nano, Micro or Experimental](https://lolcaken.github.io/ShortcutLM/#downloads)** · [Signed files and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-family.1)
+**[Get Nano, Micro or Experimental](https://lolcaken.github.io/ShortcutLM/#downloads)** · [Signed files and checksums](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-family.3)
 
-Install one shortcut. Run it online once, allow notifications and folder access, and wait for the chat prompt. Keep its weights downloaded for offline use. Physical verification of this refresh is pending.
+Install one shortcut. Choose **Download weights** for CDN setup or **Manual • Choose file** for the matching .weights.txt from the release. Allow notifications and folder access. Keep its weights downloaded for offline use. Physical verification of this refresh is pending.
 
 **[Start with Diagnostics](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/ShortcutLM-Diagnostics.shortcut)** · [Test file](https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/probe.json) · [Original 5.1 builds](https://github.com/lolcaken/ShortcutLM/releases/tag/v5.1.0-rc.1) · [Install and reproduce](docs/V51.md)
 
@@ -20,7 +20,7 @@ Install one shortcut. Run it online once, allow notifications and folder access,
 | Micro | 10,146,401 | 972 | 61.4% | 32.31 MB on first run |
 | Experimental | 20,918,462 | 1,452 | 68.0% | 65.37 MB on first run |
 
-The older shared engine opens the original three JSON packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50771932213). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
+The older shared engine opens the original three JSON packages. Keep the model JSON in Files → On My iPhone. Archive signatures and action lists [passed macOS checks](https://github.com/lolcaken/ShortcutLM/actions/runs/50774803861). Physical testing is pending. These models still make frequent mistakes, especially on unfamiliar wording.
 
 ## NanoV5 · Archived research preview
 

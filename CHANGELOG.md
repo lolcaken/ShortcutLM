@@ -15,3 +15,5 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 5.1 Micro Auto — Added a separate signed candidate with a fixed GitHub download, SHA-256 verification before and after caching, optional cache repair and direct chat startup. The original manual workflow remains available.
 
 5.1 family refresh — Nano, Micro and Experimental now fetch verified compact weights on first use, announce setup stages and share one labeled chat input. The project site opens on the product overview. Physical testing pending.
+
+5.1 distribution refresh — First run offers jsDelivr downloads with numbered progress, manual import from Files, or cancellation. Verified cached weights still load directly.

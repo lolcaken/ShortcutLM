@@ -1,5 +1,5 @@
 {
-  "tag": "v5.1.0-family.1",
+  "tag": "v5.1.0-family.3",
   "legacyTag": "v5.1.0-rc.1",
   "models": [
     {
@@ -91,7 +91,7 @@
           47
         ]
       },
-      "actions": 831,
+      "actions": 842,
       "engineActions": 2404,
       "nativeSeconds": null,
       "probes": 7,
@@ -189,7 +189,7 @@
           27
         ]
       },
-      "actions": 1007,
+      "actions": 1024,
       "engineActions": 3060,
       "nativeSeconds": null,
       "probes": 8,
@@ -287,7 +287,7 @@
           24
         ]
       },
-      "actions": 1407,
+      "actions": 1436,
       "engineActions": 4396,
       "nativeSeconds": null,
       "probes": 9,
@@ -366,39 +366,39 @@
       "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-rc.1/SHA256SUMS"
     },
     "Nano.shortcut": {
-      "bytes": 80643,
-      "sha256": "fc8ccabe0b6e8f382c48a63bea252ea81b7a8c6b5ebdc405792dd7dba4cb111e",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Nano.shortcut",
+      "bytes": 81810,
+      "sha256": "02e5d7aacd906a4e43824624d4283865132beebcff3b995371569d2083541507",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Nano.shortcut",
       "separate": true
     },
     "Nano.weights.txt": {
       "bytes": 16572933,
       "sha256": "9f12e987564c0964053395780dc7209b67d7a82c65b1cdecc52a75275867f11a",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Nano.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Nano.weights.txt",
       "separate": true
     },
     "Micro.shortcut": {
-      "bytes": 88583,
-      "sha256": "f5c6d8dc0b30add4200d05e8013cde8e89002d2164dc980c079a5385c2a359a8",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Micro.shortcut",
+      "bytes": 89739,
+      "sha256": "6b39d02e3588850d22d6b557afcb914fb0ded0840d263b7b1636d392761ab195",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Micro.shortcut",
       "separate": true
     },
     "Micro.weights.txt": {
       "bytes": 32313500,
       "sha256": "4a1affc56d9a07bc97f4987d75022793f51f069733698eb5f7e8e655d301aa13",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Micro.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Micro.weights.txt",
       "separate": true
     },
     "Experimental.shortcut": {
-      "bytes": 109789,
-      "sha256": "9306b6714a2111c6befb83bddbc72c762c05d39ebd4842cec9aa96c4e91edf36",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Experimental.shortcut",
+      "bytes": 111667,
+      "sha256": "2ac6a53fa4ebd7f7e03d79a2cf9faf6a0277d18af54d6bfe1ffb340e0b2625f9",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Experimental.shortcut",
       "separate": true
     },
     "Experimental.weights.txt": {
       "bytes": 65366236,
       "sha256": "aff6d9e9fbad021e6e017337f215e32d24faea35a26abeca9d56c069e275a643",
-      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.1/Experimental.weights.txt",
+      "url": "https://github.com/lolcaken/ShortcutLM/releases/download/v5.1.0-family.3/Experimental.weights.txt",
       "separate": true
     }
   },

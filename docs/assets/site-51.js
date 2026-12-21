@@ -92,7 +92,7 @@ el('composer').onsubmit=async e=>{
  el('setup').href=name.startsWith('Micro')?'#micro-help':'#guide'
  el('preview').textContent=q
  el('copyStatus').textContent='Select and copy this prompt before opening Shortcuts.'
- el('nextStep').textContent='Run '+name+'. Allow the model download on first use. Paste your question into the chat prompt and tap Done.'
+ el('nextStep').textContent='Run '+name+'. On first use, choose Download weights or Manual • Choose file. Paste your question into the chat prompt and tap Done.'
  el('handoff').showModal()
  try{
   await navigator.clipboard.writeText(q)
@@ -104,7 +104,7 @@ const notes={
  correct:'Exact answers on the historical template test. Legacy models use the same prompts.',
  probes:'Exact answers out of 20. A small test of new wording.',
  actions:'Harness actions for a first-run hello reply, including setup. No device timing.',
- bytes:'First download in decimal MB, excluding the shortcut.',
+ bytes:'Weight file size in decimal MB, excluding the shortcut.',
  steps:'Completed supervised optimizer steps.',
  positions:'Sampled training positions including repeats. Nano reuses V5 pretraining.'
 }
