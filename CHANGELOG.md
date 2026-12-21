@@ -17,3 +17,5 @@ V4 — Added 500K, 2M and 10M recurrent builds, learned unknown input handling, 
 5.1 family refresh — Nano, Micro and Experimental now fetch verified compact weights on first use, announce setup stages and share one labeled chat input. The project site opens on the product overview. Physical testing pending.
 
 5.1 distribution refresh — First run offers jsDelivr downloads with numbered progress, manual import from Files, or cancellation. Verified cached weights still load directly.
+
+5.1 verification update — CDN setup verifies every part, uses Combine Text, and reports the stage and computed digest if verification fails.
