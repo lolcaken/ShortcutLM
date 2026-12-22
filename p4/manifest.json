@@ -1,0 +1,38 @@
+{
+  "Nano": {
+    "file": "Nano564.weights.txt",
+    "format": 564,
+    "parameters": 31297,
+    "width": 12,
+    "outputs": 277,
+    "rows": 1153,
+    "numeric": 31550,
+    "bytes": 154678,
+    "sha256": "98d562b47129f21f3815fc3eddfa45143fb0399b2fedf9e6c1ede84af9088e4b",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r1/distribution/"
+  },
+  "Micro": {
+    "file": "Micro564.weights.txt",
+    "format": 564,
+    "parameters": 51977,
+    "width": 20,
+    "outputs": 277,
+    "rows": 1153,
+    "numeric": 52214,
+    "bytes": 231706,
+    "sha256": "2516b9659d97f992332d29ff891056070fca092a00298f0ce4d89a27a79d145a",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r1/distribution/"
+  },
+  "Experimental": {
+    "file": "Experimental564.weights.txt",
+    "format": 564,
+    "parameters": 72657,
+    "width": 28,
+    "outputs": 277,
+    "rows": 1153,
+    "numeric": 72878,
+    "bytes": 308169,
+    "sha256": "02867a739e5c86e8cae267e8b01a3f304bdc1b9601e39a4a59d66746f9c15943",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r1/distribution/"
+  }
+}

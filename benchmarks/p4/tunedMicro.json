@@ -1,0 +1,198 @@
+{
+  "d": 20,
+  "init": 2,
+  "steps": 3500,
+  "teachers": [
+    0,
+    1,
+    2
+  ],
+  "seed": 704,
+  "corpus": "1620faf0abc0a7d2a4390154dde5acc864cab4cb9d57190e663f0af59823036f",
+  "recovery": "7e5cb054b858d4aa37963200c947868b6b9af41dd1b047285597529f8ed919ce",
+  "hard": {
+    "loss": 0.509983,
+    "forced": 23,
+    "count": 30
+  },
+  "best": 2000,
+  "history": [
+    {
+      "step": 250,
+      "loss": 0.009663,
+      "forced": 569,
+      "count": 573,
+      "dev": {
+        "loss": 0.61019,
+        "forced": 20,
+        "count": 30
+      }
+    },
+    {
+      "step": 500,
+      "loss": 0.010176,
+      "forced": 567,
+      "count": 573,
+      "dev": {
+        "loss": 0.542445,
+        "forced": 21,
+        "count": 30
+      }
+    },
+    {
+      "step": 750,
+      "loss": 0.008445,
+      "forced": 569,
+      "count": 573,
+      "dev": {
+        "loss": 0.518659,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 1000,
+      "loss": 0.008082,
+      "forced": 571,
+      "count": 573,
+      "dev": {
+        "loss": 0.529476,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 1250,
+      "loss": 0.007314,
+      "forced": 571,
+      "count": 573,
+      "dev": {
+        "loss": 0.538876,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 1500,
+      "loss": 0.006092,
+      "forced": 570,
+      "count": 573,
+      "dev": {
+        "loss": 0.509942,
+        "forced": 24,
+        "count": 30
+      }
+    },
+    {
+      "step": 1750,
+      "loss": 0.005672,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.518424,
+        "forced": 25,
+        "count": 30
+      }
+    },
+    {
+      "step": 2000,
+      "loss": 0.003932,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.509983,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 2250,
+      "loss": 0.004784,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.53382,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 2500,
+      "loss": 0.003836,
+      "forced": 571,
+      "count": 573,
+      "dev": {
+        "loss": 0.522071,
+        "forced": 24,
+        "count": 30
+      }
+    },
+    {
+      "step": 2750,
+      "loss": 0.003674,
+      "forced": 571,
+      "count": 573,
+      "dev": {
+        "loss": 0.517427,
+        "forced": 24,
+        "count": 30
+      }
+    },
+    {
+      "step": 3000,
+      "loss": 0.00401,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.525401,
+        "forced": 24,
+        "count": 30
+      }
+    },
+    {
+      "step": 3250,
+      "loss": 0.004225,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.526999,
+        "forced": 23,
+        "count": 30
+      }
+    },
+    {
+      "step": 3500,
+      "loss": 0.004236,
+      "forced": 572,
+      "count": 573,
+      "dev": {
+        "loss": 0.528059,
+        "forced": 23,
+        "count": 30
+      }
+    }
+  ],
+  "train_sequences": 34427,
+  "train_positions": 351117,
+  "positions": 2851307,
+  "elapsed": 22.83421187500062,
+  "parameters": 51977,
+  "changed": 51977,
+  "quantization": {
+    "0": {
+      "loss": 0.003988,
+      "forced": 572,
+      "count": 573
+    },
+    "4": {
+      "loss": 0.007498,
+      "forced": 571,
+      "count": 573
+    },
+    "8": {
+      "loss": 0.003932,
+      "forced": 572,
+      "count": 573
+    }
+  }
+}

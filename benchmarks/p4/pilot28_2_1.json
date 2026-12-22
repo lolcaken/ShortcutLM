@@ -1,0 +1,67 @@
+{
+  "d": 28,
+  "init": 2,
+  "steps": 1000,
+  "teachers": [
+    0,
+    1,
+    2
+  ],
+  "seed": 704,
+  "corpus": "1620faf0abc0a7d2a4390154dde5acc864cab4cb9d57190e663f0af59823036f",
+  "hard": {
+    "loss": 0.293728,
+    "forced": 21,
+    "count": 30
+  },
+  "best": 1000,
+  "history": [
+    {
+      "step": 250,
+      "loss": 0.031997,
+      "forced": 557,
+      "count": 573
+    },
+    {
+      "step": 500,
+      "loss": 0.007999,
+      "forced": 571,
+      "count": 573
+    },
+    {
+      "step": 750,
+      "loss": 0.005849,
+      "forced": 571,
+      "count": 573
+    },
+    {
+      "step": 1000,
+      "loss": 0.005561,
+      "forced": 571,
+      "count": 573
+    }
+  ],
+  "train_sequences": 9739,
+  "train_positions": 86125,
+  "positions": 712772,
+  "elapsed": 6.991314626997337,
+  "parameters": 55036,
+  "changed": 55036,
+  "quantization": {
+    "0": {
+      "loss": 0.005472,
+      "forced": 571,
+      "count": 573
+    },
+    "4": {
+      "loss": 0.020804,
+      "forced": 563,
+      "count": 573
+    },
+    "8": {
+      "loss": 0.005561,
+      "forced": 571,
+      "count": 573
+    }
+  }
+}

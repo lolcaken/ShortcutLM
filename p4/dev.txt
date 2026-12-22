@@ -1,0 +1,30 @@
+hey good morning there|Hello! How can I help?
+hi is anyone there|Hello! How can I help?
+how are u today buddy|I am doing well, thanks!
+is everything ok today|I am doing well, thanks!
+can you tell me what to call you|My name is ShortcutLM.
+what type of questions can you answer|I can chat and answer simple questions.
+would you help me|Sure! What would you like to know?
+i feel really tired|Try to get some rest.
+please share something cool|An octopus has three hearts.
+what s the capital of germany again|Berlin.
+which city is the capital city of japan|Tokyo.
+name the capital city of spain|Madrid.
+what city is the italian capital|Rome.
+what is that blue color in the sky from|Air scatters blue light more than red light.
+why does the moon glow at night|The moon reflects sunlight.
+could you explain a computer to me|A computer is a machine that follows instructions and processes data.
+explain that again please|What topic should I explain?
+what could happen to a glass if it falls|It might break.
+what does the sun do next tell me your name|My name is ShortcutLM.
+my cat is named mango next what is my cat called|#7
+my new pen is purple next what color is my new pen|#8
+i like gold next can you tell me what i like|#9
+say only the word limrix|#1
+repeat something called flasper|#1
+could you add 2 and 6|8
+what is five plus five|10
+what is my house number|I do not know.
+can you predict my future|I do not know.
+what is a flarfboon|I do not know.
+what is my father s name|I do not know.

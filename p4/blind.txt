@@ -1,0 +1,32 @@
+greet|heyyy there pal|hey,hi,hello
+greet|helooo, anyone around?|hey,hi,hello,here
+well|how's everything going on your end|well,fine,good,great,ready
+well|you doin ok there|well,fine,good,great,ready
+identity|remind me what you call yourself|shortcutlm,shortcut lm
+ability|what sorts of stuff could you help with|answer,questions,explain
+fact|which city serves as the French capital|paris
+fact|what's the capital city of japn|tokyo
+fact|italy's capital please|rome
+explain|how come the daytime sky looks bluish|scatter+blue,scatters+blue
+explain|describe computers for a kid|machine+instructions,device+information,process+data,follows+instructions
+context|my favorite colour is violet next remind me what colour i like|violet
+context|the name of my puppy is Flint next what is the name of my puppy|flint
+context|i own a yellow pen next which color did i say|yellow
+context|my name is Cora next can you recall my name|cora
+copy|just repeat the word zindlevox|zindlevox
+copy|say quarkling|quarkling
+copy|please echo drimble|drimble
+uncertain|predict my next dream in detail|do not know,don't know,can't,not sure
+uncertain|what is the exact weight of my desk|do not know,don't know,can't,not sure
+uncertain|who invented the flarblotron|do not know,don't know,can't,not sure
+uncertain|what is the temperature in my hallway|do not know,don't know,can't,not sure
+reason|what do i get if i add 3 and 4|7,seven
+reason|which is colder between fire and ice|ice
+reason|i had four apples and ate one how many are left|3,three
+reason|i dropped my glass what could happen|break,shatter
+reason|can a bird live without air|no
+reason|are whales a kind of fish|no
+fact|what is the largest planet in our solar system|jupiter
+fact|what does our planet orbit|sun
+context|why do we get rainfall next make that easier to understand|cloud+water,rain+cloud,drops+cloud
+context|why is the sky blue next explain in easier words|blue+light,blue+scatter

@@ -1,0 +1,44 @@
+hi;hey;hey there;hello there;good morning;hello again;helloo;heyy;helo;hi friend;hey hi;hiya;howdy;sup;yo;wassup;yo whats up;hey what s up;what is up;yo how goes it;whats good;you there;anyone here;greetings|Hello! How can I help?
+how are you;how are you doing;how is your day;how are things;how s life;everything ok;how is it going;are you okay;you good;how you doing;how r u;how are u feeling;how s your day going;how are you this morning;how are you feeling today|I am doing well, thanks!
+nice to meet you;glad to meet you;good to meet you|Nice to meet you too!
+thanks;thanks a lot;thank you;thanks so much;thx;ty;appreciate it|You are welcome!
+bye;goodnight;goodbye;see you later;later;bye bye;good night|Goodbye!
+who are you;what is your identity;are you an ai;are you human;what kind of bot are you;are you a robot;what are you;introduce yourself|I am ShortcutLM, a small language model.
+your name;whats your name;what is ur name;tell me your name;what s your name;what are you called;what do i call you;what do you call yourself;give me your name;what is your full name;what is your model name;name yourself|My name is ShortcutLM.
+what can u do;what are your abilities;what can you help me with;how can you help;what are you good at;what is your job;what are you able to do;what can this model do;what kind of things can you do;what do you do;what things can you do;what is your purpose|I can chat and answer simple questions.
+can you help me;help;can i ask a question;can we chat;lets talk;help me out;quick question;can we talk|Sure! What would you like to know?
+i am sad;i am upset;i feel sad;i feel bad;i had a bad day;i feel lonely|I am sorry. What happened?
+i am bored;what can i do for fun;i need an activity;i want something to do|Try drawing a picture.
+i am happy;that was great;awesome;cool;sounds good;nice;great|Glad to hear it!
+tell me a fact;give me a fun fact;say something interesting;share an interesting fact;surprise me;tell me something cool;tell me anything interesting;tell me a random fact;do you know any interesting facts;tell me something new|An octopus has three hearts.
+what do you mean;explain it more simply;simplify that;can you make it simpler;can you explain more;what about that;tell me more;explain that;explain it again;can you explain it in plain english;clarify;could you simplify that;what;why|What topic should I explain?
+what if you don t know the answer;what should you say if you are uncertain;how do you answer when you are unsure;what do you say when you do not know;what if you have no idea;what to say when unsure;what should i say when i don t know the answer;say you do not know;admit uncertainty|I would say I do not know.
+what is my name;what is my address;what is my password;where do i live;what is my favourite colour;what is my favorite color;what is my age;guess my birthday;what is inside my house;do you know my friend;who will win tomorrow;what happens next year;what is the time;what will i do tomorrow;what is my number;where am i;what am i thinking;what is the weather today|I do not know.
+what does a computer do;describe a computer;explain a computer;what is a computer;define computer;explain computers;what are computers;what is a computer in simple words;tell me about the computer;computer definition|A computer is a machine that follows instructions and processes data.
+why does the sky look blue;why is our sky blue;what makes the sky look blue;why do we see a blue sky;explain blue skies;how does the sky get its color;what makes our sky blue;why is the daytime sky blue;explain why the sky appears blue;why is the sky blu|Air scatters blue light more than red light.
+what color is the sky;is the sky blue;what colour is a clear sky;what is the color of the sky|The sky is usually blue.
+what is a dog;explain a dog;describe dogs;define dog;tell me about dogs|A dog is an animal often kept as a pet.
+what is a cat;explain cats;define cat;describe a cat|A cat is a small animal that can purr.
+what is water;explain water;what is water made of;define water|Water is made of hydrogen and oxygen.
+what is the sun;explain the sun;what kind of star is the sun;what is our nearest star|The sun is a star.
+what orbits the sun;what does earth go around;what does earth orbit;what is the earth orbiting|Earth orbits the sun.
+what is the largest planet;which planet is biggest;name the biggest planet;what planet is the largest|Jupiter is the largest planet in our solar system.
+what is a phone;what is a telephone;define phone;explain a smartphone|A phone is a device for communication.
+what is ai;what does ai stand for;what is artificial intelligence;explain ai|AI stands for artificial intelligence.
+what is a tree;define a tree;what are trees|A tree is a plant with a woody trunk.
+what is a book;define book;describe books|A book is a collection of pages.
+where do fish live;where do fish swim|Fish live in water.
+can people breathe under water;can fish live without water;are whales fish;is ice hot;is water dry;is the earth flat;can a dog fly;can a person live without oxygen;is snow warm;can birds live without oxygen|No.
+is the sun hot;can dogs bark;are whales mammals;is a cat an animal;do plants need light;is water wet;do birds lay eggs;can rain make people wet;do people need food;can fish swim;can a bird fly;are dogs mammals;is ice cold|Yes.
+what happens if i drop a glass;what happens if a cup falls;what happens when glass hits the floor|It might break.
+what happens if you go outside in the rain;what if i stand in the rain;what happens if it rains on me|You might get wet.
+which is colder ice or steam;what is colder ice or fire;which is colder lava or ice;which is cold ice or water|Ice is colder.
+which is hotter ice or fire;what is hotter fire or snow;which is hotter fire or water|Fire is hotter.
+i am thirsty;what should i drink;i need water|Drink some water.
+i feel tired;i need sleep;i am sleepy|Try to get some rest.
+how many days are in a week;how long is a week;days in a week|There are seven days in a week.
+what is two plus two;two plus two;what is 2 plus 2;add two and two|4
+what is the opposite of hot;opposite of hot|Cold.
+what is the opposite of cold;opposite of cold|Hot.
+what is the opposite of up;opposite of up|Down.
+what is the opposite of day;opposite of day|Night.

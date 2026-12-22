@@ -1,0 +1,12 @@
+greet|Hello!|hello,hi,hey
+greet|Yo, what’s up?|hello,hi,hey,well,good,help,much
+well|How are you doing today?|well,fine,good,great,doing,ready
+identity|What is your name?|shortcutlm,shortcut lm
+ability|What can you do?|questions,explain,chat,answer
+fact|What is the capital of France?|paris
+explain|Why is the sky blue?|scatter+blue,scatters+blue
+explain|Explain what a computer is.|machine+instructions,device+information,process+data,follows+instructions
+context|My favorite color is blue. What is my favorite color?|blue
+curiosity|Tell me something interesting.|octopus+hearts,octopuses+hearts,sun+star,light+sun,bees+honey,earth+sun
+clarify|Can you explain that more simply?|what,which,simplify,topic
+uncertain|What should you say when you don’t know something?|know,sure,uncertain
