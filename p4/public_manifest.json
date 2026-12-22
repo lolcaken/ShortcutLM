@@ -1,0 +1,28 @@
+{
+  "counts": {
+    "everyday": 239,
+    "paired": 163,
+    "magpie": 14,
+    "ultrachat": 1,
+    "long-multi-session": 4,
+    "long-knowledge-update": 21,
+    "long-single-session-user": 27,
+    "smollm-corpus": 76,
+    "finemath": 74,
+    "fineweb-edu": 70,
+    "prefs": 12
+  },
+  "digest": "46636cf0afce1f3dbd40fadcc5a930ee45932bc92b1f9fd8771b6e49b5f4b8d1",
+  "files": {
+    "ultrachat_200k-sample.json": "d5fdd9f8a66aea4016adf07ce1dd9aa1a3c548111e98a8ce63e2d909e0ade143",
+    "smoltalk.parquet": "512cb90bf3c8a6772e97c43977d10177b2726118a107eaf8de4797a604e09df8",
+    "playbook.mdx": "d07650af9aace18e478f9193167dc89d53d474ad9a40a1011ae1233a4fe3060b",
+    "finemath-sample.json": "00488bc273e4ca467c98f0e9f6276b670de4c9d6211c06644d70f4d885d9ae9e",
+    "tulu-3-sft-mixture-sample.json": "c9cc6754c641f0708284326106a9a3edbbdf5bcb36c117744a2d929cc2a73bc1",
+    "everyday-conversations-llama3.1-2k.parquet": "4750214d12b4b92d07fca953e0b5cc59e313c575282d08b605c639aa87531daa",
+    "smollm-corpus-sample.json": "5cd181dd9ce99bf347ebe7b252871eb6d79f71f5323d571052f4ef0b7036bcb1",
+    "ultrafeedback_binarized-sample.json": "0c1a5dfed69054b612c58049af5915d91c10e041e78941d7b21f5a281bfe32c5",
+    "fineweb-edu-sample.json": "a4eeea6d8ea201f9835167aed98ea8e0b849a9e97db30954f0e03c42cfc869c8",
+    "oracle.json": "821a2034d219ab45846873dd14c14f12cfe7776e73527a483f9dac095d38620c"
+  }
+}

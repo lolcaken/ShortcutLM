@@ -26,7 +26,7 @@ def freeze():
         )
         out.write_bytes(raw)
         print(n, len(raw))
-    manifest()
+    # The deployable manifest is created after conversation training.
 
 
 if __name__ == "__main__":

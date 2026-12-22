@@ -12,7 +12,13 @@ B = Path("benchmarks/p4")
 
 
 def load(name):
-    return json.loads(gzip.decompress((P / (name + ".json.gz")).read_bytes()))
+    path = P / (name + ".json.gz")
+    raw = (
+        path.read_bytes()
+        if path.is_file()
+        else b"".join(f.read_bytes() for f in sorted(P.glob(name + ".json.gz.*")))
+    )
+    return json.loads(gzip.decompress(raw))
 
 
 def run(m, q, limit=16, trace=None, times=None):
@@ -66,8 +72,8 @@ def ready(m):
     return m
 
 
-def pack(name):
-    m = load(name)
+def pack(name, conversation=False):
+    m = load(("bridge" if conversation else "") + name)
     d = m["width"]
     v = m["inputs"]
     o = m["outputs"]
@@ -100,8 +106,14 @@ def pack(name):
         doc["w" + str(i + 1)] = compact(
             dict(n=[x + 128 for x in m["head"][i]] + [m["bias"][i] + 32768])
         )
+    if conversation:
+        from p4.memory import writer
+
+        wm = writer()
+        for key, row in wm["words"].items():
+            doc["t" + key] = compact(dict(n=[v + 128 for line in row for v in line]))
     raw = compact(doc).encode("ascii")
-    file = name + "564.weights.txt"
+    file = name + ("564.weights.txt" if conversation else "base564.weights.txt")
     dest.mkdir(exist_ok=True, parents=True)
     (dest / file).write_bytes(raw)
     return dict(
@@ -111,7 +123,10 @@ def pack(name):
         width=d,
         outputs=len(o),
         rows=len(v) + len(o) - 1,
-        numeric=m["params"] - 2 * d + len(o),
+        numeric=m["params"]
+        - 2 * d
+        + len(o)
+        + (40 * len(wm["words"]) if conversation else 0),
         bytes=len(raw),
         sha256=hashlib.sha256(raw).hexdigest(),
         cdn=CDN,
@@ -119,8 +134,8 @@ def pack(name):
 
 
 def manifest():
-    meta = {name: pack(name) for name in NAMES}
-    path = P / "manifest.json"
+    meta = {name: pack(name, True) for name in NAMES}
+    path = P / "chat_manifest.json"
     if path.exists():
         assert meta == json.loads(path.read_text())
     else:

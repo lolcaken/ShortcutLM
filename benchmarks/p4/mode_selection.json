@@ -1,0 +1,1367 @@
+{
+  "Nano-recent8": {
+    "hit": 11,
+    "memory": 0,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.312,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "jazz",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "black",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "The Roman numeral for 50 is okay.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Nano-recent24": {
+    "hit": 13,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.382,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "jazz",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "The Roman numeral for 50 is okay.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Nano-recent48": {
+    "hit": 13,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.445,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "jazz",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "The Roman numeral for 50 is okay.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Nano-selective0": {
+    "hit": 18,
+    "memory": 8,
+    "followup": [
+      "What topic should I explain?",
+      false
+    ],
+    "median": 0.242,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "jazz",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "sprig",
+        true
+      ],
+      [
+        "camping",
+        true
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "What topic should I explain?",
+        false
+      ]
+    ]
+  },
+  "Nano-hybrid10": {
+    "hit": 19,
+    "memory": 8,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.266,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "jazz",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "sprig",
+        true
+      ],
+      [
+        "camping",
+        true
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Micro-recent8": {
+    "hit": 11,
+    "memory": 0,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.384,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "There are seven days in a week.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        false
+      ],
+      [
+        "Nice to meet you!",
+        false
+      ],
+      [
+        "Rome.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Micro-recent24": {
+    "hit": 13,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.478,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "There are seven days in a week.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Micro-recent48": {
+    "hit": 13,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.624,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "There are seven days in a week.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "Got it.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Micro-selective0": {
+    "hit": 17,
+    "memory": 6,
+    "followup": [
+      "What topic should I explain?",
+      false
+    ],
+    "median": 0.356,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "sprig",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "What topic should I explain?",
+        false
+      ]
+    ]
+  },
+  "Micro-hybrid10": {
+    "hit": 19,
+    "memory": 8,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.343,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "There are seven days in a week.",
+        false
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "sprig",
+        true
+      ],
+      [
+        "camping",
+        true
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Experimental-recent8": {
+    "hit": 12,
+    "memory": 0,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.478,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Experimental-recent24": {
+    "hit": 14,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.57,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "That is a nice name.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I can remember a few things you tell me.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Experimental-recent48": {
+    "hit": 14,
+    "memory": 2,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.713,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "That is a nice name.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "black",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I can remember a few things you tell me.",
+        false
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  },
+  "Experimental-selective0": {
+    "hit": 17,
+    "memory": 6,
+    "followup": [
+      "What topic should I explain?",
+      false
+    ],
+    "median": 0.416,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "I do not know.",
+        false
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "What topic should I explain?",
+        false
+      ]
+    ]
+  },
+  "Experimental-hybrid10": {
+    "hit": 19,
+    "memory": 8,
+    "followup": [
+      "Water drops fall from clouds.",
+      true
+    ],
+    "median": 0.422,
+    "raw": [
+      [
+        "Hello! How can I help?",
+        true
+      ],
+      [
+        "Nice to meet you!",
+        true
+      ],
+      [
+        "What do you like about it?",
+        true
+      ],
+      [
+        "That is a nice name.",
+        true
+      ],
+      [
+        "A computer is a machine that follows instructions and processes data.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "friend",
+        false
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "Got it.",
+        true
+      ],
+      [
+        "green",
+        true
+      ],
+      [
+        "black",
+        true
+      ],
+      [
+        "cocoa",
+        true
+      ],
+      [
+        "jay",
+        true
+      ],
+      [
+        "bern",
+        true
+      ],
+      [
+        "sprig",
+        true
+      ],
+      [
+        "camping",
+        true
+      ],
+      [
+        "jazz",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ],
+      [
+        "Water drops fall from clouds.",
+        true
+      ]
+    ]
+  }
+}

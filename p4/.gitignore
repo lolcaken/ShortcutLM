@@ -6,3 +6,5 @@ Micro.json
 Experimental.json
 recovery.jsonl
 tuned*.json
+chat*.json.gz
+bridge*.json.gz

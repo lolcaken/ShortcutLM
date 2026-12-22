@@ -1,0 +1,92 @@
+[
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceTB/smoltalk",
+    "revision": "5feaf2fd3ffca7c237fc38d1861bc30365d48ffa",
+    "license": null,
+    "readme_sha256": "b6ff197df18e272fe15361db889638f9679b8443f299034137b5234acd8d3487"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceTB/everyday-conversations-llama3.1-2k",
+    "revision": "14f543216b9ba42b6b951dc5bd199460d193b162",
+    "license": "apache-2.0",
+    "readme_sha256": "7c0b4d4c9c8de6651d3646d91e92638d46beb67f867f7200a996b72f2611d95a"
+  },
+  {
+    "url": "https://huggingface.co/datasets/allenai/tulu-3-sft-mixture",
+    "revision": "b14afda60f1bbebe55d5d2fa1e4df5042f97f8be",
+    "license": "odc-by",
+    "readme_sha256": "1b6fff37d3f206b70086d9d65015a75dfb98b603a99af7330b0d44cd198464d6"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrachat_200k",
+    "revision": "8049631c405ae6576f93f445c6b8166f76f5505a",
+    "license": "mit",
+    "readme_sha256": "d2b3bf76702b85b28172f4dd971ae80c03348cd3fee518c7e6e6f4d43dd33431"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceTB/smollm-corpus",
+    "revision": "3ba9d605774198c5868892d7a8deda78031a781f",
+    "license": "odc-by",
+    "readme_sha256": "e09544d7132303ae6bbc6e156e984db0305d81561615476be49eabd4be4b8bed"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceFW/fineweb-edu",
+    "revision": "87f09149ef4734204d70ed1d046ddc9ca3f2b8f9",
+    "license": "odc-by",
+    "readme_sha256": "a0cc8998a20499432b28b6575f3046b714938eb8e11b8d59a1d25ddf3716061e"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceTB/finemath",
+    "revision": "e92b25a616738fe95dc186b64dfb19f9c8525594",
+    "license": "odc-by",
+    "readme_sha256": "77b9162c99fc6b5944da8793f18fb99c3b520ab7cdce0cc67ec8a1e47871da61"
+  },
+  {
+    "url": "https://huggingface.co/datasets/HuggingFaceH4/ultrafeedback_binarized",
+    "revision": "3949bf5f8c17c394422ccfab0c31ea9c20bdeb85",
+    "license": "mit",
+    "readme_sha256": "c774e58776969093f0dad0a3ddf031e943f36aeabd34471d29b21fac36469d25"
+  },
+  {
+    "url": "https://huggingface.co/spaces/HuggingFaceTB/smol-training-playbook",
+    "revision": "279e0014287b7d0d815fc8a69b98fc3cfc6e923e",
+    "license": null,
+    "readme_sha256": "a3049385e9fc4967bf90a069b7922bd5c7f15a4259721bb5cfadf4781cddff18"
+  },
+  {
+    "url": "https://github.com/huggingface/smollm",
+    "revision": "438be18dae658a638f3a6976fdf5190bb6d68619",
+    "license": "Apache-2.0",
+    "readme_sha256": "f3c2703a7e65a22c5260e469dec695be8b5880e0176e1972bd97e1e5bc2b441c"
+  },
+  {
+    "url": "https://github.com/huggingface/alignment-handbook",
+    "revision": "53c11c328684f965162f41ff93185bb9e0448263",
+    "license": "Apache-2.0",
+    "readme_sha256": "81968ef726bf2d77a3f0fc852f71446773492d64448b47c62ad51f2bceec9e91"
+  },
+  {
+    "url": "https://github.com/huggingface/transformers",
+    "revision": "d21dedb0b9e270a24da1f0df4cc169510b54dd8d",
+    "license": "Apache-2.0",
+    "readme_sha256": "79d656bac5a82cca071d525fa18e807ecd0f1211e4c9fca539eda18848999e81"
+  },
+  {
+    "url": "https://github.com/huggingface/trl",
+    "revision": "0c20001ed88dc3d83b67143c3b5acd8766b1c2fb",
+    "license": "Apache-2.0",
+    "readme_sha256": "a8c0f79fc0c8449c58a8437d08e6a6545e3e80fac7138962c953e24865bc9a38"
+  },
+  {
+    "url": "https://github.com/huggingface/peft",
+    "revision": "a51ec4991c2df56e5f9fb89417ab3a6efa9e067f",
+    "license": "Apache-2.0",
+    "readme_sha256": "bded606f05727a975a03625a7b0b561be8b048ffacafd78874e80242d981f2d2"
+  },
+  {
+    "url": "https://openai.com/index/instruction-following/",
+    "revision": null,
+    "license": "web article",
+    "readme_sha256": "f1e40de82d71031e8311c34038c2bf9c649bc81bf8f9a21d00bfaf266b2840a9"
+  }
+]

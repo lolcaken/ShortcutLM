@@ -1,0 +1,8 @@
+{
+  "steps": 1350,
+  "training_labels": 2964,
+  "training_correct": 2964,
+  "false_writes": 48,
+  "words": 785,
+  "positions": 76530
+}
