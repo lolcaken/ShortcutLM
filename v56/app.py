@@ -37,7 +37,12 @@ def main_menu(preview=3):
         "Done",
     ]
     with menu(
-        f"ShortcutLM 5.6 p{preview}  /  $model\n$status · $storageMode · $mode", options
+        (
+            f"ShortcutLM 5.6 p{preview}  /  $model\n$status · $storageMode · $mode"
+            if preview == 3
+            else "$model  /  5.6 P4\n$status  ·  $storageMode  ·  $mode"
+        ),
+        options,
     ) as c:
         c(options[0])
         new_chat()
@@ -49,7 +54,11 @@ def main_menu(preview=3):
             go(dst)
         c(options[7])
         show(
-            "ShortcutLM 5.6 • Research preview\n$model\n$spec\n\nModels generate text locally using learned weights. Replies can be wrong. The previous question provides context. Auto-save uses the Shortcuts folder, which may sync through iCloud. Choose Settings → Storage for session-only chat."
+            (
+                "ShortcutLM 5.6  /  Preview 4\n$model\n$spec\n\nTrained with Qwen and SmolLM2. Generation runs offline in Shortcuts. Small models can lose context or invent answers. Inspect Memory shows what was retained. Auto-save can sync via iCloud. Select Session only in Settings → Storage to avoid saving chats."
+                if preview == 4
+                else "ShortcutLM 5.6 • Research preview\n$model\n$spec\n\nModels generate text locally using learned weights. Replies can be wrong. The previous question provides context. Auto-save uses the Shortcuts folder, which may sync through iCloud. Choose Settings → Storage for session-only chat."
+            )
         )
         c(options[8])
         emit("exit")
@@ -65,7 +74,7 @@ def select(idx):
     setn("dirty", 1)
 
 
-def manager(meta, label=label):
+def manager(meta, label=label, edition=None, guard=None):
     names = list(meta)
     sett("list", "Files found • verify before use")
     for i, n in enumerate(names, 1):
@@ -74,6 +83,7 @@ def manager(meta, label=label):
     titles = [
         "Switch Model",
         "Install or Verify",
+        *(["Custom Weights"] if edition else []),
         "Repair or Reinstall",
         "Model Information",
         "Back",
@@ -82,7 +92,7 @@ def manager(meta, label=label):
         c(titles[0])
         with menu(
             (
-                "Choose a conversational model. Each runs locally."
+                "Choose a model\nSpark uses the fewest channels. Orbit balances size and speed. Zenith is the widest."
                 if len(names) == 3
                 else "Compact • smaller and faster\nDirect • continued from 5.1\nBoth learned from SmolLM2."
             ),
@@ -97,7 +107,11 @@ def manager(meta, label=label):
         c(titles[1])
         setn("repair", 0)
         go(VERIFY)
-        c(titles[2])
+        if edition:
+            c("Custom Weights")
+            edition.custom(guard, meta)
+            go(MODELS)
+        c("Repair or Reinstall")
         with menu(
             "Reinstall $model? A replacement must match the signed checksum.",
             ["Reinstall", "Back"],
@@ -107,7 +121,7 @@ def manager(meta, label=label):
             go(VERIFY)
             q("Back")
             go(MODELS)
-        c(titles[3])
+        c("Model Information")
         show(
             "$model\n$spec\n\nPreview 4 requires new weights. A verified backup uses a second copy."
             if len(names) == 3
@@ -172,7 +186,10 @@ def settings(g, tiers=None):
             options(
                 "Conversation context",
                 "context",
-                {"Hybrid memory" if tiers else "Previous question": 1, "Current message only": 0},
+                {
+                    "Hybrid memory" if tiers else "Previous question": 1,
+                    "Current message only": 0,
+                },
             )
             opt("Reply Controls")
             options(
@@ -262,11 +279,12 @@ def settings(g, tiers=None):
         go(MAIN)
 
 
-def diagnostics(g):
+def diagnostics(g, edition=None):
     with menu(
         "Diagnostics & Recovery\nLast error • $lastError",
         [
             "Self-test",
+            *(["Run Benchmark"] if edition else []),
             "Verify Model",
             "Repair Model",
             "Safe Mode",
@@ -278,6 +296,11 @@ def diagnostics(g):
         c("Self-test")
         g.check()
         go(DIAG)
+        if edition:
+            c("Run Benchmark")
+            setn("fresh", 1)
+            setn("bench", 1)
+            go(CHAT)
         c("Verify Model")
         setn("repair", 0)
         go(VERIFY)
@@ -300,14 +323,25 @@ def diagnostics(g):
         go(MAIN)
 
 
-def history(g):
+def history(g, edition=None):
     with menu(
         "Chat History · $turns turns\nUp to 12 turns per chat plus the previous chat.",
-        ["Current Chat", "Previous Chat", "Continue Chat", "Export Transcript", "Back"],
+        [
+            "Current Chat",
+            *(["Inspect Memory"] if edition else []),
+            "Previous Chat",
+            "Continue Chat",
+            "Export Transcript",
+            "Back",
+        ],
     ) as c:
         c("Current Chat")
         show("$history")
         go(HISTORY)
+        if edition:
+            c("Inspect Memory")
+            edition.inspect_memory()
+            go(HISTORY)
         c("Previous Chat")
         show("$older")
         go(HISTORY)
@@ -386,7 +420,7 @@ def message(g, pattern=pattern, edition=None):
         go(GEN)
 
 
-def finish(g,edition=None):
+def finish(g, edition=None):
     with cond(count(matches("$answer", r"\S")), 4, 0):
         g.fault(400)
     with cond("$ended", 4, 0):
@@ -404,8 +438,10 @@ def finish(g,edition=None):
             setn("prevTurns", 0)
             sett("prevHistory", "—")
     put("turns", calc("$prevTurns+1"))
-    if edition: edition.commit()
-    else: put("prior", "$question")
+    if edition:
+        edition.commit()
+    else:
+        put("prior", "$question")
     sett("history", "$prevHistory\nYou · $question\n$model · $answer\n")
     sett("reply", "$model\n$answer")
     with cond("$details", 4, 1):
@@ -434,7 +470,7 @@ def generate(edition=None):
     A.clear()
     meta = edition.manifest() if edition else manifest()
     names = list(meta)
-    display = (lambda name: name) if edition else label
+    display = edition.title if edition else label
     g = Session(len(names))
     g.boot()
     setn("timeValid", 1)
@@ -459,6 +495,8 @@ def generate(edition=None):
     sett("answer", " ")
     sett("reply", " ")
     setn("regen", 0)
+    if edition:
+        setn("bench", 0)
     with loop(400):
         setn("openControls", 0)
         put("page", "$screen")
@@ -491,11 +529,11 @@ def generate(edition=None):
                 sett("storageMode", "Saving off")
             main_menu(4 if edition else 3)
         with cond("$page", 4, MODELS):
-            manager(meta, display)
+            manager(meta, edition.pick if edition else display, edition, g)
         with cond("$page", 4, PREFS):
-            settings(g, names if edition else None)
+            settings(g, [edition.pick(n) for n in names] if edition else None)
         with cond("$page", 4, DIAG):
-            diagnostics(g)
+            diagnostics(g, edition)
         with cond("$page", 4, STATUS):
             monitor(g, meta)
         with cond("$page", 4, REPLY):
@@ -506,7 +544,7 @@ def generate(edition=None):
                     with cond("$autosave", 4, 1):
                         g.restore(False)
                 if page == HISTORY:
-                    history(g)
+                    history(g, edition)
         setn("needs", 0)
         with cond("$page", 4, CHAT):
             with cond("$loaded", 4, 0):
@@ -518,6 +556,8 @@ def generate(edition=None):
                 with cond("$tier", 4, i):
                     g.name = n
                     g.setup(n, meta[n])
+                    if edition:
+                        edition.attach_gains(g, meta[n])
                     sett("model", display(n))
                     setn("loaded", i)
                     sett("status", "Verified")
@@ -526,14 +566,26 @@ def generate(edition=None):
             with cond("$page", 4, VERIFY):
                 show("$model • installed and verified.")
         with cond("$page", 4, CHAT):
-            put(
-                "draft",
-                emit(
-                    "ask",
-                    WFAskActionPrompt=fmt("$model · Send a message"),
-                    WFInputType="Text",
-                ),
-            )
+
+            def draft():
+                put(
+                    "draft",
+                    emit(
+                        "ask",
+                        WFAskActionPrompt=fmt("$model · Send a message"),
+                        WFInputType="Text",
+                    ),
+                )
+
+            if edition:
+                with cond("$bench", 4, 0):
+                    draft()
+                with cond("$bench", 4, 1):
+                    sett("draft", "What is a computer?")
+                    put("regularMode", "$safe")
+                    setn("safe", 1)
+            else:
+                draft()
             setn("regen", 0)
             go(INPUT)
         # A newly accepted question goes straight to the kernel. Continuous
@@ -547,7 +599,7 @@ def generate(edition=None):
             with cond("$safe", 4, 1):
                 put("saveCap", "$cap")
                 setn("cap", 16)
-            message(g, edition.pattern if edition else pattern,edition)
+            message(g, edition.pattern if edition else pattern, edition)
             with cond("$safe", 4, 1):
                 put("cap", "$saveCap")
         with cond("$screen", 4, GEN):
@@ -573,7 +625,8 @@ def generate(edition=None):
             with has(start):
                 put("started", start)
                 setn("clockReady", 1)
-            if edition:edition.begin(g)
+            if edition:
+                edition.begin(g)
             for i, n in enumerate(names, 1):
                 with cond("$tier", 4, i):
                     if edition:
@@ -600,7 +653,18 @@ def generate(edition=None):
             with cond("$safe", 4, 1):
                 put("limit", "$saveLimit")
                 put("temp", "$saveTemp")
-            finish(g,edition)
+            if edition:
+                with cond("$bench", 4, 0):
+                    finish(g, edition)
+                with cond("$bench", 4, 1):
+                    put("safe", "$regularMode")
+                    show(
+                        "Benchmark · $model\nWhat is a computer?\n$answer\n\n$produced tokens · greedy · no chat saved. Choose Refresh Status to see timing where available."
+                    )
+                    setn("bench", 0)
+                    go(STATUS)
+            else:
+                finish(g)
         with cond("$openControls", 4, 1):
             controls()
         with cond("$saveTurn", 4, 1):
@@ -626,7 +690,7 @@ def generate(edition=None):
     show("Session limit reached. Reopen ShortcutLM to continue.")
     normalize_text_fields()
     print("ShortcutLM", len(A), bounds(A), flush=True)
-    save(edition.KEY if edition else KEY)
+    save(edition.KEY, edition.ICON) if edition else save(KEY)
 
 
 if __name__ == "__main__":

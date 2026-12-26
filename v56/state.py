@@ -59,7 +59,7 @@ def shape(body, config, tiers=6):
         + SEP
         + "(?:[0-9]|1[0-2])"
         + SEP
-        + (".{1,512}" if tiers==6 else ".{1,8192}")
+        + (".{1,512}" if tiers == 6 else ".{1,8192}")
         + SEP
         + ".{1,80000}"
         + SEP
@@ -100,7 +100,7 @@ def empty_chat():
 class Session(Guard):
     def __init__(self, tiers=6):
         self.tiers = tiers
-        self.chat_path=CHAT if tiers==6 else "ShortcutLM-564-chats.txt"
+        self.chat_path = CHAT if tiers == 6 else "ShortcutLM-564-chats.txt"
         self.settings = CONFIG if tiers == 6 else "ShortcutLM-564-settings.txt"
         super().__init__("ShortcutLM")
         self.journal = (
@@ -126,6 +126,14 @@ class Session(Guard):
         if code == 401:
             setn("timeValid", 0)
         item = report("$model", code)
+        if self.tiers == 3 and code == 201:
+            item["hint"] = (
+                "Choose the matching P4 weights in Manual or download a fresh copy. Previous verified files are kept."
+            )
+        if self.tiers == 3 and code == 206:
+            item["hint"] = (
+                "Check the model ID, width and SHA-256. Restore Base to stop using a custom adapter."
+            )
         if code == 204:
             item["message"] = "The saved weight file failed verification."
             item["hint"] = (
@@ -134,6 +142,8 @@ class Session(Guard):
         if code == 100:
             item["hint"] = (
                 "Use up to $cap tokens including context. Start New Chat to reset it."
+                if self.tiers == 6
+                else "Send 1 to $cap input tokens. Shorten the message or change Settings → Conversation."
             )
         sett("log", json.dumps(item, separators=(",", ":")))
         if stop or code in (100, 500, 600):

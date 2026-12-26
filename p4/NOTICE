@@ -5,3 +5,10 @@ and ../v56/Apache-2.0.txt for the license. No complete teacher is bundled.
 The students project the Qwen tied embedding into a new lexicon and width,
 reuse it in the readout, then fine-tune and quantize it with new gates and
 biases. All three teachers supplied word-boundary supervision.
+
+Chat training used small samples of HuggingFaceTB/everyday-conversations-llama3.1-2k,
+HuggingFaceTB/smoltalk, HuggingFaceH4/ultrachat_200k, HuggingFaceTB/smollm-corpus,
+HuggingFaceFW/fineweb-edu, HuggingFaceTB/finemath,
+HuggingFaceH4/ultrafeedback_binarized and the LongMemEval authors' oracle data.
+See p4/resources.json and p4/public_manifest.json in the source repository.
+No source corpus or teacher runtime is included in the inference packages.

@@ -7,6 +7,7 @@ from v4.build import has
 from v56.weights import CDN, widths
 
 errors = {
+    206: ("adapter", "Invalid custom weights.", "Use a compatible adapter."),
     100: (
         "input",
         "Empty or over the input limit.",

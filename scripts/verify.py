@@ -53,6 +53,9 @@ if Path("shortcuts/release/56").is_dir():
 if Path("shortcuts/release/56app3").is_dir():
     subprocess.run([sys.executable, "-m", "v56.app_release"], check=True)
 
+if Path("shortcuts/release/564").is_dir():
+    subprocess.run([sys.executable, "-m", "p4.release"], check=True)
+
 for archive in generated.glob("*.shortcut.gz"):
     expanded = archive.with_suffix("")
     unpacked = gzip.decompress(archive.read_bytes())
@@ -110,6 +113,12 @@ for src in generated.glob("*.shortcut"):
                 for p in files
                 if p.read_bytes().startswith((b"bplist", b"<?xml"))
             )
+        if src.name=="FamilyConversation56.shortcut":
+            icon=plistlib.loads(raw)["WFWorkflowIcon"]
+            expected_icon=plistlib.loads(src.read_bytes())["WFWorkflowIcon"]
+            print("Signed Preview 4 icon", icon, flush=True)
+            for k, value in expected_icon.items():
+                assert icon.get(k)==value,(k,icon,value)
         actions = plistlib.loads(raw)["WFWorkflowActions"]
         expected = plistlib.loads(src.read_bytes())["WFWorkflowActions"]
         # The Apple serializer adds an input on End If delimiters.

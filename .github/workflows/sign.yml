@@ -108,3 +108,27 @@ jobs:
           python3 -m v56.check_downloads
           (cd .cache/56/shared && sha256sum -c SHA256SUMS)
           gh release create "$tag" .cache/56/shared/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 · Chat and settings save fix" --notes "Replace ShortcutLM56 and check for 5.6 p3. All six weight packages are unchanged. Replies appear before history is saved. Failed history or settings verification pauses further saves of that kind for the session. Weight verification remains mandatory. Chat files are readable and may sync with iCloud. Use Settings → Storage → Session only to opt out. Type /menu after a reply to access controls. Signed payload checked on macOS. Physical iPhone validation is pending. Keep 5.1."
+  chat564:
+    needs: verify
+    if: github.ref == 'refs/heads/main' && github.repository == 'lolcaken/ShortcutLM'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the research candidate and publish only as a prerelease
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          tag=v5.6.0-preview.4
+          if gh release view "$tag" >/dev/null 2>&1; then exit 0; fi
+          python3 -m p4.release
+          python3 -m p4.test
+          git diff --exit-code benchmarks/p4/native.json
+          python3 -m p4.check_downloads
+          (cd .cache/p4/release && sha256sum -c SHA256SUMS)
+          gh release create "$tag" .cache/p4/release/* --prerelease --target "$GITHUB_SHA" --title "ShortcutLM 5.6 Preview 4 · Spark, Orbit and Zenith" --notes "Research test artifacts only. Physical iPhone installation, glyph display and speed remain unverified. Conversational gates failed. All three retained 12/23 memory answers and missed all four simplification requests in the new holdout. Add ShortcutLM56.shortcut and look for 5.6 P4. Choose Model Manager → Switch Model, then New Chat → Download weights. Manual uses the selected model’s .weights.txt. See P4.md for install, privacy, recovery and icons. Use /menu after an answer. Keep your previous version."
+          python3 -m p4.check_downloads --release

@@ -17,6 +17,7 @@ def run(
     inject=None,
     native=None,
     selected=None,
+    observe=None,
 ):
     file = Path("shortcuts/generated/" + name + ".shortcut")
     actions, ends, menus = compiled(name, file.stat().st_mtime_ns)
@@ -48,6 +49,8 @@ def run(
         while i < end:
             a, p = actions[i]
             steps += 1
+            if observe is not None:
+                observe(a, p, env, steps)
             out = None
 
             def val(k="WFInput"):
@@ -159,7 +162,7 @@ def run(
                     events.append(("status", val("WFNotificationActionBody")))
             elif a == "downloadurl":
                 assert p["WFHTTPMethod"] == "GET" and fetch is not None
-                out = fetch(p["WFURL"])
+                out = fetch(val("WFURL"))
             elif a == "documentpicker.open":
                 assert (
                     p["WFShowFilePicker"] is False and p["WFGetFolderContents"] is False
@@ -194,7 +197,7 @@ def run(
                 assert k > 0
                 out = val()[k - 1]
             elif a == "number.random":
-                out = draw
+                out = draw() if callable(draw) else draw
             elif a == "calculateexpression":
                 s = read(p["Input"], True).replace("^", "**")
                 assert re.fullmatch(

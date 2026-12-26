@@ -1,0 +1,40 @@
+{
+  "actions": 15826,
+  "bounds": [
+    8,
+    82,
+    330
+  ],
+  "sessions": 160,
+  "models": {
+    "Spark": {
+      "cold": 3411,
+      "offline": 3392,
+      "turns": 65,
+      "logits": 11561,
+      "max_error": 2.1827872842550278e-11,
+      "thirty_turn_actions": 113672,
+      "first_token_actions": 1952
+    },
+    "Orbit": {
+      "cold": 4017,
+      "offline": 3998,
+      "turns": 65,
+      "logits": 11438,
+      "max_error": 2.1827872842550278e-11,
+      "thirty_turn_actions": 139475,
+      "first_token_actions": 2265
+    },
+    "Zenith": {
+      "cold": 4717,
+      "offline": 4698,
+      "turns": 65,
+      "logits": 11701,
+      "max_error": 2.9103830456733704e-11,
+      "thirty_turn_actions": 182161,
+      "first_token_actions": 2612
+    }
+  },
+  "simulator": true,
+  "menu_options": 115
+}

@@ -40,7 +40,18 @@ def prompt(q, history, mode="hybrid", budget=24):
     return prefix + current
 
 
-def infer(m, words, mem, limit=16, trace=None, times=None, ablate=False):
+def infer(
+    m,
+    words,
+    mem,
+    limit=16,
+    trace=None,
+    times=None,
+    ablate=False,
+    temp=0,
+    draw=500000,
+    gains=None,
+):
     h = [0] * m["width"]
 
     def consume(i):
@@ -54,6 +65,8 @@ def infer(m, words, mem, limit=16, trace=None, times=None, ablate=False):
     ids = []
     for step in range(limit):
         z = [max(0, x) for x in h]
+        if gains is not None:
+            z = [h * g / 128 for h, g in zip(z, gains, strict=True)]
         scores = {}
         for i in m["routes"][code]:
             w = m["outputs"][i]
@@ -67,6 +80,20 @@ def infer(m, words, mem, limit=16, trace=None, times=None, ablate=False):
         if trace is not None:
             trace.append(scores)
         y = max(scores, key=scores.get)
+        if temp:
+            import math
+
+            runner = max(
+                (i for i in scores if scores[i] < scores[y]),
+                key=scores.get,
+                default=None,
+            )
+            if runner is not None:
+                gap = (scores[y] - scores[runner]) * 10 / (1024 * temp)
+                if gap < 20 and (draw() if callable(draw) else draw) <= 1000000 / (
+                    1 + 2.718281828459**gap
+                ):
+                    y = runner
         if y == 0:
             break
         if y == code or len(ids) > 2 and y == ids[-2] and code == ids[-3]:

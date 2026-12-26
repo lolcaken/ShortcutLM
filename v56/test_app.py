@@ -36,7 +36,14 @@ def audit():
         p = a["WFWorkflowActionParameters"]
         assert k not in ("runworkflow", "openurl", "url")
         if k == "downloadurl":
-            assert p["WFURL"].startswith(CDN) and p["WFHTTPMethod"] == "GET"
+            assert p["WFHTTPMethod"] == "GET"
+            if isinstance(p["WFURL"], str):
+                assert p["WFURL"].startswith(CDN)
+            else:
+                assert (
+                    KEY == "FamilyConversation56"
+                    and p["WFURL"]["Value"]["string"] == "\ufffc"
+                )
         walk(p)
         if "WFControlFlowMode" in p:
             mode = p["WFControlFlowMode"]

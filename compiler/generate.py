@@ -209,13 +209,12 @@ def bounds(actions):
     return [max(xs) for xs in zip(*limits)]
 
 
-def save(name):
+def save(name, icon=None):
     bounds(A)
     root = dict(
         WFWorkflowActions=A,
-        WFWorkflowIcon=dict(
-            WFWorkflowIconStartColor=463140863, WFWorkflowIconGlyphNumber=59771
-        ),
+        WFWorkflowIcon=icon
+        or dict(WFWorkflowIconStartColor=463140863, WFWorkflowIconGlyphNumber=59771),
         WFWorkflowTypes=[],
         WFWorkflowInputContentItemClasses=[],
         WFWorkflowMinimumClientVersion=900,
