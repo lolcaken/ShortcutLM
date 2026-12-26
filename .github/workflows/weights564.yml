@@ -14,11 +14,11 @@ jobs:
       - name: Publish only verified public model data under a dedicated tag
         run: |
           set -euo pipefail
-          tag=weights-564-r1
+          tag=weights-564-r2
           if git ls-remote --exit-code --tags origin "refs/tags/$tag"; then exit 0; fi
           python3 -m p4.runtime
           mkdir distribution
-          for name in Nano Micro Experimental; do cp "shortcuts/packages/${name}564.weights.txt" distribution/; done
+          cp shortcuts/packages/shortcutlm-*-5.6-p4.weights.txt distribution/
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           export GIT_INDEX_FILE="$RUNNER_TEMP/weight-index"

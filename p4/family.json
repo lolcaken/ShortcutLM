@@ -1,0 +1,149 @@
+{
+  "Spark": {
+    "file": "shortcutlm-spark-5.6-p4.weights.txt",
+    "format": 564,
+    "parameters": 95335,
+    "width": 12,
+    "outputs": 1627,
+    "rows": 3090,
+    "numeric": 128338,
+    "bytes": 660785,
+    "sha256": "6458e14e361ee4f4b670554a795ddff56578be585efadfa47a36a3ed02b03cb5",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r2/distribution/",
+    "id": "shortcutlm-spark-5.6-p4",
+    "name": "ShortcutLM Spark",
+    "role": "Lightweight",
+    "architecture": "SLM-R564-1",
+    "stage": "replay",
+    "aliases": [
+      "Nano"
+    ],
+    "tokenizer": "lex564-1bac5873f93cb736ca2ea7aa7cccf3714c7f9f153c90f2a6a0673c9176e6a08c",
+    "tensors": {
+      "add_gate": [
+        3090,
+        24
+      ],
+      "head_bias": [
+        1627,
+        13
+      ],
+      "writer": [
+        785,
+        5,
+        8
+      ]
+    },
+    "scale": {
+      "add": 32,
+      "gate": 127,
+      "head": 32,
+      "bias": 1024
+    },
+    "offset": {
+      "add": 128,
+      "head": 128,
+      "writer": 128,
+      "bias": 32768
+    },
+    "storage": "ASCII JSON"
+  },
+  "Orbit": {
+    "file": "shortcutlm-orbit-5.6-p4.weights.txt",
+    "format": 564,
+    "parameters": 157807,
+    "width": 20,
+    "outputs": 1627,
+    "rows": 3090,
+    "numeric": 190794,
+    "bytes": 903685,
+    "sha256": "2a148792532c41009b749741afe1c9a9fd89f4755b56cea7ad8ff7b50dbd4c6d",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r2/distribution/",
+    "id": "shortcutlm-orbit-5.6-p4",
+    "name": "ShortcutLM Orbit",
+    "role": "Balanced",
+    "architecture": "SLM-R564-1",
+    "stage": "chat",
+    "aliases": [
+      "Micro"
+    ],
+    "tokenizer": "lex564-1bac5873f93cb736ca2ea7aa7cccf3714c7f9f153c90f2a6a0673c9176e6a08c",
+    "tensors": {
+      "add_gate": [
+        3090,
+        40
+      ],
+      "head_bias": [
+        1627,
+        21
+      ],
+      "writer": [
+        785,
+        5,
+        8
+      ]
+    },
+    "scale": {
+      "add": 32,
+      "gate": 127,
+      "head": 32,
+      "bias": 1024
+    },
+    "offset": {
+      "add": 128,
+      "head": 128,
+      "writer": 128,
+      "bias": 32768
+    },
+    "storage": "ASCII JSON"
+  },
+  "Zenith": {
+    "file": "shortcutlm-zenith-5.6-p4.weights.txt",
+    "format": 564,
+    "parameters": 220279,
+    "width": 28,
+    "outputs": 1627,
+    "rows": 3090,
+    "numeric": 253250,
+    "bytes": 1145557,
+    "sha256": "609f85ea6fa11d8c554bfdfe26f2ffafbcd02dce1839bdb1522072e2f1f5dc5e",
+    "cdn": "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r2/distribution/",
+    "id": "shortcutlm-zenith-5.6-p4",
+    "name": "ShortcutLM Zenith",
+    "role": "Flagship",
+    "architecture": "SLM-R564-1",
+    "stage": "chat",
+    "aliases": [
+      "Experimental"
+    ],
+    "tokenizer": "lex564-1bac5873f93cb736ca2ea7aa7cccf3714c7f9f153c90f2a6a0673c9176e6a08c",
+    "tensors": {
+      "add_gate": [
+        3090,
+        56
+      ],
+      "head_bias": [
+        1627,
+        29
+      ],
+      "writer": [
+        785,
+        5,
+        8
+      ]
+    },
+    "scale": {
+      "add": 32,
+      "gate": 127,
+      "head": 32,
+      "bias": 1024
+    },
+    "offset": {
+      "add": 128,
+      "head": 128,
+      "writer": 128,
+      "bias": 32768
+    },
+    "storage": "ASCII JSON"
+  }
+}

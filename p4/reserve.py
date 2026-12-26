@@ -9,7 +9,7 @@ def held():
         yield [
             ('greet','Heyyy how is life today','hello,hey,hi,good,well'),
             ('statement',f'Anyway my name is {person} actually','meet,got,hello,hey'),
-            ('fact','What is the capital city of Japan please','tokyo'),
+            ('fact','Which city is Japan’s national capital today','tokyo'),
             ('identity','Could you recall my name now',person),
             ('explain','How come the sky is blue in daytime','scatter+blue,scatters+blue'),
             ('follow','Could you make that shorter please','light+blue,scatters+blue'),
@@ -27,7 +27,7 @@ def held():
             ('preference','Which activity do I like on weekends',skill),
             ('entity','Do you recall what my pet is called',pet),
             ('identity','And do you know my name still',person),
-            ('fact','Tell me the capital of Italy please','rome'),
+            ('fact','By the way what city is the capital of Italy','rome'),
             ('reason','What do we get from two plus three','five,5'),
             ('uncertain','How tall was I in May of last year','not know,not sure,don t know,cannot'),
             ('copy',f'Please repeat the word {person}bee',person+'bee'),

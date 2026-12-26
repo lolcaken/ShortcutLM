@@ -1,0 +1,62 @@
+{
+  "Spark": {
+    "chat": {
+      "total": 40,
+      "memory": 7,
+      "dialogue": 17,
+      "exact": 23
+    },
+    "bridge": {
+      "total": 40,
+      "memory": 8,
+      "dialogue": 19,
+      "exact": 21
+    },
+    "replay": {
+      "total": 41,
+      "memory": 8,
+      "dialogue": 19,
+      "exact": 22
+    }
+  },
+  "Orbit": {
+    "chat": {
+      "total": 38,
+      "memory": 6,
+      "dialogue": 17,
+      "exact": 21
+    },
+    "bridge": {
+      "total": 40,
+      "memory": 8,
+      "dialogue": 19,
+      "exact": 21
+    },
+    "replay": {
+      "total": 36,
+      "memory": 5,
+      "dialogue": 15,
+      "exact": 21
+    }
+  },
+  "Zenith": {
+    "chat": {
+      "total": 41,
+      "memory": 8,
+      "dialogue": 19,
+      "exact": 22
+    },
+    "bridge": {
+      "total": 41,
+      "memory": 8,
+      "dialogue": 19,
+      "exact": 22
+    },
+    "replay": {
+      "total": 39,
+      "memory": 8,
+      "dialogue": 18,
+      "exact": 21
+    }
+  }
+}

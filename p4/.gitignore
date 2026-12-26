@@ -8,3 +8,4 @@ recovery.jsonl
 tuned*.json
 chat*.json.gz
 bridge*.json.gz
+replay*.json.gz

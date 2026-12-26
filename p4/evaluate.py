@@ -38,16 +38,16 @@ def bench(tag):
         fn=lambda q:run(ref,q)
     else:
         ref=init(n)
-        if parts[1]=='chat':
-            ref=ready(load('chat'+n));ref['writer']=writer()
+        if parts[1] in ('chat','bridge','replay'):
+            ref=ready(load(parts[1]+n));ref['writer']=writer()
     end=time.perf_counter_ns()
     sessions=[];ttft=[];steps=[];lat=[];sizes=[];cold=[]
     def dialog(data):
         history=[];out=[]
-        if parts[1] in ('chat','bridge'):ch=Chat(ref,parts[2],int(parts[3]))
+        if parts[1] in ('chat','bridge','replay'):ch=Chat(ref,parts[2],int(parts[3]))
         for g,q,key in data:
             start=time.perf_counter_ns()
-            if parts[1] in ('chat','bridge'):
+            if parts[1] in ('chat','bridge','replay'):
                 first=[]
                 a=ch.turn(q,times=first)
                 dur=time.perf_counter_ns()-start
@@ -84,7 +84,7 @@ def main():
     check()
     results=[]
     for n in NAMES:
-        for kind in ('51','p3','first','chat-hybrid-10','bridge-recent-8','bridge-recent-24','bridge-recent-48','bridge-selective-0','bridge-hybrid-10'):
+        for kind in ('51','p3','first','chat-hybrid-10','replay-hybrid-10','bridge-recent-8','bridge-recent-24','bridge-recent-48','bridge-selective-0','bridge-hybrid-10'):
             tag=n+'-'+kind
             subprocess.run([sys.executable,'-m','p4.evaluate',tag],check=True)
             results.append(tag)
@@ -106,7 +106,7 @@ def merge(results):
         result[d['model']]=dict(metadata=meta,dialogs=dialogs if 'dialogs' in meta else [],isolated=iso)
     (B/'results.json').write_text(json.dumps({k:x['metadata'] for k,x in result.items()},separators=(',',':'))+'\n')
     (B/'predictions.json.gz').write_bytes(gzip.compress(json.dumps(result,separators=(',',':')).encode(),mtime=0))
-    (B/'examples.md').write_text('# Preview 4 generated answers\n\n| Input | Nano | Micro | Experimental |\n|---|---|---|---|\n'+''.join('| '+' | '.join([q]+[result[n+'-bridge-hybrid-10']['isolated'][s][j][3].replace('|','/') for n in NAMES])+' |\n' for s,file in enumerate(('probes','blind')) for j,(g,q,k) in enumerate(read(file))))
+    (B/'examples.md').write_text('# Preview 4 generated answers\n\n| Input | Spark | Orbit | Zenith |\n|---|---|---|---|\n'+''.join('| '+' | '.join([q]+[result[n+'-'+STAGE[ALIASES[n]]+'-hybrid-10']['isolated'][s][j][3].replace('|','/') for n in NAMES])+' |\n' for s,file in enumerate(('probes','blind')) for j,(g,q,k) in enumerate(read(file))))
 if __name__=='__main__':
  if len(sys.argv)>1:bench(sys.argv[1])
  else:main()

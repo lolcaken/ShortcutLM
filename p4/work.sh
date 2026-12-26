@@ -14,5 +14,6 @@ python -m p4.public
 python -m p4.memory
 python -m p4.conversation Nano Micro Experimental
 python -m p4.bridge Nano Micro Experimental
+python -m p4.replay
 python -m p4.runtime
 python -m p4.compare

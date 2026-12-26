@@ -2,9 +2,10 @@
 
 from p4.data import *
 import gzip, time
+from p4.identity import *
 
 NAMES = ["Nano", "Micro", "Experimental"]
-CDN = "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r1/distribution/"
+CDN = "https://cdn.jsdelivr.net/gh/lolcaken/ShortcutLM@weights-564-r2/distribution/"
 KEY = "FamilyConversation56"
 TAG = "v5.6.0-preview.4"
 dest = Path("shortcuts/packages")
@@ -73,7 +74,8 @@ def ready(m):
 
 
 def pack(name, conversation=False):
-    m = load(("bridge" if conversation else "") + name)
+    m = load(checkpoint(name) if conversation else name)
+    if conversation: name = ALIASES[name]
     d = m["width"]
     v = m["inputs"]
     o = m["outputs"]
@@ -113,7 +115,7 @@ def pack(name, conversation=False):
         for key, row in wm["words"].items():
             doc["t" + key] = compact(dict(n=[v + 128 for line in row for v in line]))
     raw = compact(doc).encode("ascii")
-    file = name + ("564.weights.txt" if conversation else "base564.weights.txt")
+    file = IDS[name]+".weights.txt" if conversation else name+"base564.weights.txt"
     dest.mkdir(exist_ok=True, parents=True)
     (dest / file).write_bytes(raw)
     return dict(
@@ -134,8 +136,15 @@ def pack(name, conversation=False):
 
 
 def manifest():
-    meta = {name: pack(name, True) for name in NAMES}
-    path = P / "chat_manifest.json"
+    meta = {}
+    for n in FAMILY:
+        m=load(checkpoint(n))
+        meta[n] = dict(pack(n,True),id=IDS[n],name=title(n),role=ROLE[n],
+           architecture="SLM-R564-1",stage=STAGE[n],aliases=[OLD[n]],
+           tokenizer="lex564-"+hashlib.sha256(json.dumps([pattern,m['inputs'],m['outputs']],separators=(',',':')).encode()).hexdigest(),
+           tensors=dict(add_gate=[len(m['inputs'])+len(m['outputs'])-1,2*m['width']],head_bias=[len(m['outputs']),m['width']+1],writer=[len([k for k in json.loads((dest/(IDS[n]+'.weights.txt')).read_bytes()) if k.startswith('t')]),5,8]),
+           scale=dict(add=32,gate=127,head=32,bias=1024),offset=dict(add=128,head=128,writer=128,bias=32768),storage="ASCII JSON")
+    path = P / "family.json"
     if path.exists():
         assert meta == json.loads(path.read_text())
     else:

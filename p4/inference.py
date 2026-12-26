@@ -5,7 +5,7 @@ from p4.memory import writer, tags
 
 
 def init(n):
-    m = ready(load("bridge" + n))
+    m = ready(load(checkpoint(n)))
     m["writer"] = writer()
     return m
 
