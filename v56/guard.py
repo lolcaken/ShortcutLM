@@ -300,7 +300,11 @@ class Guard:
                 choice("Download weights")
                 self.mark("download")
                 announce(self.name, "Downloading " + size + " via jsDelivr…")
-                remote = emit("downloadurl", WFURL=CDN + filename, WFHTTPMethod="GET")
+                remote = emit(
+                    "downloadurl",
+                    WFURL=meta.get("cdn", CDN) + filename,
+                    WFHTTPMethod="GET",
+                )
                 verify(remote, sha)
                 choice("Manual")
                 local = file_input()
@@ -327,7 +331,7 @@ class Guard:
         put("weights", parse("$source"))
         put("source", txt(" "))
         for key, want, code in [
-            ("format", 56, 202),
+            ("format", meta.get("format", 56), 202),
             ("width", meta["width"], 203),
             ("params", meta["parameters"], 203),
         ]:
@@ -335,5 +339,5 @@ class Guard:
         put("params", number(meta["parameters"]))
         put("model", txt(variant))
         put("vocab", value("$weights", "outputs"))
-        self.exact(count("$vocab"), 2048, 203)
+        self.exact(count("$vocab"), meta.get("outputs", 2048), 203)
         self.mark()

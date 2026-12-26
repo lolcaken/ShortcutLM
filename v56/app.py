@@ -24,7 +24,7 @@ def new_chat():
     go(CHAT)
 
 
-def main_menu():
+def main_menu(preview=3):
     options = [
         "New Chat",
         "Continue Chat",
@@ -37,7 +37,7 @@ def main_menu():
         "Done",
     ]
     with menu(
-        "ShortcutLM 5.6 p3  /  $model\n$status · $storageMode · $mode", options
+        f"ShortcutLM 5.6 p{preview}  /  $model\n$status · $storageMode · $mode", options
     ) as c:
         c(options[0])
         new_chat()
@@ -65,7 +65,8 @@ def select(idx):
     setn("dirty", 1)
 
 
-def manager(meta):
+def manager(meta, label=label):
+    names = list(meta)
     sett("list", "Files found • verify before use")
     for i, n in enumerate(names, 1):
         with has(read(cache_name(n, meta[n]))):
@@ -80,7 +81,11 @@ def manager(meta):
     with menu("$model\n$list", titles) as c:
         c(titles[0])
         with menu(
-            "Compact • smaller and faster\nDirect • continued from 5.1\nBoth learned from SmolLM2.",
+            (
+                "Choose a conversational model. Each runs locally."
+                if len(names) == 3
+                else "Compact • smaller and faster\nDirect • continued from 5.1\nBoth learned from SmolLM2."
+            ),
             [label(n) for n in names] + ["Back"],
         ) as variant:
             for i, n in enumerate(names, 1):
@@ -104,7 +109,9 @@ def manager(meta):
             go(MODELS)
         c(titles[3])
         show(
-            "$model\n$spec\n\nPackage 56 • A verified backup uses a second copy. Files from 5.1 are incompatible."
+            "$model\n$spec\n\nPreview 4 requires new weights. A verified backup uses a second copy."
+            if len(names) == 3
+            else "$model\n$spec\n\nPackage 56 • A verified backup uses a second copy. Files from 5.1 are incompatible."
         )
         go(MODELS)
         c("Back")
@@ -120,7 +127,7 @@ def options(title, key, items):
         c("Back")
 
 
-def settings(g):
+def settings(g, tiers=None):
     titles = [
         "Generation",
         "Conversation",
@@ -165,7 +172,7 @@ def settings(g):
             options(
                 "Conversation context",
                 "context",
-                {"Previous question": 1, "Current message only": 0},
+                {"Hybrid memory" if tiers else "Previous question": 1, "Current message only": 0},
             )
             opt("Reply Controls")
             options(
@@ -174,17 +181,24 @@ def settings(g):
             opt("Back")
         c(titles[2])
         go(PREFS)
-        with menu(
-            "Compact uses fewer actions. Direct adapts a 5.1 checkpoint.",
-            ["Compact", "Direct", "Back"],
-        ) as opt:
-            for k, n in enumerate(["Compact", "Direct"]):
-                opt(n)
-                put("previousTier", "$tier")
-                for i in range(6):
-                    with cond("$previousTier", 4, i + 1):
-                        select(1 + i // 2 * 2 + k)
-            opt("Back")
+        if tiers:
+            with menu("Performance • model width", list(tiers) + ["Back"]) as opt:
+                for i, n in enumerate(tiers, 1):
+                    opt(n)
+                    select(i)
+                opt("Back")
+        else:
+            with menu(
+                "Compact uses fewer actions. Direct adapts a 5.1 checkpoint.",
+                ["Compact", "Direct", "Back"],
+            ) as opt:
+                for k, n in enumerate(["Compact", "Direct"]):
+                    opt(n)
+                    put("previousTier", "$tier")
+                    for i in range(6):
+                        with cond("$previousTier", 4, i + 1):
+                            select(1 + i // 2 * 2 + k)
+                opt("Back")
         c(titles[3])
         go(PREFS)
         with menu(
@@ -336,16 +350,17 @@ def controls():
         setn("quit", 1)
 
 
-def message(g):
+def message(g, pattern=pattern, edition=None):
     with cond("$regen", 4, 0):
         put("question", "$draft")
         put("combined", "$question")
         put("prevHistory", "$history")
         put("prevTurns", "$turns")
-        with cond("$fresh", 4, 0):
-            with cond("$context", 4, 1):
-                with cond("$turns", 2, 0):
-                    sett("combined", "$prior next $question")
+        if not edition:
+            with cond("$fresh", 4, 0):
+                with cond("$context", 4, 1):
+                    with cond("$turns", 2, 0):
+                        sett("combined", "$prior next $question")
     setn("validMessage", 1)
     with cond(ismatch("$question", r"(?s)^(?!.*~(?:slm|seal)56~).{1,512}$"), 4, 0):
         setn("validMessage", 0)
@@ -371,7 +386,7 @@ def message(g):
         go(GEN)
 
 
-def finish(g):
+def finish(g,edition=None):
     with cond(count(matches("$answer", r"\S")), 4, 0):
         g.fault(400)
     with cond("$ended", 4, 0):
@@ -389,7 +404,8 @@ def finish(g):
             setn("prevTurns", 0)
             sett("prevHistory", "—")
     put("turns", calc("$prevTurns+1"))
-    put("prior", "$question")
+    if edition: edition.commit()
+    else: put("prior", "$question")
     sett("history", "$prevHistory\nYou · $question\n$model · $answer\n")
     sett("reply", "$model\n$answer")
     with cond("$details", 4, 1):
@@ -414,10 +430,12 @@ def finish(g):
             go(INPUT)
 
 
-def generate():
+def generate(edition=None):
     A.clear()
-    meta = manifest()
-    g = Session()
+    meta = edition.manifest() if edition else manifest()
+    names = list(meta)
+    display = (lambda name: name) if edition else label
+    g = Session(len(names))
     g.boot()
     setn("timeValid", 1)
     for key in [
@@ -449,10 +467,14 @@ def generate():
             for i, n in enumerate(names, 1):
                 m = meta[n]
                 with cond("$tier", 4, i):
-                    sett("model", label(n))
+                    sett("model", display(n))
                     sett(
                         "spec",
-                        f"{m['parameters']:,} coefficients with training signal\n{m['width']} channels · 2,048 output tokens\n{m['bytes']/1e6:.2f} MB · package 56",
+                        (
+                            edition.spec(m)
+                            if edition
+                            else f"{m['parameters']:,} coefficients with training signal\n{m['width']} channels · 2,048 output tokens\n{m['bytes']/1e6:.2f} MB · package 56"
+                        ),
                     )
             sett("mode", "Normal")
             with cond("$debug", 4, 1):
@@ -467,11 +489,11 @@ def generate():
             with cond("$safe", 4, 1):
                 sett("mode", "Safe · greedy 16")
                 sett("storageMode", "Saving off")
-            main_menu()
+            main_menu(4 if edition else 3)
         with cond("$page", 4, MODELS):
-            manager(meta)
+            manager(meta, display)
         with cond("$page", 4, PREFS):
-            settings(g)
+            settings(g, names if edition else None)
         with cond("$page", 4, DIAG):
             diagnostics(g)
         with cond("$page", 4, STATUS):
@@ -496,7 +518,7 @@ def generate():
                 with cond("$tier", 4, i):
                     g.name = n
                     g.setup(n, meta[n])
-                    sett("model", label(n))
+                    sett("model", display(n))
                     setn("loaded", i)
                     sett("status", "Verified")
             g.name = "ShortcutLM"
@@ -520,12 +542,12 @@ def generate():
             go(INPUT)
         with cond("$screen", 4, INPUT):
             config = txt("P56" + SEP + SEP.join("$" + k for k in fields))
-            with cond(shape(config, True), 4, 0):
+            with cond(shape(config, True, len(names)), 4, 0):
                 g.fault(600)
             with cond("$safe", 4, 1):
                 put("saveCap", "$cap")
                 setn("cap", 16)
-            message(g)
+            message(g, edition.pattern if edition else pattern,edition)
             with cond("$safe", 4, 1):
                 put("cap", "$saveCap")
         with cond("$screen", 4, GEN):
@@ -551,17 +573,21 @@ def generate():
             with has(start):
                 put("started", start)
                 setn("clockReady", 1)
+            if edition:edition.begin(g)
             for i, n in enumerate(names, 1):
                 with cond("$tier", 4, i):
-                    infer(
-                        "$tokens",
-                        count("$tokens"),
-                        meta[n]["width"],
-                        load(n),
-                        family=True,
-                        runtime=g,
-                        compact_rows=not n.endswith("Direct"),
-                    )
+                    if edition:
+                        edition.infer(n, g)
+                    else:
+                        infer(
+                            "$tokens",
+                            count("$tokens"),
+                            meta[n]["width"],
+                            load(n),
+                            family=True,
+                            runtime=g,
+                            compact_rows=not n.endswith("Direct"),
+                        )
             finishTime = emit("date", WFDateActionMode="Current Date")
             put("hasStart", "$clockReady")
             setn("clockReady", 0)
@@ -574,7 +600,7 @@ def generate():
             with cond("$safe", 4, 1):
                 put("limit", "$saveLimit")
                 put("temp", "$saveTemp")
-            finish(g)
+            finish(g,edition)
         with cond("$openControls", 4, 1):
             controls()
         with cond("$saveTurn", 4, 1):
@@ -590,7 +616,7 @@ def generate():
                 sett("mode", "Safe · greedy 16")
             for i, n in enumerate(names, 1):
                 with cond("$tier", 4, i):
-                    sett("model", label(n))
+                    sett("model", display(n))
             with cond("$settingsBlocked", 4, 0):
                 with cond("$pauseSettings", 4, 0):
                     g.persist(True)
@@ -600,7 +626,7 @@ def generate():
     show("Session limit reached. Reopen ShortcutLM to continue.")
     normalize_text_fields()
     print("ShortcutLM", len(A), bounds(A), flush=True)
-    save(KEY)
+    save(edition.KEY if edition else KEY)
 
 
 if __name__ == "__main__":

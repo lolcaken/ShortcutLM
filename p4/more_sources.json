@@ -1,0 +1,26 @@
+[
+  {
+    "repo": "roneneldan/TinyStories",
+    "revision": "f54c09fd23315a6f9c86f9dc80f725de7d8f9c64",
+    "license": "cdla-sharing-1.0",
+    "card": "f67b71c3ffe761795b9428222444bfc1ec447d45cb13b00821b7e6c1ceecf7c5"
+  },
+  {
+    "repo": "HuggingFaceTB/smol-smoltalk",
+    "revision": "f73fe857d519ff6ac5af2ea67c4d3834da7b8bcc",
+    "license": "apache-2.0",
+    "card": "4de8fe5ebb738a835f780332c35ec5a7dd1e8dae058308e7caa176dca6bbf808"
+  },
+  {
+    "repo": "teknium/OpenHermes-2.5",
+    "revision": "b82037821055c377bed0d495e72e46de3bc72e84",
+    "license": null,
+    "card": "92fd711b9f0f6f8c7312d18d93ad412af415cd25a207584554c8e72c0cfe9f64"
+  },
+  {
+    "repo": "OpenAssistant/oasst1",
+    "revision": "fdf72ae0827c1cda404aff25b6603abec9e3399b",
+    "license": "apache-2.0",
+    "card": "68483ac2fcc2f3f7779f453352363827678070ef35b6d746ccb2ca6958540fff"
+  }
+]

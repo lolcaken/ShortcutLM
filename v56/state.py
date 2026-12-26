@@ -47,9 +47,11 @@ def item(seq, i):
     return get(seq, number(i))
 
 
-def shape(body, config):
+def shape(body, config, tiers=6):
     if config:
-        spec = SEP.join("(?:" + v + ")" for v in fields.values())
+        spec = SEP.join(
+            "(?:" + v + ")" for v in [f"[1-{tiers}]", *list(fields.values())[1:]]
+        )
         return ismatch(body, "^P56" + SEP + spec + "$")
     return ismatch(
         body,
@@ -57,7 +59,7 @@ def shape(body, config):
         + SEP
         + "(?:[0-9]|1[0-2])"
         + SEP
-        + ".{1,512}"
+        + (".{1,512}" if tiers==6 else ".{1,8192}")
         + SEP
         + ".{1,80000}"
         + SEP
@@ -96,9 +98,14 @@ def empty_chat():
 
 
 class Session(Guard):
-    def __init__(self):
+    def __init__(self, tiers=6):
+        self.tiers = tiers
+        self.chat_path=CHAT if tiers==6 else "ShortcutLM-564-chats.txt"
+        self.settings = CONFIG if tiers == 6 else "ShortcutLM-564-settings.txt"
         super().__init__("ShortcutLM")
-        self.journal = "ShortcutLM-56-stage.txt"
+        self.journal = (
+            "ShortcutLM-56-stage.txt" if tiers == 6 else "ShortcutLM-564-stage.txt"
+        )
 
     def mark(self, stage="idle"):
         write(self.journal, txt(stage + "|$lastError"))
@@ -196,7 +203,7 @@ class Session(Guard):
         self.restore(True)
 
     def restore(self, config):
-        path = CONFIG if config else CHAT
+        path = self.settings if config else self.chat_path
         code = 600 if config else 500
         setn("valid", 0)
         setn("damaged", 0)
@@ -210,7 +217,7 @@ class Session(Guard):
                     with cond(count(chunks), 4, 2):
                         body = item(chunks, 1)
                         checksum = item(chunks, 2)
-                        with cond(shape(body, config), 4, 1):
+                        with cond(shape(body, config, self.tiers), 4, 1):
                             entries = split(body, SEP)
                             with cond(count(entries), 4, 10 if config else 5):
                                 with cond(same_hash(checksum, digest(body)), 4, 1):
@@ -264,13 +271,13 @@ class Session(Guard):
             sett("reply", "$reply\nSession only · history save unconfirmed")
 
     def persist(self, config, clearing=False):
-        path = CONFIG if config else CHAT
+        path = self.settings if config else self.chat_path
         keys = list(fields) if config else ["turns", "prior", "history", "older"]
         payload = txt(
             ("P56" if config else "H56") + SEP + SEP.join("$" + k for k in keys)
         )
         self.mark("settings" if config else "history")
-        put("writeOK", shape(payload, config))
+        put("writeOK", shape(payload, config, self.tiers))
         sett("savingCopy", "payload")
         sett("saveReason", "invalid shape")
         with cond("$writeOK", 4, 1):
@@ -313,7 +320,7 @@ def monitor(g, meta):
         sett("speed", "N/A")
         sett("memory", "N/A")
         sett("footprint", "N/A")
-        for i, n in enumerate(names, 1):
+        for i, n in enumerate(meta, 1):
             with cond("$tier", 4, i):
                 m = meta[n]
                 f = read(cache_name(n, m))
@@ -327,7 +334,10 @@ def monitor(g, meta):
                     ):
                         sett("memory", "Invalid file • use Repair")
                         sett("lastError", "SLM-201")
-                raw = m["rows"] * 2 * m["width"] + (m["width"] * 13 + 12) * 4
+                raw = (
+                    m.get("numeric")
+                    or m["rows"] * 2 * m["width"] + (m["width"] * 13 + 12) * 4
+                )
                 sett("footprint", f"{raw:,} B estimated numeric payload")
         with cond("$clockReady", 4, 1):
 
