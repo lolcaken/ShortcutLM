@@ -90,6 +90,8 @@ for src in generated.glob("*.shortcut"):
         run("openssl", "verify", "-CAfile", "2.pem", "-untrusted", "1.pem", "0.pem")
         run("openssl", "x509", "-in", "0.pem", "-pubkey", "-noout", "-out", "key.pem")
         if not Path("/usr/bin/aea").exists():
+            if src.name == "FamilyConversation56.shortcut":
+                raise RuntimeError("Preview 4 requires verified signed payload and icon")
             print(item, "chain checked only")
             continue
         run(
