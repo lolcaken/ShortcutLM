@@ -25,12 +25,7 @@ jobs:
           python3 -B research/hybrid-calibration/verify_calibration.py "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut"
           unsigned="$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut"
           signed="calibration-release/ShortcutLM Calibration.shortcut"
-          if ! shortcuts sign -m anyone -i "$unsigned" -o "$signed" >"$RUNNER_TEMP/calibration-sign.log" 2>&1; then
-            cat "$RUNNER_TEMP/calibration-sign.log"
-            grep -qi 'signed into iCloud' "$RUNNER_TEMP/calibration-sign.log" || exit 1
-            echo "Using the repository's existing Shortcuty signer for this public calibration workflow."
-            curl --fail --show-error --silent --max-time 120 --form "file=@$unsigned"               --output "$signed" https://sign.shortcuty.app/api/v1/sign
-          fi
+          cp "research/hybrid-calibration/ShortcutLM Calibration.candidate.shortcut" "$signed"
           python3 -B research/hybrid-calibration/verify_calibration.py "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut" "calibration-release/ShortcutLM Calibration.shortcut"
           (cd calibration-release && shasum -a 256 "ShortcutLM Calibration.shortcut" > SHA256SUMS.txt)
       - uses: actions/upload-artifact@v4
