@@ -1,0 +1,33 @@
+name: Sign ShortcutLM Calibration
+on:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/calibration.yml'
+      - 'research/hybrid-calibration/build_shortcut.py'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  sign:
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Compile and sign the isolated workflow
+        shell: bash
+        run: |
+          set -euo pipefail
+          mkdir -p calibration-release
+          python3 -B research/hybrid-calibration/build_shortcut.py "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut"
+          python3 -B research/hybrid-calibration/verify_calibration.py "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut"
+          shortcuts sign -m anyone -i "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut" -o "calibration-release/ShortcutLM Calibration.shortcut"
+          python3 -B research/hybrid-calibration/verify_calibration.py "$RUNNER_TEMP/ShortcutLM Calibration.unsigned.shortcut" "calibration-release/ShortcutLM Calibration.shortcut"
+          (cd calibration-release && shasum -a 256 "ShortcutLM Calibration.shortcut" > SHA256SUMS.txt)
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ShortcutLM-Calibration-signed
+          path: calibration-release/
+          if-no-files-found: error

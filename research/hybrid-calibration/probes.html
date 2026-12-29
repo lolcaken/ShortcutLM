@@ -1,0 +1,134 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; style-src 'unsafe-inline'; connect-src 'none'">
+<title>ShortcutLM calibration</title>
+<style>
+body { font: 1rem system-ui; margin: 1rem; max-width: 48rem }
+button, input, select { font: inherit; margin: .4rem; max-width: 95% }
+pre { white-space: pre-wrap; overflow-wrap: anywhere }
+</style>
+<h1>ShortcutLM calibration</h1>
+<p>Run one probe at a time. Record the device, iOS build, host and network state.</p>
+<button id="wasm">WASM scalar</button>
+<button id="simd">WASM SIMD</button>
+<button id="gpu">WebGPU compute</button>
+<button id="offline">Bundled offline inference</button>
+<p><label>Local model or GGUF header <input id="file" type="file"></label>
+<button id="load">Read selected file</button></p>
+<p><label>WASM memory target <select id="size">
+<option>32</option><option>64</option><option>128</option><option>256</option>
+</select> MiB</label><button id="memory">Run memory probe</button></p>
+<pre id="out" aria-live="polite"></pre>
+<script>
+"use strict";
+const scalarBytes = "AGFzbQEAAAABBQFgAAF/AwIBAAcHAQNydW4AAAoJAQcAQQZBB2wL";
+const simdBytes = "AGFzbQEAAAABBQFgAAF/AwIBAAcHAQNydW4AAAouASwA/QwBAAAAAgAAAAMAAAAEAAAA/QwKAAAAFAAAAB4AAAAoAAAA/a4B/RsDCw==";
+const fixture = {"format":"calibration-linear-v1","weights":[[2,-1],[-1,2]],"bias":[0,0],"input":[3,1],"expected":[5,-1]};
+const byId = id => document.getElementById(id);
+const log = (probe, data) => { byId("out").textContent += JSON.stringify({probe, ...data}) + "\n"; };
+log("host", {when: new Date().toISOString(), origin: location.origin,
+  secure: isSecureContext, isolated: crossOriginIsolated, onlineHint: navigator.onLine,
+  userAgent: navigator.userAgent});
+function button(id, run) {
+  byId(id).addEventListener("click", async () => {
+    const buttons = [...document.querySelectorAll("button")];
+    buttons.forEach(element => { element.disabled = true; });
+    const start = performance.now();
+    log(id, {status: "started"});
+    try {
+      const result = await run();
+      log(id, {status: "pass", ms: performance.now() - start, ...result});
+    } catch (error) {
+      log(id, {status: "error", error: String(error)});
+    } finally {
+      buttons.forEach(element => { element.disabled = false; });
+    }
+  });
+}
+async function wasm(encoded, expected) {
+  const bytes = Uint8Array.from(atob(encoded), byte => byte.charCodeAt(0));
+  const {instance} = await WebAssembly.instantiate(bytes);
+  const value = instance.exports.run();
+  if (value !== expected) throw new Error("Incorrect WASM result");
+  return {value};
+}
+button("wasm", () => wasm(scalarBytes, 42));
+button("simd", () => wasm(simdBytes, 44));
+
+button("gpu", async () => {
+  const adapter = await navigator.gpu?.requestAdapter();
+  if (!adapter) throw new Error("No WebGPU adapter in this host");
+  const device = await adapter.requestDevice();
+  try {
+    device.pushErrorScope("validation");
+    const result = device.createBuffer({size: 4, usage: GPUBufferUsage.STORAGE | GPUBufferUsage.COPY_SRC});
+    const read = device.createBuffer({size: 4, usage: GPUBufferUsage.COPY_DST | GPUBufferUsage.MAP_READ});
+    const pipeline = await device.createComputePipelineAsync({layout: "auto", compute: {
+      entryPoint: "main",
+      module: device.createShaderModule({code:
+        "@group(0) @binding(0) var<storage, read_write> y: array<u32>; @compute @workgroup_size(1) fn main() { y[0] = 42u; }"})
+    }});
+    const group = device.createBindGroup({layout: pipeline.getBindGroupLayout(0),
+      entries: [{binding: 0, resource: {buffer: result}}]});
+    const encoder = device.createCommandEncoder();
+    const pass = encoder.beginComputePass();
+    pass.setPipeline(pipeline);
+    pass.setBindGroup(0, group);
+    pass.dispatchWorkgroups(1);
+    pass.end();
+    encoder.copyBufferToBuffer(result, 0, read, 0, 4);
+    device.queue.submit([encoder.finish()]);
+    const validation = await device.popErrorScope();
+    if (validation) throw validation;
+    await read.mapAsync(GPUMapMode.READ);
+    const value = new DataView(read.getMappedRange()).getUint32(0, true);
+    read.unmap();
+    if (value !== 42) throw new Error("Incorrect GPU readback");
+    return {value, bindingBytes: device.limits.maxStorageBufferBindingSize,
+      bufferBytes: device.limits.maxBufferSize, shaderF16: adapter.features.has("shader-f16")};
+  } finally { device.destroy(); }
+});
+
+function infer(model) {
+  if (model.format !== "calibration-linear-v1" ||
+      ![model.bias, model.input, model.expected, ...model.weights].every(
+        row => Array.isArray(row) && row.length === 2 && row.every(Number.isFinite)) ||
+      model.weights.length !== 2) throw new Error("Invalid fixture");
+  const scores = model.weights.map((row, i) =>
+    row[0] * model.input[0] + row[1] * model.input[1] + model.bias[i]);
+  if (scores.some((value, i) => value !== model.expected[i])) throw new Error("Fixture mismatch");
+  return scores;
+}
+button("offline", () => ({scores: infer(fixture), onlineHint: navigator.onLine}));
+button("load", async () => {
+  const file = byId("file").files[0];
+  if (!file) throw new Error("Select a locally available file");
+  const header = new DataView(await file.slice(0, 24).arrayBuffer());
+  if (header.byteLength === 24 && header.getUint32(0, false) === 0x47475546) {
+    return {kind: "GGUF header only", bytes: file.size, version: header.getUint32(4, true),
+      tensors: header.getBigUint64(8, true).toString(), metadata: header.getBigUint64(16, true).toString()};
+  }
+  if (file.size > 4096) throw new Error("Unknown file type or fixture exceeds 4096 bytes");
+  return {kind: "JSON fixture inference", bytes: file.size, scores: infer(JSON.parse(await file.text()))};
+});
+
+button("memory", async () => {
+  const targetMiB = Number(byId("size").value);
+  const memory = new WebAssembly.Memory({initial: 0, maximum: targetMiB * 16});
+  let sample = 0;
+  for (let size = 16; size <= targetMiB; size += 16) {
+    log("memory-step", {attemptMiB: size});
+    await new Promise(resolve => setTimeout(resolve, 150));
+    const start = performance.now();
+    memory.grow(16 * 16);
+    const bytes = new Uint8Array(memory.buffer, (size - 16) * 1048576);
+    bytes.fill(size);
+    sample += bytes[bytes.length - 1];
+    log("memory-step", {touchedMiB: size, growAndFillMs: performance.now() - start});
+  }
+  return {touchedMiB: targetMiB, sample};
+});
+</script>
+</html>
